@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'cz', COOKIE_TEXT: 'Používáme technické soubory cookie a soubory cookie třetích stran.', COOKIE_ACCEPT: 'Přijmout', COOKIE_LEARN: 'Více informací' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/cz/">Domů</a></nav>
+<nav class="site-header__nav"><a href="/">Domů</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -43,17 +46,10 @@
 <li>Číslo objednávky (najdete ho v potvrzení)</li>
 <li>Produkt k vrácení</li>
 <li>Důvod vrácení (volitelné, ale užitečné pro zlepšení našich služeb)</li>
-<li>IBAN pro vrácení peněz</li>
 </ul>
 <p>Do 24 hodin vám zašleme podrobné pokyny k vrácení.</p>
 <h2>3. Stav produktu</h2>
-<p>Produkt je nutné vrátit:</p>
-<ul>
-<li>v původním obalu</li>
-<li>kompletní s veškerým příslušenstvím (baterie, nabíječka, manuál atd.)</li>
-<li>v nepoškozeném stavu</li>
-</ul>
-<p>Běžné známky kontroly jsou akceptovány: právo na odstoupení od smlouvy vám umožňuje „prozkoumat“ položku jako ve fyzickém obchodě.</p>
+<p>Zboží si můžete prohlédnout a vyzkoušet jako v obchodě. Odpovídáte pouze za snížení hodnoty v důsledku nakládání nad rámec toho, co je nutné k seznámení s povahou, vlastnostmi a funkčností zboží. Pokud je to možné, vraťte je se vším příslušenstvím a v původním obalu: není to podmínkou odstoupení.</p>
 <h2>4. Náklady na dopravu zpět</h2>
 <p>Náklady na zpáteční dopravu nese zákazník, s výjimkou následujících případů, kdy CAPITALADV S.R.L. hradí i náklady na zpáteční dopravu:</p>
 <ul>
@@ -62,7 +58,7 @@
 <li>Výrobek poškozen během přepravy</li>
 </ul>
 <h2>5. Časová osa vrácení peněz</h2>
-<p>Vrácení peněz je vydáno do 14 dnů od obdržení vráceného produktu bankovním převodem na číslo IBAN poskytnuté zákazníkem. Vrácená částka pokrývá celou zaplacenou částku, bez jakýchkoli nákladů na zpáteční dopravu, které nese zákazník.</p>
+<p>Všechny přijaté platby vrátíme do 14 dnů ode dne, kdy se o odstoupení dozvíme; s vrácením můžeme počkat, dokud zboží neobdržíme nebo neprokážete jeho odeslání, podle toho, co nastane dříve. Zboží odešlete do 14 dnů od oznámení. Protože se platí v hotovosti na dobírku, peníze vracíme bankovním převodem: požádáme vás o IBAN, abychom platbu provedli (k zahájení vrácení není potřeba). Náklady na vrácení hrazené vámi se nevracejí.</p>
 <h2>6. Vadný výrobek</h2>
 <p>V případě vadného nebo nevyhovujícího produktu máte právo – dle vlastního výběru – na:</p>
 <ul>
@@ -70,17 +66,15 @@
 <li>Vrácení celé zaplacené částky</li>
 </ul>
 <p>Zákonná záruka na shodu se vztahuje na produkty po dobu 24 měsíců od dodání, jak je uvedeno v článcích 128-135 italského spotřebitelského zákoníku.</p>
-<h2>7. Položky, které nelze vrátit</h2>
-<p>Podle zákona se právo na odstoupení od smlouvy nevztahuje na některé produkty (např. personalizované položky, po otevření zapečetěné z hygienických důvodů, rozpečetěný software/digitální obsah). Tyto případy se nevztahují na většinu našich produktů, ale budou-li to relevantní, budou výslovně označeny na stránce produktu.</p>
-<h2>8. Zjednodušený postup</h2>
+<h2>7. Zjednodušený postup</h2>
 <ol style="list-style:decimal;padding-left:1.25rem">
 <li>E-mail info@kivopick.com do 30 dnů</li>
 <li>Přijměte pokyny k vrácení</li>
 <li>Odešlete produkt do našeho skladu</li>
-<li>Přijmeme balík a ověříme jeho stav</li>
-<li>Vrácení peněz zpracujeme do 14 dnů</li>
+<li>Obdržíme balík</li>
+<li>Peníze vrátíme ve lhůtách uvedených v bodě 5</li>
 </ol>
-<h2>9. Kontakt pro vrácení peněz a vrácení</h2>
+<h2>8. Kontakt pro vrácení peněz a vrácení</h2>
 <p>Pro jakékoli informace o refundacích a vracení: info@kivopick.com</p>
 </div>
 </main>

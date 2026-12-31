@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'es', COOKIE_TEXT: 'Usamos cookies técnicas y de terceros.', COOKIE_ACCEPT: 'Aceptar', COOKIE_LEARN: 'Más información' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/es/">Inicio</a></nav>
+<nav class="site-header__nav"><a href="/">Inicio</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -38,7 +41,7 @@
 <h2>1. Identidad del Vendedor</h2>
 <p>CAPITALADV S.R.L. — Domicilio social: Corso Buenos Aires 64, 20124 Milano, Italia</p>
 <h2>2. Productos y precios</h2>
-<p>Los precios en el sitio web están en euros e incluyen el IVA. Los precios son válidos en el momento de realizar el pedido. El Vendedor se reserva el derecho de cambiar los precios en cualquier momento sin previo aviso; sin embargo, el precio aplicado es el que se muestra en el momento de realizar el pedido.</p>
+<p>Los precios se muestran en la moneda indicada en cada página de producto e incluyen el IVA. El precio aplicado es el que figura en el momento de enviar el pedido.</p>
 <h2>3. Proceso de pedido</h2>
 <p>El Comprador realiza un pedido completando el formulario en el sitio web. El pedido es confirmado telefónicamente en un plazo de 24 horas laborables por uno de nuestros operadores. La confirmación telefónica es una parte integral del proceso de compra.</p>
 <h2>4. Pago: contra reembolso</h2>
@@ -50,12 +53,10 @@
 <h2>7. Garantía legal de conformidad</h2>
 <p>Los productos están cubiertos por la garantía legal de conformidad de 24 meses prevista en los artículos 128 y siguientes del Código del Consumo italiano. La garantía cubre los defectos de conformidad existentes en el momento de la entrega.</p>
 <h2>8. Limitación de responsabilidad</h2>
-<p>CAPITALADV S.R.L. no se responsabiliza por daños derivados del uso inadecuado de los productos, modificaciones realizadas por el Comprador o incumplimiento de las instrucciones de uso. La responsabilidad del Vendedor se limita en cualquier caso al importe del pedido.</p>
+<p>CAPITALADV S.R.L. no responde de los daños causados por un uso indebido, por modificaciones del Comprador o por no seguir las instrucciones de uso. Nada en estas condiciones limita la responsabilidad del Vendedor cuando la ley no lo permite, ni los derechos legales del consumidor.</p>
 <h2>9. Ley aplicable y jurisdicción</h2>
-<p>Estos términos se rigen por la ley italiana. Para los consumidores, el tribunal competente es el del lugar de residencia o domicilio del consumidor. Para todos los demás litigios, la jurisdicción exclusiva es el Tribunal de Trento.</p>
-<h2>10. Resolución de disputas en línea (ODR)</h2>
-<p>En cumplimiento del Reglamento (UE) 524/2013, le informamos que puede acceder a la plataforma europea de resolución de disputas en línea (ODR) en: ec.europa.eu/consumers/odr.</p>
-<h2>11. Contacto</h2>
+<p>Estas condiciones se rigen por la ley italiana; el consumidor conserva además la protección de las normas imperativas de su país de residencia. Para los consumidores es competente el tribunal de su lugar de residencia o domicilio. Para las demás controversias, el Tribunal de Milán tiene competencia exclusiva.</p>
+<h2>10. Contacto</h2>
 <p>Para cualquier consulta: info@kivopick.com</p>
 </div>
 </main>

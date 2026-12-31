@@ -6,6 +6,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -13,7 +15,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Politica di Rimborso e Reso | kivopick.com</title>
-<meta name="description" content="30 giorni soddisfatti o rimborsati. Come restituire un prodotto e ottenere il rimborso completo.">
+<meta name="description" content="Reso entro 30 giorni: come restituire un prodotto e ottenere il rimborso.">
 <meta name="contact" content="info@kivopick.com">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap">
@@ -23,13 +25,14 @@
 <link rel="stylesheet" href="/assets/css/home.css">
 <script>window.SITE_CONFIG = { GEO: 'it', COOKIE_TEXT: 'Usiamo cookie tecnici e di terze parti.', COOKIE_ACCEPT: 'Accetta', COOKIE_LEARN: 'Scopri di più' };</script>
 <script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 
 <header class="site-header"><div class="site-header__inner">
   <a href="/" class="site-logo">
       <span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-  <nav class="site-header__nav"><a href="/it/">Home</a></nav>
+  <nav class="site-header__nav"><a href="/">Home</a></nav>
 </div></header>
 
 <main class="policy-page">
@@ -47,18 +50,11 @@
       <li>Numero d'ordine (lo trovi nella conferma)</li>
       <li>Prodotto da restituire</li>
       <li>Motivo del reso (opzionale ma utile per migliorare il servizio)</li>
-      <li>IBAN per il rimborso</li>
     </ul>
     <p>Ti invieremo le istruzioni dettagliate per la restituzione entro 24 ore.</p>
 
     <h2>3. Condizioni del prodotto</h2>
-    <p>Il prodotto deve essere restituito:</p>
-    <ul>
-      <li>nella confezione originale</li>
-      <li>completo di tutti gli accessori (batterie, caricabatterie, manuale, ecc.)</li>
-      <li>in stato non danneggiato</li>
-    </ul>
-    <p>Sono accettate normali tracce di prova del prodotto: il diritto di recesso prevede la possibilità di "esaminare" l'articolo come faresti in un negozio fisico.</p>
+    <p>Puoi esaminare e provare il prodotto come faresti in un negozio. Rispondi solo della diminuzione di valore dovuta a una manipolazione diversa da quella necessaria per verificarne natura, caratteristiche e funzionamento. Se possibile, restituiscilo con tutti gli accessori e nella confezione originale: non è una condizione per il recesso.</p>
 
     <h2>4. Costi di restituzione</h2>
     <p>Il costo della spedizione di ritorno è <strong>a carico del cliente</strong>, salvo i seguenti casi in cui CAPITALADV S.R.L. si fa carico anche delle spese di reso:</p>
@@ -69,7 +65,7 @@
     </ul>
 
     <h2>5. Tempi di rimborso</h2>
-    <p>Il rimborso viene erogato <strong>entro 14 giorni</strong> dal ricevimento del prodotto reso, tramite bonifico bancario sul conto indicato dal cliente. Il rimborso è completo dell'importo pagato, escluse eventuali spese di reso a carico del cliente.</p>
+    <p>Rimborsiamo tutti gli importi pagati entro 14 giorni da quando siamo informati del recesso; possiamo trattenere il rimborso finché non riceviamo il prodotto o la prova della spedizione, se precedente. Rispedisci il prodotto entro 14 giorni dalla comunicazione. Poiché il pagamento avviene in contanti alla consegna, il rimborso è effettuato con bonifico bancario: ti chiederemo l'IBAN per eseguirlo (non è necessario per avviare il reso). Le spese di restituzione a tuo carico non sono rimborsate.</p>
 
     <h2>6. Prodotto difettoso</h2>
     <p>In caso di prodotto difettoso o non conforme, hai diritto a tua scelta a:</p>
@@ -79,19 +75,17 @@
     </ul>
     <p>La <strong>garanzia legale di conformità</strong> copre i prodotti per <strong>24 mesi</strong> dalla consegna, come previsto dagli artt. 128-135 del Codice del Consumo.</p>
 
-    <h2>7. Prodotti non eleggibili al reso</h2>
-    <p>Per legge, alcuni prodotti non rientrano nel diritto di recesso (es. beni personalizzati, sigillati per motivi igienici una volta aperti, software/contenuti digitali sbloccati). Questi casi non si applicano alla maggior parte dei nostri prodotti, ma verranno segnalati esplicitamente nella scheda prodotto se rilevanti.</p>
 
-    <h2>8. Procedura semplificata</h2>
+    <h2>7. Procedura semplificata</h2>
     <ol style="list-style:decimal;padding-left:1.25rem">
       <li>Scrivi a <a href="mailto:info@kivopick.com">info@kivopick.com</a> entro 30 giorni</li>
       <li>Ricevi le istruzioni di reso</li>
       <li>Spedisci il prodotto al nostro magazzino</li>
-      <li>Riceviamo il pacco e verifichiamo le condizioni</li>
-      <li>Eseguiamo il rimborso entro 14 giorni</li>
+      <li>Riceviamo il pacco</li>
+      <li>Ti rimborsiamo nei termini indicati al punto 5</li>
     </ol>
 
-    <h2>9. Contatti per resi e rimborsi</h2>
+    <h2>8. Contatti per resi e rimborsi</h2>
     <p>Per qualsiasi informazione su rimborsi e resi: <a href="mailto:info@kivopick.com">info@kivopick.com</a></p>
   </div>
 </main>

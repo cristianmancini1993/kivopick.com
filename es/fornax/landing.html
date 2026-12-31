@@ -6,6 +6,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -13,7 +15,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Fornax™ | 79,00 €</title>
-<meta name="description" content="Corta con la nueva motosierra profesional Fornax™ cualquier tronco o rama de hasta 40 cm de forma rápida y precisa, sin cansar tus brazos">
+<meta name="description" content="Corta con la nueva motosierra profesional Fornax™ troncos y ramas de hasta 40 cm de forma rápida y precisa">
 <meta name="contact" content="info@nexofind.com">
 <meta name="theme-color" content="#14181f">
 <link rel="canonical" href="https://kivopick.com/es/fornax/landing.html">
@@ -28,7 +30,7 @@
  "@type": "Product",
  "name": "Fornax™",
  "image": "https://kivopick.com/assets/img/products/fornax/hero-v2.webp",
- "description": "Corta con la nueva motosierra profesional Fornax™ cualquier tronco o rama de hasta 40 cm de forma rápida y precisa, sin cansar tus brazos",
+ "description": "Corta con la nueva motosierra profesional Fornax™ troncos y ramas de hasta 40 cm de forma rápida y precisa",
  "brand": {
   "@type": "Brand",
   "name": "Fornax"
@@ -61,61 +63,43 @@ window.SITE_CONFIG = {
   .trim-hero h1 { font-size: 46px; line-height: 1.04; letter-spacing: -1.2px; }
 }
 </style>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
-<div class="announce-bar" role="status">AHORA -50% EN FORNAX™</div>
 <section class="trim-hero">
   <div class="trim-hero__wrap">
     <div class="trim-hero__content">
       <div class="trim-badge">✅ Envío rápido en 24/48 horas y pago a la ENTREGA</div>
       <h1>
-        Corta con la nueva motosierra profesional Fornax™ cualquier tronco o rama de hasta 40 cm
-        <span class="trim-green-highlight">de forma rápida y precisa, sin cansar tus brazos</span>
+        Corta con la nueva motosierra profesional Fornax™ troncos y ramas de hasta 40 cm
+        <span class="trim-green-highlight">de forma rápida y precisa</span>
       </h1>
-      <p class="trim-subtitle">Sin cable, sin engrasar continuamente, sin ajustes a mano: <strong>SmartSpann™ mantiene la cadena tensada automáticamente</strong> mientras sigues cortando. Con el <strong>motor brushless de 1500 W</strong>, Fornax™ corta incluso <strong>troncos duros de una sola pasada</strong>. Dos baterías ofrecen <strong>8 horas de autonomía total</strong>.</p>
+      <p class="trim-subtitle">Sin cable, sin engrasar continuamente, sin ajustes a mano: <strong>SmartSpann mantiene la cadena tensada automáticamente</strong> mientras sigues cortando. Con el <strong>motor brushless de 1500 W</strong>, Fornax™ corta incluso <strong>troncos duros</strong>.</p>
       <div class="trim-hero__image mobile-only">
-        <img decoding="async" src="/assets/img/products/fornax/hero-v2.webp" alt="Fornax™ — Corta con la nueva motosierra profesional Fornax™ cualquier tronco o rama de hasta 40 cm de forma rápida y pre" width="1000" height="1000" fetchpriority="high">
+        <img decoding="async" src="/assets/img/products/fornax/hero-v2.webp" alt="Fornax™ — Corta con la nueva motosierra profesional Fornax™ troncos y ramas de hasta 40 cm de forma rápida y pre" width="1000" height="1000" fetchpriority="high">
       </div>
       <div class="c4x-price-box">
         <div class="c4x-price-top">
-          <div class="c4x-sale-badge">-50%</div>
           <div class="c4x-price-content">
             <div class="c4x-price-row">
               <span class="c4x-new-price">79,00 €</span>
-              <span class="c4x-old-price">158,00 €</span>
             </div>
           </div>
         </div>
-        <div class="c4x-stock-bar"><div class="c4x-stock-bar-fill"></div></div>
-        <div class="c4x-stock-text">🔥 La oferta termina hoy: -50% + accesorios y envío GRATIS</div>
       </div>
       <ul class="trim-benefits">
         <li>
           <span>⛓️</span>
           <div>
             <strong>La cadena se tensa sola:</strong>
-            SmartSpann™ detecta la cadena floja y la vuelve a tensar mientras cortas.
+            SmartSpann mantiene la cadena tensa mientras cortas.
           </div>
         </li>
         <li>
           <span>🪵</span>
           <div>
-            <strong>Corta cualquier tipo de madera:</strong>
-            Los dientes diamantados atraviesan limpiamente troncos y ramas de hasta 40 cm de diámetro.
-          </div>
-        </li>
-        <li>
-          <span>🪶</span>
-          <div>
-            <strong>Ligera en la mano:</strong>
-            Solo 2,4 kg con espada y batería incluidas: así cuidas tus brazos y hombros.
-          </div>
-        </li>
-        <li>
-          <span>🔋</span>
-          <div>
-            <strong>Autonomía sin cables:</strong>
-            Con las dos baterías trabajas 8 horas en total.
+            <strong>Corta la madera:</strong>
+            Los dientes afilados de la cadena atraviesan limpiamente troncos y ramas de hasta 40 cm de diámetro.
           </div>
         </li>
         <li>
@@ -129,7 +113,7 @@ window.SITE_CONFIG = {
       <a class="trim-cta" href="#FORM">PEDIR AHORA</a>
     </div>
     <div class="trim-hero__image desktop-only">
-      <img decoding="async" src="/assets/img/products/fornax/hero-v2.webp" alt="Fornax™ — Corta con la nueva motosierra profesional Fornax™ cualquier tronco o rama de hasta 40 cm de forma rápida y pre" width="1000" height="1000" fetchpriority="high">
+      <img decoding="async" src="/assets/img/products/fornax/hero-v2.webp" alt="Fornax™ — Corta con la nueva motosierra profesional Fornax™ troncos y ramas de hasta 40 cm de forma rápida y pre" width="1000" height="1000" fetchpriority="high">
     </div>
   </div>
 </section>
@@ -146,22 +130,8 @@ window.SITE_CONFIG = {
     </div>
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">↩️</div>
-      <div class="c4x-trust-text"><strong>Devolución gratuita en un plazo de 120 días</strong></div>
+      <div class="c4x-trust-text"><strong>Devolución en un plazo de 30 días (envío de vuelta a cargo del cliente)</strong></div>
     </div>
-  </div>
-</section>
-<section class="c4x-order-stock-section">
-  <div class="c4x-stock-title">AHORA -50% EN FORNAX™</div>
-  <div class="c4x-stock-wrap">
-    <div class="c4x-stock-bar-bg">
-      <div class="c4x-stock-bar-fill"></div>
-      <div class="c4x-stock-bar-label">LA OFERTA TERMINA HOY</div>
-    </div>
-  </div>
-  <div class="c4x-warning-box">
-    <div class="c4x-warning-title">158,00 € → 79,00 €</div>
-    <div class="c4x-warning-subtitle">Hoy por solo 79,00 € en lugar de 158,00 €</div>
-    <div class="c4x-warning-text">2 baterías de iones de litio GRATIS · Cargador rápido GRATIS · 2 cadenas con dientes diamantados GRATIS · Herramientas GRATIS · Maletín de transporte GRATIS</div>
   </div>
 </section>
 <section class="t77-order" id="FORM">
@@ -195,7 +165,6 @@ window.SITE_CONFIG = {
       <h2>¿Te arden los brazos y los hombros antes incluso de terminar el primer tronco?</h2>
     </div>
     <div class="problem-image">
-      <img decoding="async" loading="lazy" src="/assets/img/products/fornax/problema.webp" alt="Hombre agotado arrodillado en el jardín sujetándose el hombro dolorido, delante de él una motosierra vieja y pesada, dos troncos y un montón de ramas" width="1000" height="1000">
     </div>
     <div class="problem-copy">
       <p>Sábado por la mañana en el jardín, delante de ti una montaña de ramas y un tronco grueso. Al poco rato te arden los brazos y los hombros, la espalda te tira, las manos tiemblan. La sierra vieja pesa como el plomo y la cadena ya vuelve a estar floja. Así que: apagar la sierra, buscar la llave, volver a tensarla. Y aún no has hecho ni la mitad.</p>
@@ -217,13 +186,12 @@ window.SITE_CONFIG = {
 <section class="t77bx-sec t77bx-sec--light" style="background:linear-gradient(150deg,#e8f3ec 0%,#f4faf6 55%,#eef6f1 100%)">
   <div class="t77bx-wrap">
     <div class="t77bx-head">
-      <div class="t77bx-eyebrow"><span></span>SmartSpann™: tensado automático de la cadena mediante sensor</div>
+      <div class="t77bx-eyebrow"><span></span>SmartSpann: tensado automático de la cadena</div>
       <h2 style="color:#151515">Las motosierras convencionales te frenan. Fornax™ simplemente sigue cortando.</h2>
     </div>
     <div class="t77bx-media">
       <div class="t77bx-frame">
-        <img decoding="async" loading="lazy" src="/assets/img/products/fornax/meccanismo.webp" alt="Vista en corte de la motosierra a batería Fornax™ con el motor brushless, la transmisión, la electrónica y la batería en su interior" width="1000" height="1000">
-        <span class="t77bx-chip">⚙️ SmartSpann™</span>
+        <span class="t77bx-chip">⚙️ SmartSpann</span>
       </div>
     </div>
     <div class="t77bx-body">
@@ -232,19 +200,19 @@ window.SITE_CONFIG = {
         <div class="t77bx-card t77bx-card--key">
           <div class="t77bx-ic">⛓️</div>
           <div class="t77bx-txt">
-            <strong>SmartSpann™ vuelve a tensar la cadena mientras cortas.</strong>
-            El sensor integrado detecta cuándo la cadena pierde tensión y la reajusta automáticamente. Tus manos no se despegan de la empuñadura.
+            <strong>SmartSpann vuelve a tensar la cadena mientras cortas.</strong>
+            El tensado es automático. Tus manos no se despegan de la empuñadura.
           </div>
         </div>
         <div class="t77bx-card">
           <div class="t77bx-ic">🪚</div>
           <div class="t77bx-txt">
-            <strong>Fornax™ aporta la potencia; SmartSpann™, la tensión correcta de la cadena.</strong>
-            Un motor de 1500 W y dos baterías con 8 horas de autonomía total: fuerza y resistencia para trabajos largos.
+            <strong>Fornax™ aporta la potencia; SmartSpann, la tensión correcta de la cadena.</strong>
+            Un motor de 1500 W y dos baterías: fuerza y resistencia para trabajos largos.
           </div>
         </div>
       </div>
-      <p class="t77bx-note">Piensa en tu bicicleta: si la cadena está floja, traquetea y se sale, y tienes que bajarte. SmartSpann™ es como una bicicleta que mantiene su cadena tensa ella sola mientras ruedas.</p>
+      <p class="t77bx-note">Piensa en tu bicicleta: si la cadena está floja, traquetea y se sale, y tienes que bajarte. SmartSpann es como una bicicleta que mantiene su cadena tensa ella sola mientras ruedas.</p>
       <div class="t77bx-final">Menos apretar tornillos. <b>Más cortar.</b></div>
     </div>
   </div>
@@ -257,29 +225,20 @@ window.SITE_CONFIG = {
     </div>
     <div class="t77bn-rows">
       <div class="t77bn-row">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/fornax/benefit-motor.webp" alt="Potente motor brushless de 1500 W" width="400" height="400">
-        </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">⚡</div>
           <h3>Potente motor brushless de 1500 W</h3>
-          <p>El potente motor brushless de última generación de 1500 W garantiza cortes limpios y precisos en poco tiempo, sin cansar las manos, ofreciendo el máximo rendimiento y fiabilidad El sistema de protección con disipación rápida del calor evita que el motor se sobrecaliente o se dañe incluso con un uso prolongado</p>
+          <p>El potente motor brushless de última generación de 1500 W garantiza cortes limpios y precisos en poco tiempo. El sistema de protección con disipación rápida del calor ayuda a disipar el calor del motor</p>
         </div>
       </div>
       <div class="t77bn-row t77bn-row--rev">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/fornax/benefit-akku.webp" alt="8 horas de autonomía total" width="600" height="600">
-        </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">🔋</div>
-          <h3>8 horas de autonomía total</h3>
-          <p>Las dos baterías de litio de mayor capacidad incluidas en el kit garantizan una autonomía total de 8 horas, ideales para terminar sin problemas incluso los trabajos más largos el cargador rápido permite una recarga rápida en 1 hora</p>
+          <h3>2 baterías incluidas</h3>
+          <p>El kit incluye dos baterías de litio y un cargador rápido: usas una mientras la otra se carga.</p>
         </div>
       </div>
       <div class="t77bn-row">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/fornax/benefit-schmierung.webp" alt="Lubricación automática" width="400" height="400">
-        </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">🛢️</div>
           <h3>Lubricación automática</h3>
@@ -287,23 +246,10 @@ window.SITE_CONFIG = {
         </div>
       </div>
       <div class="t77bn-row t77bn-row--rev">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/fornax/benefit-kette.webp" alt="Dientes diamantados para cualquier tipo de madera" width="400" height="400">
-        </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">⛓️</div>
-          <h3>Dientes diamantados para cualquier tipo de madera</h3>
-          <p>La cadena con dientes diamantados y lubricación automática corta sin esfuerzo cualquier tipo de madera de hasta 40 cm de diámetro La tensión de la cadena se ajusta automáticamente gracias a un sensor que detecta la pérdida de tensión, sin que tengas que interrumpir el trabajo</p>
-        </div>
-      </div>
-      <div class="t77bn-row">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/fornax/hero.webp" alt="Solo 2,4 kg de peso" width="600" height="600">
-        </div>
-        <div class="t77bn-c">
-          <div class="t77bn-ic">🪶</div>
-          <h3>Solo 2,4 kg de peso</h3>
-          <p>El reducido peso de 2,4 kg, incluidas espada y batería, cuida tus brazos y hombros incluso después de horas de uso</p>
+          <h3>Cadena afilada para madera</h3>
+          <p>La cadena con dientes afilados y lubricación automática corta la madera de hasta 40 cm de diámetro. La tensión de la cadena se ajusta automáticamente</p>
         </div>
       </div>
     </div>
@@ -317,7 +263,7 @@ window.SITE_CONFIG = {
     <div class="kit-header">
       <div class="kit-label">📦 Esto es lo que contiene tu paquete</div>
       <h2>Pide ahora Fornax™ y recibe:</h2>
-      <p>2 años de garantía + 1 año más si pides hoy</p>
+      <p>2 años de garantía</p>
     </div>
     <div class="kit-table">
       <div class="kit-table-header">
@@ -325,39 +271,39 @@ window.SITE_CONFIG = {
         <div>Para qué te sirve</div>
       </div>
       <div class="kit-row">
-        <div class="kit-component">🪚 1 Fornax™ con un -50% de descuento</div>
-        <div class="kit-benefit">Tu motosierra profesional a batería corta cualquier tipo de madera y troncos de hasta 40 cm de diámetro.</div>
+        <div class="kit-component">🪚 1 Fornax™</div>
+        <div class="kit-benefit">Tu motosierra profesional a batería corta la madera y troncos de hasta 40 cm de diámetro.</div>
       </div>
       <div class="kit-row">
-        <div class="kit-component">🔋 2 baterías de litio de mayor capacidad</div>
-        <div class="kit-benefit">Con mayor capacidad, juntas ofrecen 8 horas de autonomía total: cambias la batería y sigues cortando sin más.</div>
+        <div class="kit-component">🔋 2 baterías de litio</div>
+        <div class="kit-benefit">Cambias la batería y sigues cortando sin más.</div>
       </div>
       <div class="kit-row">
-        <div class="kit-component">🔌 1 cargador rápido GRATIS</div>
+        <div class="kit-component">🔌 1 cargador rápido</div>
         <div class="kit-benefit">Recarga rápidamente tus baterías para que tu Fornax™ vuelva a estar lista enseguida.</div>
       </div>
       <div class="kit-row">
-        <div class="kit-component">⛓️ 2 cadenas con dientes diamantados GRATIS</div>
-        <div class="kit-benefit">De acero templado de alta resistencia con dientes diamantados: así cortas cualquier tipo de madera de forma limpia y precisa.</div>
+        <div class="kit-component">⛓️ 2 cadenas con dientes afilados</div>
+        <div class="kit-benefit">De acero templado de alta resistencia con dientes afilados: así cortas la madera de forma limpia y precisa.</div>
       </div>
       <div class="kit-row">
         <div class="kit-component">📘 Manual de instrucciones en español</div>
         <div class="kit-benefit">Todo el manejo de tu Fornax™ explicado en español para que puedas empezar de inmediato.</div>
       </div>
       <div class="kit-row">
-        <div class="kit-component">🧤 Guantes profesionales GRATIS</div>
+        <div class="kit-component">🧤 Guantes profesionales</div>
         <div class="kit-benefit">Protegen tus manos al cortar ramas y troncos.</div>
       </div>
       <div class="kit-row">
-        <div class="kit-component">🥽 Gafas de protección GRATIS</div>
+        <div class="kit-component">🥽 Gafas de protección</div>
         <div class="kit-benefit">Protegen tus ojos del serrín y de las astillas de madera que salen despedidas al cortar.</div>
       </div>
       <div class="kit-row">
-        <div class="kit-component">🛢️ Kit de lubricación GRATIS</div>
+        <div class="kit-component">🛢️ Kit de lubricación</div>
         <div class="kit-benefit">Llena con él el depósito de aceite, pulsa el botón y la cadena se lubrica automáticamente.</div>
       </div>
       <div class="kit-row">
-        <div class="kit-component">🧰 Maletín de transporte GRATIS</div>
+        <div class="kit-component">🧰 Maletín de transporte</div>
         <div class="kit-benefit">Transporta tu Fornax™ cómodamente y guárdala ordenada después del trabajo.</div>
       </div>
     </div>
@@ -375,7 +321,7 @@ window.SITE_CONFIG = {
     <div class="faq-list">
       <details class="faq-item" open>
         <summary><span>¿Dónde puedo comprar Fornax™?</span><strong>+</strong></summary>
-        <div class="faq-answer">Fornax™ está disponible en exclusiva solo online a través de esta página web. Tenga cuidado de no caer en posibles estafas y falsificaciones de baja calidad que se ofrecen fuera de esta página.</div>
+        <div class="faq-answer">Puedes pedir Fornax™ online a través de esta página web.</div>
       </details>
       <details class="faq-item">
         <summary><span>¿Puedo pagar a la entrega?</span><strong>+</strong></summary>
@@ -387,7 +333,7 @@ window.SITE_CONFIG = {
       </details>
       <details class="faq-item">
         <summary><span>¿Tiene garantía Fornax™?</span><strong>+</strong></summary>
-        <div class="faq-answer">Fornax™ tiene una garantía de satisfacción de 60 días con devolución del dinero y 2 años de garantía y asistencia en España.</div>
+        <div class="faq-answer">Puedes devolver Fornax™ en un plazo de 30 días desde la entrega (el envío de vuelta corre a cargo del cliente, salvo producto defectuoso o erróneo). Tiene 2 años de garantía.</div>
       </details>
       <details class="faq-item">
         <summary><span>¿Qué asistencia recibo después del pedido?</span><strong>+</strong></summary>

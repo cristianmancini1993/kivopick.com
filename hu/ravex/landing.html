@@ -6,6 +6,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -13,19 +15,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RAVEX™ — Akkus fűkasza, teljes készlet</title>
-<meta name="description" content="RAVEX™: vág, szegélyez és formáz 2 akkumulátorral, kefe nélküli motorral és pengeszettel. 1,2 kg, utánvét, szállítás 24/48 óra.">
+<meta name="description" content="RAVEX™: vág, szegélyez és formáz 2 akkumulátorral, kefe nélküli motorral és pengeszettel, utánvét, szállítás 24/48 óra.">
 <meta name="contact" content="info@kivopick.com">
 <meta name="theme-color" content="#007e41">
 <link rel="canonical" href="https://kivopick.com/hu/ravex/landing.html">
-<link rel="alternate" hreflang="es" href="https://kivopick.com/es/ravex/landing.html">
 <link rel="alternate" hreflang="hu" href="https://kivopick.com/hu/ravex/landing.html">
-<link rel="alternate" hreflang="pl" href="https://kivopick.com/pl/ravex/landing.html">
-<link rel="alternate" hreflang="ro" href="https://kivopick.com/ro/ravex/landing.html">
-<link rel="alternate" hreflang="x-default" href="https://kivopick.com/es/ravex/landing.html">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:type" content="product">
 <meta property="og:title" content="RAVEX™ — Teljes készlet 24 900 Ft-ért">
-<meta property="og:description" content="300 m² kert egyetlen töltéssel. 2 akkumulátor, kefe nélküli motor, utánvét.">
+<meta property="og:description" content="Rendezett kert benzin nélkül. 2 akkumulátor, kefe nélküli motor, utánvét.">
 <meta property="og:image" content="https://kivopick.com/assets/img/products/ravex/hero.webp?v=e82ad2ed">
 <meta property="og:url" content="https://kivopick.com/hu/ravex/landing.html">
 <meta name="twitter:card" content="summary_large_image">
@@ -43,7 +41,7 @@
   "@type": "Product",
   "name": "RAVEX",
   "image": "https://kivopick.com/assets/img/products/ravex/hero.webp?v=e82ad2ed",
-  "description": "Akkus fűkasza kefe nélküli motorral, 2 akkumulátorral és pengeszettel: automatikus damil, 40 fogas tárcsa, 3 fogas tárcsa és multifunkciós penge. Csak 1,2 kg.",
+  "description": "Akkus fűkasza kefe nélküli motorral, 2 akkumulátorral és pengeszettel: automatikus damil, 40 fogas tárcsa, 3 fogas tárcsa és multifunkciós penge.",
   "brand": { "@type": "Brand", "name": "RAVEX" },
   "offers": {
     "@type": "Offer",
@@ -78,9 +76,9 @@ window.SITE_CONFIG = {
 </script>
 <script src="/assets/js/tracking.js" defer></script>
 <script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body class="ravex">
-<div class="announce-bar" role="status">MA 50% KEDVEZMÉNY</div>
 
 <section class="trim-hero">
   <div class="trim-hero__wrap">
@@ -89,67 +87,49 @@ window.SITE_CONFIG = {
         ✅ Utánvét · Szállítás 24/48 óra
       </div>
       <h1>
-        300 m² kert egyetlen töltéssel.
+        Rendezett kert benzin nélkül.
         <span class="trim-green-highlight">
           Végleg búcsú a benzintől, a keveréktől és a berántástól.
         </span>
       </h1>
       <p class="trim-subtitle">
-        RAVEX™: Vág, szegélyez és formáz milliméteres pontossággal. Felejtse el a régi szerszámok kínját: mindössze <b>1,2 kg</b> és <b>2 darab 48V-os lítiumion-akkumulátor</b> erejével a gyepápolás gyors és könnyű. Tiszta teljesítmény, nulla akadály.
+        RAVEX™: Vág, szegélyez és formáz. Felejtse el a régi szerszámok kínját: <b>2 darab 48V-os lítiumion-akkumulátor</b> erejével a gyepápolás gyors és könnyű. Tiszta teljesítmény, nulla akadály.
       </p>
       <div class="trim-hero__image mobile-only">
-        <img decoding="async" src="/assets/img/products/ravex/hero.webp?v=e82ad2ed" alt="RAVEX teljes készlet" width="1254" height="1254" fetchpriority="high">
+        <img decoding="async" src="/assets/img/products/ravex/hero.webp?v=e82ad2ed" alt="RAVEX akkumulátorok és motoregység" width="1254" height="1254" fetchpriority="high">
       </div>
       <div class="c4x-price-box">
         <div class="c4x-price-top">
-          <div class="c4x-sale-badge">-50%</div>
           <div class="c4x-price-content">
             <div class="c4x-price-row">
               <span class="c4x-new-price">24 900 Ft</span>
-              <span class="c4x-old-price">49 800 Ft</span>
             </div>
           </div>
         </div>
-        <div class="c4x-stock-bar">
-          <div class="c4x-stock-bar-fill"></div>
-        </div>
-        <div class="c4x-stock-text">🔥 Csak <strong>7 darab</strong> maradt ezen az áron</div>
       </div>
       <ul class="trim-benefits">
         <li>
           <span>🔋</span>
           <div>
-            <strong>2 akkumulátor ajándékba = folyamatos munka szünet nélkül.</strong>
-            Az egyik dolgozik, a másik töltődik. Soha nem áll meg a kert közepén lemerült akkuval.
-          </div>
+            <strong>2 akkumulátor a készletben = folyamatos munka szünet nélkül.</strong> Amíg az egyik akkumulátort használja, a másik töltődhet.</div>
         </li>
         <li>
           <span>⚙️</span>
           <div>
-            <strong>Kefe nélküli 3500W motor — 3-szor tovább bírja.</strong>
-            Nincs kopó alkatrész, nincs karbantartás, nincs szerelő. Bekapcsolja, és évekig megy.
-          </div>
+            <strong>Kefe nélküli motor.</strong> Nincs cserélendő szénkefe, és nem kell keveréket készíteni.</div>
         </li>
         <li>
           <span>🪚</span>
           <div>
-            <strong>Pengecsere 10 másodperc alatt, szerszám nélkül.</strong>
+            <strong>Cserélhető pengék.</strong>
             Automatikus damil, 40 fogas tárcsa, 3 fogas tárcsa, multifunkciós penge. Egy készlet fűre, bozótra, bokorra és szegélyre.
-          </div>
-        </li>
-        <li>
-          <span>🔇</span>
-          <div>
-            <strong>Csak 70 dB zaj.</strong>
-            A benzines fűkasza 95–105 dB. Szombaton 8-kor dolgozhat a szomszédok ébresztése nélkül.
           </div>
         </li>
         <li>
           <span>💸</span>
           <div>
             <strong>Egy töltés kevesebb mint 60 Ft</strong>
-            Isten veled, olajos benzines kannák. Az első hónap megtakarítása már fedezi a készlet egy részét.
-          </div>
+            Isten veled, olajos benzines kannák.</div>
         </li>
       </ul>
       <a href="#FORM" class="trim-cta">
@@ -162,14 +142,14 @@ window.SITE_CONFIG = {
       </div>
     </div>
     <div class="trim-hero__image desktop-only">
-      <img decoding="async" src="/assets/img/products/ravex/hero.webp?v=e82ad2ed" alt="RAVEX teljes készlet" width="1254" height="1254">
+      <img decoding="async" src="/assets/img/products/ravex/hero.webp?v=e82ad2ed" alt="RAVEX akkumulátorok és motoregység" width="1254" height="1254">
     </div>
   </div>
 </section>
 
 <section class="c4x-trust-box">
   <div class="c4x-trust-header">
-    BIZTONSÁGOS VÁSÁRLÁS • EXPRESSZ SZÁLLÍTÁS • TELJES GARANCIA
+    BIZTONSÁGOS VÁSÁRLÁS • EXPRESSZ SZÁLLÍTÁS • 2 ÉV GARANCIA
   </div>
   <div class="c4x-trust-list">
     <div class="c4x-trust-item">
@@ -189,45 +169,19 @@ window.SITE_CONFIG = {
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">🔒</div>
       <div class="c4x-trust-text">
-        <strong>Védett vásárlás</strong><br>
-        Személyes adatai 100%-ban védettek
+        <strong>Védett vásárlás</strong><br> Adatait az Adatvédelmi irányelvek szerint kezeljük
       </div>
     </div>
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">🛡️</div>
       <div class="c4x-trust-text">
         <strong>2 év garancia</strong><br>
-        Gond nélkül visszaküldheti 30 napon belül
+        Visszaküldheti 30 napon belül (a visszaküldés a vásárlót terheli)
       </div>
     </div>
   </div>
 </section>
 
-<section class="c4x-order-stock-section">
-  <div class="c4x-stock-title">
-    Még elérhető darabok
-  </div>
-  <div class="c4x-stock-wrap">
-    <div class="c4x-stock-bar-bg">
-      <div class="c4x-stock-bar-fill" style="width:40%;"></div>
-    </div>
-    <div class="c4x-stock-bar-label">
-        MÁR CSAK <span>7</span> DARAB VAN
-      </div>
-  </div>
-  <div class="c4x-warning-box">
-    <div class="c4x-warning-title">Fontos!</div>
-    <div class="c4x-warning-subtitle">
-      A raktár gyorsan ürül!
-    </div>
-    <div class="c4x-warning-text">
-      Éppen most sok más vásárló is ezt a terméket nézi: ezért fogynak ilyen gyorsan a darabok.
-    </div>
-    <div class="c4x-warning-text c4x-warning-text-last">
-      Rendeljen most, és biztosítson be egyet az utolsó darabok közül a mai akciós áron.
-    </div>
-  </div>
-</section>
 
 <section class="tx-form-section" id="FORM">
   <div class="tx-form-card">
@@ -268,10 +222,6 @@ window.SITE_CONFIG = {
       </h2>
     </div>
 
-    <div class="problem-image">
-      <img decoding="async" loading="lazy" src="/assets/img/products/ravex/problema.webp?v=785c058b" alt="Olcsó kerti szerszámok, amelyek nem tartják a szavukat">
-    </div>
-
     <div class="problem-content">
       <p>
         A forgatókönyvet kívülről fújod. Rendelsz egy olcsó fűkaszát az interneten.
@@ -289,14 +239,6 @@ window.SITE_CONFIG = {
         mindig a legrosszabb pillanatban mondja fel a szolgálatot, és minden indítás
         külön küzdelem a berántózsinórral.
       </p>
-
-      <div class="problem-truth">
-        <span>❌</span>
-        <p>
-          Ennek semmi köze a balszerencséhez.<br>
-          <strong>A valóság az, hogy a bóvli szerszámokat nem arra tervezik, hogy évekig bírják — hanem arra, hogy hamarosan újat kelljen venned.</strong>
-        </p>
-      </div>
     </div>
 
     <div class="problem-cta"><a href="#FORM" class="t77bn-cta">Szerezd be most a RAVEX-edet ↓</a></div>
@@ -314,39 +256,29 @@ window.SITE_CONFIG = {
 
     <div class="t77bx-media">
       <div class="t77bx-frame">
-        <img decoding="async" loading="lazy" src="/assets/img/products/ravex/meccanismo.webp?v=78701521" alt="RAVEX és a kefenélküli motorja">
+        <img decoding="async" loading="lazy" src="/assets/img/products/ravex/meccanismo.webp?v=78701521" alt="RAVEX: vágófej">
         <span class="t77bx-chip">⚙️ Brushless motor</span>
       </div>
     </div>
 
     <div class="t77bx-body">
-      <p class="t77bx-lead">
-        A hagyományos motorokban szénkefék dolgoznak, és ez az anyag eleve arra született, hogy elhasználódjon. 18–24 hónapnyi munka után visszaesik az erő. Felmegy a hőmérséklet. Egy nap pedig az egész leáll.
-      </p>
+      <p class="t77bx-lead">A hagyományos motorokban szénkefék dolgoznak, amelyek idővel elkopnak.</p>
 
       <div class="t77bx-cards">
         <div class="t77bx-card t77bx-card--key">
           <div class="t77bx-ic">✅</div>
           <div class="t77bx-txt">
-            <strong>A brushless motorban egyetlen kefe sincs.</strong>
-            Nulla kefe = nulla kopó belső súrlódás = nulla teljesítményveszteség szezonról szezonra.
+            <strong>A brushless motorban egyetlen kefe sincs.</strong> Szénkefe nélkül nincs ellenőrizendő vagy cserélendő kefe.
           </div>
         </div>
 
         <div class="t77bx-card">
           <div class="t77bx-ic">🔧</div>
           <div class="t77bx-txt">
-            <strong>Pontosan ilyen motor dolgozik a RAVEX-ben.</strong>
-            Ezért jóval tovább marad használható, mint a megszokott olcsó fűnyírók.
+            <strong>Pontosan ilyen motor dolgozik a RAVEX-ben.</strong> Egy gombbal indul, keverék és berántózsinór nélkül.
           </div>
         </div>
       </div>
-
-      <p class="t77bx-note">
-        Ugyanez a különbség választja el a benzines motort a nagy teljesítményű elektromostól: kevesebb egymáson súrlódó alkatrész, nagyobb hatásfok, tartósabb működés.
-      </p>
-
-      <div class="t77bx-final">Ez nem reklámszöveg. <b>Itt a mérnöki munka beszél.</b></div>
     </div>
 
     <div class="t77bx-cta"><a href="#FORM" class="t77bn-cta">Szerezd meg most a RAVEX-edet ↓</a></div>
@@ -360,47 +292,34 @@ window.SITE_CONFIG = {
     <div class="t77bn-head">
       <div class="t77bn-label">✅ Amit tényleg nyersz vele</div>
       <h2>Ez az a fűkasza, ami visszaadja a hétvégédet</h2>
-      <p>Ritkábban állsz le, ritkábban babrálsz vele, és a zaj is a töredékére csökken. A kert pedig jóval hamarabb néz ki rendezetten.</p>
+      <p>Nincs keverék, nincs berántózsinór, és halkabb, mint egy benzinmotor.</p>
     </div>
 
     <div class="t77bn-rows">
 
       <div class="t77bn-row">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/ravex/benefit1.webp?v=725b9889" alt="Gyep rendben rövid idő alatt">
-        </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">⏱️</div>
           <h3>Többé nem a kert viszi el a szabad napjaidat</h3>
           <p>Ha a gép bírja szusszal, és nem küld percenként kényszerszünetre, a kert rendben tartása nem lesz teher. 2 akku és 4 penge tartozik hozzá, mind pillanatok alatt cserélhető: úgy haladsz vágásról vágásra, hogy közben se tölteni, se másik szerszámért szaladni nem kell.</p>
-          <div class="t77bn-hl">Egy 300 m²-es telekkel egy óránál rövidebb idő alatt végzel.</div>
           <p>Hogy a felszabaduló óráidat mire használod, már a te dolgod.</p>
         </div>
       </div>
 
       <div class="t77bn-row t77bn-row--rev">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/ravex/benefit2.webp?v=0109333f" alt="Fűkasza, ami nem kér karbantartást">
-        </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">🔧</div>
-          <h3>Ez lesz az utolsó fűkasza, amire szervizt fizetsz</h3>
-          <p>A szénkefe nélküli motorban egyszerűen nincs kopó alkatrész. Az akkukat pedig darabonként pótolhatod — nem kell újra megvenned az egész szettet.</p>
-          <div class="t77bn-hl">Bárhol kapható alkatrészek. Aprópénzből. Semmi idegeskedés.</div>
-          <p>A pengék szabványos méretben készülnek: megrendeled netről, vagy leemeled a legközelebbi vasbolt polcáról. Három évvel a szett megvásárlása után a karbantartás összesen nulla forint volt.</p>
+          <h3>Kevesebb karbantartás</h3>
+          <p>A kefe nélküli motorban nincs gyújtógyertya, üzemanyagszűrő és porlasztó. Az akkumulátorok egyenként cserélhetők.</p>
         </div>
       </div>
 
       <div class="t77bn-row">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/ravex/benefit3.webp?v=7d506f1d" alt="Alacsony zajú fűnyíró a kertbe">
-        </div>
         <div class="t77bn-c">
-          <div class="t77bn-ic">🔇</div>
-          <h3>Akkor kaszálj, amikor neked kényelmes. Utána nem kell magyarázkodnod a szomszédoknak.</h3>
-          <p>Mindössze 70 dB, annyi, mint amikor két ember hevesen vitázik. Egy benzines gép 95–105 dB-en dolgozik: az nagyjából egy útfúró hangereje.</p>
-          <div class="t77bn-hl">Szombat reggel 8-kor nekilátsz, és közben az egész ház nyugodtan alszik tovább.</div>
-          <p>A RAVEX-szel a virágágyások szélét is körbevágod: se füldugó, se panaszkodó szomszéd. A kertészkedés megint jó móka lesz.</p>
+          <div class="t77bn-ic">🔋</div>
+          <h3>Benzin és füst nélkül</h3>
+<p>Akkumulátorral működik: nincs keverék, nincs kipufogógáz és nincs berántózsinór.</p>
+          <div class="t77bn-hl">Egy gombnyomás, és indul.</div>
         </div>
       </div>
 
@@ -424,7 +343,7 @@ window.SITE_CONFIG = {
   <div class="tx-cmp-header">
     <div class="tx-cmp-label">⚖️ Az összevetés</div>
     <h2>Benzinmotor vagy RAVEX: már az első méternél érzed a különbséget</h2>
-    <p>A kert ugyanúgy rendben lesz. Feleannyi izzadsággal, tankolás nélkül.</p>
+    <p>Ugyanaz a kert, benzin és tankolás nélkül.</p>
   </div>
   <div class="tx-cmp-table">
     <div class="tx-cmp-table-header">
@@ -440,13 +359,9 @@ window.SITE_CONFIG = {
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Tömeg</div>
       <div class="tx-cmp-no">Húzza a vállad, a derekad bánja</div>
-      <div class="tx-cmp-yes">✅ Mindössze 1,2 kg, vállheveder is jár hozzá</div>
+      <div class="tx-cmp-yes">✅ Heveder a csomagban</div>
     </div>
-    <div class="tx-cmp-row">
-      <div class="tx-cmp-comp">Zajszint</div>
-      <div class="tx-cmp-no">95–105 dB</div>
-      <div class="tx-cmp-yes">✅ Csak 70 dB — szombat reggel 8-kor is nyugodtan nekiállhatsz</div>
-    </div>
+    
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Üzemeltetési költség</div>
       <div class="tx-cmp-no">Örökös benzinvásárlás és olajkeverés</div>
@@ -455,7 +370,7 @@ window.SITE_CONFIG = {
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Szerviz</div>
       <div class="tx-cmp-no">Gyújtógyertya, légszűrő, porlasztó, szervizszámla</div>
-      <div class="tx-cmp-yes">✅ Szénkefe nélküli motor: nincs benne kopó alkatrész</div>
+      <div class="tx-cmp-yes">✅ Kefe nélküli motor: nincs gyertya és porlasztó</div>
     </div>
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Felszereltség</div>
@@ -484,15 +399,15 @@ window.SITE_CONFIG = {
         <div>Mit tartalmaz</div>
         <div>Miért számít</div>
       </div>
-      <div class="kit-row"><div class="kit-component">⚙️ Alapgép 48V-os, szénkefe nélküli motorral</div><div class="kit-benefit">Nincs rajta mit karbantartani, évekig kitart — ez az a darab, ami mindent eldönt</div></div>
-      <div class="kit-row"><div class="kit-component">🔋 2 db 48V-os LiPo akku, mindkettő a dobozban</div><div class="kit-benefit">Amíg az egyik vág, a másik a töltőn van — nincs kényszerszünet</div></div>
+      <div class="kit-row"><div class="kit-component">⚙️ Alapgép 48V-os, szénkefe nélküli motorral</div><div class="kit-benefit">Kefe nélküli motor, cserélendő szénkefe nélkül</div></div>
+      <div class="kit-row"><div class="kit-component">🔋 2 db 48V-os akku, mindkettő a dobozban</div><div class="kit-benefit">Amíg az egyik vág, a másik a töltőn van — nincs kényszerszünet</div></div>
       <div class="kit-row"><div class="kit-component">⚡ Gyorstöltő: 60–90 perc</div><div class="kit-benefit">Ebédszünetben ráteszed, délutánra újra tele</div></div>
       <div class="kit-row"><div class="kit-component">🌿 Damilfej automata adagolással</div><div class="kit-benefit">Magas fűhöz és éles szegélyekhez — 1,6 mm-es damil, bárhol pótolható</div></div>
-      <div class="kit-row"><div class="kit-component">🪚 40 fogas fémtárcsa</div><div class="kit-benefit">Cserjéhez, bozóthoz, kemény szárakhoz — átmegy mindenen</div></div>
-      <div class="kit-row"><div class="kit-component">🔩 3 fogas acéltárcsa</div><div class="kit-benefit">Tuskóhoz és gyökérhez — ez a penge viszi a durva melót</div></div>
+      <div class="kit-row"><div class="kit-component">🪚 40 fogas fémtárcsa</div><div class="kit-benefit">Vékony cserjékhez és bozóthoz</div></div>
+      <div class="kit-row"><div class="kit-component">🔩 3 fogas acéltárcsa</div><div class="kit-benefit">Sűrű gazhoz és szederindához</div></div>
       <div class="kit-row"><div class="kit-component">✂️ Többfunkciós vágópenge</div><div class="kit-benefit">Sűrű gyepen is egyenletes, tiszta felület</div></div>
-      <div class="kit-row"><div class="kit-component">🎽 Méretre állítható heveder + támasztókerekek</div><div class="kit-benefit">Szétosztja a terhelést — órákig dolgozol úgy, hogy nem fájdul bele a karod</div></div>
-      <div class="kit-row"><div class="kit-component">🧵 Tartalék damil, 5 színben</div><div class="kit-benefit">Szabványos méret — sosem fogysz ki a damilból</div></div>
+      <div class="kit-row"><div class="kit-component">🎽 Méretre állítható heveder + támasztókerekek</div><div class="kit-benefit">Segít elosztani a súlyt a vállakon</div></div>
+      <div class="kit-row"><div class="kit-component">🧵 Tartalék damil</div><div class="kit-benefit">Szabványos méret — sosem fogysz ki a damilból</div></div>
     </div>
   </div>
 </section>
@@ -508,15 +423,15 @@ window.SITE_CONFIG = {
     <div class="faq-list">
       <details class="faq-item" open>
         <summary><span>Volt már akkus fűkaszám, és csak csalódás lett belőle.</span><strong>+</strong></summary>
-        <div class="faq-answer">Értjük. A piacon a legtöbb gép szénkefés motorral megy, ami 18 hónap alatt elhasználódik. A RAVEX-ben kefe nélküli motor dolgozik — ez akár 3-szor hosszabb élettartamot jelent. Pontosan ez választja el az eldobható kütyüt az évekig kitartó szerszámtól.</div>
+        <div class="faq-answer">A RAVEX kefe nélküli motorral működik, nincs benne cserélendő szénkefe. 30 napig kipróbálhatja a visszaküldési feltételek szerint.</div>
       </details>
       <details class="faq-item">
         <summary><span>Bírja majd a sűrű bozótot és a kemény szárú növényeket?</span><strong>+</strong></summary>
-        <div class="faq-answer">A 3 fogas acéltárcsát kifejezetten a durvább munkához tervezték: tuskó, gyökér, kemény szárú gaz. 48V-tal és kefe nélküli motorral a RAVEX pont annyi nyomatékot biztosít, amennyi az otthoni, intenzív kerti munkához kell. Ez nem játékszer.</div>
+        <div class="faq-answer">A 3 fogas acéltárcsa sűrű gazhoz és szederindához készült. Ne használja tuskón, gyökéren vagy fán.</div>
       </details>
       <details class="faq-item">
         <summary><span>Mi történik, ha 2 év múlva feladja az akkumulátor?</span><strong>+</strong></summary>
-        <div class="faq-answer">Akkor egyszerűen kicseréled a 48V-os akkut, és nem kell újra megvenned az egész készletet. Maga a gép évekig bírja: mindig csak azt pótolod, amire épp szükség van.</div>
+        <div class="faq-answer">Elég csak az akkumulátort cserélni, nem kell újra megvenni az egész készletet.</div>
       </details>
       <details class="faq-item">
         <summary><span>Nem szeretek úgy fizetni, hogy még nem is láttam a terméket.</span><strong>+</strong></summary>
@@ -524,7 +439,7 @@ window.SITE_CONFIG = {
       </details>
       <details class="faq-item">
         <summary><span>És ha mégsem leszek elégedett vele?</span><strong>+</strong></summary>
-        <div class="faq-answer">30 napon át kipróbálhatod. Ha bármilyen okból nem válik be, a visszaküldési feltételek szerint visszakérheted a pénzed. Semmit nem kockáztatsz.</div>
+        <div class="faq-answer">30 napon át kipróbálhatod. Ha bármilyen okból nem válik be, a visszaküldési feltételek szerint visszakérheted a pénzed. A visszaküldés költsége a vásárlót terheli, kivéve hibás vagy tévesen küldött termék esetén.</div>
       </details>
     </div>
     <div class="faq-trust-box">

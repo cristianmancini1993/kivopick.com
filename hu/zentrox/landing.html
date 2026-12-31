@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -14,7 +16,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>ZENTROX™ — Akkus fűkasza, teljes készlet</title>
-<meta content="ZENTROX™: vág, szegélyez és formáz 2 akkumulátorral, kefe nélküli motorral és pengeszettel. 1,2 kg, utánvét, szállítás 24/48 óra." name="description"/>
+<meta content="ZENTROX™: vág, szegélyez és formáz 2 akkumulátorral, kefe nélküli motorral és pengeszettel, utánvét, szállítás 24/48 óra." name="description"/>
 <meta content="info@kivopick.com" name="contact"/>
 <meta content="#007e41" name="theme-color"/>
 <link href="https://kivopick.com/hu/zentrox/landing.html" rel="canonical"/>
@@ -26,7 +28,7 @@
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <meta content="product" property="og:type"/>
 <meta content="ZENTROX™ — Teljes készlet 24 900 Ft-ért" property="og:title"/>
-<meta content="300 m² kert egyetlen töltéssel. 2 akkumulátor, kefe nélküli motor, utánvét." property="og:description"/>
+<meta content="Rendezett kert benzin nélkül. 2 akkumulátor, kefe nélküli motor, utánvét." property="og:description"/>
 <meta content="https://kivopick.com/assets/img/products/zentrox/hero.webp?v=133a6519" property="og:image"/>
 <meta content="https://kivopick.com/hu/zentrox/landing.html" property="og:url"/>
 <meta content="summary_large_image" name="twitter:card"/>
@@ -44,7 +46,7 @@
   "@type": "Product",
   "name": "ZENTROX",
   "image": "https://kivopick.com/assets/img/products/zentrox/hero.webp?v=133a6519",
-  "description": "Podkaszarka akumulatorowa z silnikiem bezszczotkowym, 2 bateriami i zestawem tarcz: żyłka automatyczna, tarcza 40 zębów, tarcza 3 zęby i tarcza wielofunkcyjna. Tylko 1,2 kg.",
+  "description": "ZENTROX™: vág, szegélyez és formáz 2 akkumulátorral, kefe nélküli motorral és pengeszettel, utánvét, szállítás 24/48 óra.",
   "brand": { "@type": "Brand", "name": "ZENTROX" },
   "offers": {
     "@type": "Offer",
@@ -79,53 +81,43 @@ window.SITE_CONFIG = {
 </script>
 <script defer="" src="/assets/js/tracking.js"></script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body class="zentrox">
-<div class="announce-bar" role="status">MA 50% KEDVEZMÉNY</div>
 <section class="trim-hero">
 <div class="trim-hero__wrap">
 <div class="trim-hero__content">
 <div class="trim-badge">✅ Utánvét · Szállítás 24/48 óra</div>
-<h1>300 m² kert egyetlen töltéssel. <span class="trim-green-highlight"> Végleg búcsú a benzintől, a keveréktől és a berántástól. </span></h1>
-<p class="trim-subtitle">ZENTROX™: Vág, szegélyez és formáz milliméteres pontossággal. Felejtse el a régi szerszámok kínját: mindössze <b>1,2 kg</b> és <b>2 darab 48V-os lítiumion-akkumulátor</b> erejével a gyepápolás gyors és könnyű. Tiszta teljesítmény, nulla akadály.</p>
+<h1>Rendezett kert benzin nélkül. <span class="trim-green-highlight"> Végleg búcsú a benzintől, a keveréktől és a berántástól. </span></h1>
+<p class="trim-subtitle">ZENTROX™: Vág, szegélyez és formáz. Felejtse el a régi szerszámok kínját: <b>2 darab 48V-os lítiumion-akkumulátor</b> erejével a gyepápolás gyors és könnyű. Tiszta teljesítmény, nulla akadály.</p>
 <div class="trim-hero__image mobile-only">
-<img alt="ZENTROX kompletny zestaw" decoding="async" fetchpriority="high" height="1254" src="/assets/img/products/zentrox/hero.webp?v=133a6519" width="1254"/>
+<img alt="ZENTROX munka közben a kertben" decoding="async" fetchpriority="high" height="1254" src="/assets/img/products/zentrox/hero.webp?v=133a6519" width="1254"/>
 </div>
 <div class="c4x-price-box">
 <div class="c4x-price-top">
-<div class="c4x-sale-badge">-50%</div>
 <div class="c4x-price-content">
 <div class="c4x-price-row">
 <span class="c4x-new-price">24 900 Ft</span>
-<span class="c4x-old-price">49 800 Ft</span>
 </div>
 </div>
 </div>
-<div class="c4x-stock-bar">
-<div class="c4x-stock-bar-fill"></div>
-</div>
-<div class="c4x-stock-text">🔥 Csak <strong>7 darab</strong> maradt ezen az áron</div>
 </div>
 <ul class="trim-benefits">
 <li>
 <span>🔋</span>
-<div><strong>2 akkumulátor ajándékba = munka megszakítás nélkül.</strong> Az egyik használatban, a másik a töltőn. Soha nem áll meg a kert közepén lemerült akkuval.</div>
+<div><strong>2 akkumulátor a készletben = munka megszakítás nélkül.</strong> Amíg az egyik akkumulátort használja, a másik töltődhet.</div>
 </li>
 <li>
 <span>⚙️</span>
-<div><strong>3500W-os kefe nélküli motor — 3-szor tovább bírja.</strong> Egyetlen kopó alkatrész sincs, nulla karbantartás, nulla szerelő. Bekapcsolja, és évekig megy.</div>
+<div><strong>kefe nélküli motor.</strong> Nincs cserélendő szénkefe, és nem kell keveréket készíteni.</div>
 </li>
 <li>
 <span>🪚</span>
-<div><strong>Pengecsere 10 másodperc alatt, szerszám nélkül.</strong> Automatikus damil, 40 fogas tárcsa, 3 fogas tárcsa, multifunkciós penge. Egy készlet fűre, bozótra, bokorra és szegélyre.</div>
-</li>
-<li>
-<span>🔇</span>
-<div><strong>Csak 70 dB zaj.</strong> A benzines fűkasza 95–105 dB-t produkál. Szombat reggel 8-kor dolgozhat a szomszédok felébresztése nélkül.</div>
+<div><strong>Cserélhető pengék.</strong> Automatikus damil, 40 fogas tárcsa, 3 fogas tárcsa, multifunkciós penge. Egy készlet fűre, bozótra, bokorra és szegélyre.</div>
 </li>
 <li>
 <span>💸</span>
-<div><strong>Egy töltés kevesebb mint 60 Ft-ba kerül</strong> Vége az olajjal kevert benzines kannáknak. Már az első hónap megtakarítása fedezi a készlet egy részét.</div>
+<div><strong>Egy töltés kevesebb mint 60 Ft-ba kerül</strong> Vége az olajjal kevert benzines kannáknak.</div>
 </li>
 </ul>
 <a class="trim-cta" href="#FORM">A teljes készlet megrendelése</a>
@@ -136,12 +128,12 @@ window.SITE_CONFIG = {
 </div>
 </div>
 <div class="trim-hero__image desktop-only">
-<img alt="ZENTROX kompletny zestaw" decoding="async" height="1254" src="/assets/img/products/zentrox/hero.webp?v=133a6519" width="1254"/>
+<img alt="ZENTROX munka közben a kertben" decoding="async" height="1254" src="/assets/img/products/zentrox/hero.webp?v=133a6519" width="1254"/>
 </div>
 </div>
 </section>
 <section class="c4x-trust-box">
-<div class="c4x-trust-header">BIZTONSÁGOS VÁSÁRLÁS • EXPRESSZ SZÁLLÍTÁS • TELJES GARANCIA</div>
+<div class="c4x-trust-header">BIZTONSÁGOS VÁSÁRLÁS • EXPRESSZ SZÁLLÍTÁS • 2 ÉV GARANCIA</div>
 <div class="c4x-trust-list">
 <div class="c4x-trust-item">
 <div class="c4x-trust-icon">🚚</div>
@@ -153,27 +145,12 @@ window.SITE_CONFIG = {
 </div>
 <div class="c4x-trust-item">
 <div class="c4x-trust-icon">🔒</div>
-<div class="c4x-trust-text"><strong>Védett vásárlás</strong><br/> Személyes adatai 100%-ban védettek</div>
+<div class="c4x-trust-text"><strong>Védett vásárlás</strong><br/> Adatait az Adatvédelmi irányelvek szerint kezeljük</div>
 </div>
 <div class="c4x-trust-item">
 <div class="c4x-trust-icon">🛡️</div>
-<div class="c4x-trust-text"><strong>2 év garancia</strong><br/> Gond nélkül visszaküldheti 30 napon belül</div>
+<div class="c4x-trust-text"><strong>2 év garancia</strong><br/> Visszaküldheti 30 napon belül (a visszaküldés a vásárlót terheli)</div>
 </div>
-</div>
-</section>
-<section class="c4x-order-stock-section">
-<div class="c4x-stock-title">Még elérhető darabok</div>
-<div class="c4x-stock-wrap">
-<div class="c4x-stock-bar-bg">
-<div class="c4x-stock-bar-fill" style="width:40%;"></div>
-</div>
-<div class="c4x-stock-bar-label">MÁR CSAK <span>7</span> DARAB VAN</div>
-</div>
-<div class="c4x-warning-box">
-<div class="c4x-warning-title">Fontos!</div>
-<div class="c4x-warning-subtitle">A raktár gyorsan ürül!</div>
-<div class="c4x-warning-text">Éppen most sok más vásárló is ezt a terméket nézi: ezért fogynak ilyen gyorsan a darabok.</div>
-<div class="c4x-warning-text c4x-warning-text-last">Rendeljen most, és biztosítson be egyet az utolsó darabok közül a mai akciós áron.</div>
 </div>
 </section>
 <section class="tx-form-section" id="FORM">
@@ -210,9 +187,6 @@ window.SITE_CONFIG = {
       </div>
 <h2>Mennyi pénzt dobtál már ki haszontalan kerti szerszámokra?</h2>
 </div>
-<div class="problem-image">
-<img alt="Tanie narzędzia ogrodowe, które nie dotrzymują obietnic" decoding="async" loading="lazy" src="/assets/img/products/zentrox/problema.webp?v=3dfe0b39"/>
-</div>
 <div class="problem-content">
 <p>A történetet fejből tudod. Rendelsz egy olcsó fűkaszát a neten. Az első nyár simán megy. Már a következő évben az akku 20 perc alatt lemerül. Harmadszorra elromlik, vagy a pengék már semmit sem vágnak.</p>
 <div class="problem-loop">
@@ -220,10 +194,6 @@ window.SITE_CONFIG = {
 <strong>Szóval rendelsz egy másikat. És a kör kezdődik elölről.</strong>
 </div>
 <p>Még a benzines sem ment meg: őrült hangos, üzemanyagtól bűzlik, pont akkor hagy cserben, amikor szükséged van rá, és minden indítás harc a berántózsinórral.</p>
-<div class="problem-truth">
-<span>❌</span>
-<p>Ennek semmi köze a balszerencséhez.<br/> <strong>Az igazság az, hogy a filléres szerszámok arra születnek, hogy újra megvedd őket — nem arra, hogy évekig bírják.</strong></p>
-</div>
 </div>
 <div class="problem-cta"><a class="t77bn-cta" href="#FORM">Vedd meg most a ZENTROX-t ↓</a></div>
 </div>
@@ -236,24 +206,22 @@ window.SITE_CONFIG = {
 </div>
 <div class="t77bx-media">
 <div class="t77bx-frame">
-<img alt="ZENTROX i jego silnik bezszczotkowy" decoding="async" loading="lazy" src="/assets/img/products/zentrox/meccanismo.webp?v=96820135"/>
+<img alt="ZENTROX: vágófej" decoding="async" loading="lazy" src="/assets/img/products/zentrox/meccanismo.webp?v=96820135"/>
 <span class="t77bx-chip">⚙️ Brushless</span>
 </div>
 </div>
 <div class="t77bx-body">
-<p class="t77bx-lead">Egy hagyományos motorban szénkefék vannak, és ez az anyag kopásra született. 18–24 hónap munka után a teljesítmény csökken. A hőmérséklet nő. És előbb-utóbb minden leáll.</p>
+<p class="t77bx-lead">A hagyományos motorokban szénkefék dolgoznak, amelyek idővel elkopnak.</p>
 <div class="t77bx-cards">
 <div class="t77bx-card t77bx-card--key">
 <div class="t77bx-ic">✅</div>
-<div class="t77bx-txt"><strong>A brushless motorban kefék egyszerűen nincsenek.</strong> Nulla kefe = nulla belső súrlódás, ami kopik = nulla teljesítménycsökkenés szezonról szezonra.</div>
+<div class="t77bx-txt"><strong>A brushless motorban kefék egyszerűen nincsenek.</strong> Szénkefe nélkül nincs ellenőrizendő vagy cserélendő kefe.</div>
 </div>
 <div class="t77bx-card">
 <div class="t77bx-ic">🔧</div>
-<div class="t77bx-txt"><strong>Pontosan ez a motor van a ZENTROX-ban.</strong> Ezért a hasznos élettartama messze meghaladja a szokásos olcsó fűkaszákét.</div>
+<div class="t77bx-txt"><strong>Pontosan ez a motor van a ZENTROX-ban.</strong> Egy gombbal indul, keverék és berántózsinór nélkül.</div>
 </div>
 </div>
-<p class="t77bx-note">Ugyanaz a logika, ami a benzines motort elválasztja a nagy teljesítményű elektromostól: kevesebb dörzsölődő alkatrész, jobb hatásfok, hosszabb élettartam.</p>
-<div class="t77bx-final">Itt nincs szó reklámról. <b>A mérnöki tudás beszél.</b></div>
 </div>
 <div class="t77bx-cta"><a class="t77bn-cta" href="#FORM">Vedd meg most a ZENTROX-t ↓</a></div>
 </div>
@@ -263,43 +231,30 @@ window.SITE_CONFIG = {
 <div class="t77bn-head">
 <div class="t77bn-label">✅ A kézzelfogható előnyök</div>
 <h2>Íme a fűkasza, ami megkönnyíti a hétvégéd</h2>
-<p>Ritkábban állsz meg, kevésbé fáradsz el, sokkal kevesebb a zaj. És a zöld sokkal hamarabb rendbe jön.</p>
+<p>Nincs keverék, nincs berántózsinór, és halkabb, mint egy benzinmotor.</p>
 </div>
 <div class="t77bn-rows">
 <div class="t77bn-row">
-<div class="t77bn-media">
-<img alt="Trawnik ogarnięty w krótkim czasie" decoding="async" loading="lazy" src="/assets/img/products/zentrox/benefit1.webp?v=ef576ba6"/>
-</div>
 <div class="t77bn-c">
 <div class="t77bn-ic">⏱️</div>
 <h3>Vége a kertben feláldozott hétvégéknek</h3>
 <p>Ha a szerszám megy, és nem kényszerít folytonos megállásra, a kertápolás nem nehezedik rád. 2 akkud és 4 pengéd van, amik röptében cserélhetők: egyik vágásról a másikra váltasz anélkül, hogy töltenél vagy másik szerszámért mennél.</p>
-<div class="t77bn-hl">300 m²-es telek kevesebb mint egy óra alatt kész.</div>
 <p>A maradék óráidat te döntöd el, mire fordítod.</p>
 </div>
 </div>
 <div class="t77bn-row t77bn-row--rev">
-<div class="t77bn-media">
-<img alt="Podkaszarka, która nie wymaga konserwacji" decoding="async" loading="lazy" src="/assets/img/products/zentrox/benefit2.webp?v=c7f301d2"/>
-</div>
 <div class="t77bn-c">
 <div class="t77bn-ic">🔧</div>
-<h3>Az utolsó számla, amit egy fűkasza javításáért fizetsz</h3>
-<p>A brushless motorban nincs, ami elkopjon. És minden akkut külön cserélsz — nem kell az egész készletet újra megvenned.</p>
-<div class="t77bn-hl">Könnyen beszerezhető alkatrészek. Alacsonyabb költség. Kevesebb fejfájás.</div>
-<p>A pengék univerzális méretűek: megveszed neten vagy a sarki vasboltban. Három évvel a készlet megvétele után a karbantartás nulla forintba került.</p>
+<h3>Kevesebb karbantartás</h3>
+<p>A kefe nélküli motorban nincs gyújtógyertya, üzemanyagszűrő és porlasztó. Az akkumulátorok egyenként cserélhetők.</p>
 </div>
 </div>
 <div class="t77bn-row">
-<div class="t77bn-media">
-<img alt="Cicha kosa do ogrodu" decoding="async" loading="lazy" src="/assets/img/products/zentrox/benefit3.webp?v=8810f9f0"/>
-</div>
 <div class="t77bn-c">
-<div class="t77bn-ic">🔇</div>
-<h3>Vágj akkor, amikor neked jó. Szomszédok előtt mentegetőzés nélkül.</h3>
-<p>70 dB-en vagyunk, mint két ember, aki hevesen vitatkozik. Egy benzines modell működés közben 95–105 dB: gyakorlatilag egy légkalapács.</p>
-<div class="t77bn-hl">Szombaton 8-kor kezdesz, és hagyod aludni az egész házat.</div>
-<p>A ZENTROX-val a virágágyások mellett is dolgozhatsz füldugó és panasz nélkül. A kertápolás újra élvezet.</p>
+<div class="t77bn-ic">🔋</div>
+<h3>Benzin és füst nélkül</h3>
+<p>Akkumulátorral működik: nincs keverék, nincs kipufogógáz és nincs berántózsinór.</p>
+<div class="t77bn-hl">Egy gombnyomás, és indul.</div>
 </div>
 </div>
 </div>
@@ -318,7 +273,7 @@ window.SITE_CONFIG = {
 <div class="tx-cmp-header">
 <div class="tx-cmp-label">⚖️ Az összehasonlítás</div>
 <h2>Benzin vagy ZENTROX: a különbség az első vágástól érezhető</h2>
-<p>Ugyanaz a kész munka. Fele annyi fáradság, nulla tankolás.</p>
+<p>Ugyanaz a kert, benzin és tankolás nélkül.</p>
 </div>
 <div class="tx-cmp-table">
 <div class="tx-cmp-table-header">
@@ -334,13 +289,9 @@ window.SITE_CONFIG = {
 <div class="tx-cmp-row">
 <div class="tx-cmp-comp">Súly</div>
 <div class="tx-cmp-no">Nehéz a vállon, a hát megérzi</div>
-<div class="tx-cmp-yes">✅ 1,2 kg, heveder a csomagban</div>
+<div class="tx-cmp-yes">✅ Heveder a csomagban</div>
 </div>
-<div class="tx-cmp-row">
-<div class="tx-cmp-comp">Zaj</div>
-<div class="tx-cmp-no">95–105 dB</div>
-<div class="tx-cmp-yes">✅ 70 dB — szombaton 8-kor is dolgozhat</div>
-</div>
+
 <div class="tx-cmp-row">
 <div class="tx-cmp-comp">Használati költség</div>
 <div class="tx-cmp-no">Olajjal kevert benzines kannák</div>
@@ -349,7 +300,7 @@ window.SITE_CONFIG = {
 <div class="tx-cmp-row">
 <div class="tx-cmp-comp">Karbantartás</div>
 <div class="tx-cmp-no">Gyertya, szűrő, karburátor, szerelő</div>
-<div class="tx-cmp-yes">✅ Kefe nélküli motor: nincs kopó alkatrész</div>
+<div class="tx-cmp-yes">✅ Kefe nélküli motor: nincs gyertya és porlasztó</div>
 </div>
 <div class="tx-cmp-row">
 <div class="tx-cmp-comp">Tartozékok</div>
@@ -375,15 +326,15 @@ window.SITE_CONFIG = {
 <div>Alkatrész</div>
 <div>Miért fontos</div>
 </div>
-<div class="kit-row"><div class="kit-component">⚙️ Főtest kefe nélküli 48V-os motorral</div><div class="kit-benefit">Karbantartásmentes motor, évekig bírja — ez a darab változtat meg mindent</div></div>
-<div class="kit-row"><div class="kit-component">🔋 2 db 48V-os LiPo akkumulátor a csomagban</div><div class="kit-benefit">Az egyik dolgozik, a másik töltődik — soha nem áll meg</div></div>
+<div class="kit-row"><div class="kit-component">⚙️ Főtest kefe nélküli 48V-os motorral</div><div class="kit-benefit">Kefe nélküli motor, cserélendő szénkefe nélkül</div></div>
+<div class="kit-row"><div class="kit-component">🔋 2 db 48V-os akkumulátor a csomagban</div><div class="kit-benefit">Az egyik dolgozik, a másik töltődik — soha nem áll meg</div></div>
 <div class="kit-row"><div class="kit-component">⚡ Gyors töltő 60–90 perc</div><div class="kit-benefit">Ebéd alatt tölti, délután már kész</div></div>
 <div class="kit-row"><div class="kit-component">🌿 Automatikus damilfej</div><div class="kit-benefit">Magas fűre és pontos szegélyre — 1,6 mm-es damil, univerzális csere</div></div>
-<div class="kit-row"><div class="kit-component">🪚 Fém tárcsa 40 foggal</div><div class="kit-benefit">Bokrokra, bozótra és kemény növényzetre — mindent vág</div></div>
-<div class="kit-row"><div class="kit-component">🔩 Acél 3 fogas tárcsa</div><div class="kit-benefit">Tuskóra és gyökérre — a nehéz munka pengéje</div></div>
+<div class="kit-row"><div class="kit-component">🪚 Fém tárcsa 40 foggal</div><div class="kit-benefit">Vékony cserjékhez és bozóthoz</div></div>
+<div class="kit-row"><div class="kit-component">🔩 Acél 3 fogas tárcsa</div><div class="kit-benefit">Sűrű gazhoz és szederindához</div></div>
 <div class="kit-row"><div class="kit-component">✂️ Multifunkciós penge</div><div class="kit-benefit">Pontos simítás tömött gyepen</div></div>
-<div class="kit-row"><div class="kit-component">🎽 Állítható heveder + támasztókerekek</div><div class="kit-benefit">Elosztja a súlyt — órákig dolgozik anélkül, hogy elfáradna a karja</div></div>
-<div class="kit-row"><div class="kit-component">🧵 Pótdamil 5 színben</div><div class="kit-benefit">Univerzális szabvány — soha nem marad damil nélkül</div></div>
+<div class="kit-row"><div class="kit-component">🎽 Állítható heveder + támasztókerekek</div><div class="kit-benefit">Segít elosztani a súlyt a vállakon</div></div>
+<div class="kit-row"><div class="kit-component">🧵 Tartalék damil</div><div class="kit-benefit">Univerzális szabvány — soha nem marad damil nélkül</div></div>
 </div>
 </div>
 </section>
@@ -397,15 +348,15 @@ window.SITE_CONFIG = {
 <div class="faq-list">
 <details class="faq-item" open="">
 <summary><span>Már vettem vezeték nélküli fűkaszákat, amelyek csalódást okoztak.</span><strong>+</strong></summary>
-<div class="faq-answer">Tudjuk. A többség kefés motort használ, amely 18 hónap után elkopik. A ZENTROX kefe nélküli motort használ — az élettartam akár 3-szor hosszabb. Ez a különbség az eldobható termék és a tartósra tervezett szerszám között.</div>
+<div class="faq-answer">A ZENTROX kefe nélküli motorral működik, nincs benne cserélendő szénkefe. 30 napig kipróbálhatja a visszaküldési feltételek szerint.</div>
 </details>
 <details class="faq-item">
 <summary><span>Elég erős lesz bozótra és kemény növényzetre?</span><strong>+</strong></summary>
-<div class="faq-answer">A 3 fogas acéltárcsa nehezebb munkára készült: tuskó, gyökér, kemény növényzet. 48V-on, kefe nélküli motorral a ZENTROX a ház körüli intenzív munkához megfelelő nyomatékot ad. Nem játék.</div>
+<div class="faq-answer">A 3 fogas acéltárcsa sűrű gazhoz és szederindához készült. Ne használja tuskón, gyökéren vagy fán.</div>
 </details>
 <details class="faq-item">
 <summary><span>Mi van, ha az akku 2 év múlva tönkremegy?</span><strong>+</strong></summary>
-<div class="faq-answer">Csak a 48V-os akkumulátort cseréli, nem kell az egész készletet újra megvenni. A főegység évekig bírja: csak azt cseréli, ami kell, amikor kell.</div>
+<div class="faq-answer">Elég csak az akkumulátort cserélni, nem kell újra megvenni az egész készletet.</div>
 </details>
 <details class="faq-item">
 <summary><span>Nem szívesen fizetek azelőtt, hogy láttam volna a terméket.</span><strong>+</strong></summary>
@@ -413,7 +364,7 @@ window.SITE_CONFIG = {
 </details>
 <details class="faq-item">
 <summary><span>És ha nem vagyok elégedett?</span><strong>+</strong></summary>
-<div class="faq-answer">30 napja van kipróbálni. Ha bármilyen okból nem elégedett, a visszaküldési feltételek szerint kérheti a visszatérítést. Önnek nincs kockázata.</div>
+<div class="faq-answer">30 napja van kipróbálni. Ha bármilyen okból nem elégedett, a visszaküldési feltételek szerint kérheti a visszatérítést.</div>
 </details>
 </div>
 <div class="faq-trust-box">

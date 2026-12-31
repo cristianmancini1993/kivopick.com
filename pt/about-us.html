@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -14,7 +16,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Sobre nós | kivopick.com</title>
-<meta content="kivopick.com é a marca da CAPITALADV S.R.L.: escolhemos a dedo produtos úteis para o dia a dia, enviados 24-48 horas com pagamento na entrega em 18 países europeus." name="description"/>
+<meta content="kivopick.com é a marca da CAPITALADV S.R.L.: escolhemos a dedo produtos úteis para o dia a dia, enviados 24-48 horas com pagamento na entrega." name="description"/>
 <meta content="info@kivopick.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -24,6 +26,7 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'pt', COOKIE_TEXT: 'Utilizamos cookies técnicos e de terceiros.', COOKIE_ACCEPT: 'Aceitar', COOKIE_LEARN: 'Saiba mais' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
@@ -35,28 +38,20 @@
 <h1>Sobre nós</h1>
 <p class="policy-page__updated">kivopick.com é a marca da CAPITALADV S.R.L. — uma empresa sediada em Milano, Itália, que leva até sua casa produtos úteis e cuidadosamente selecionados.</p>
 <h2>Nossa história</h2>
-<p>A CAPITALADV S.R.L. tem sede em Corso Buenos Aires 64, 20124 Milano, Italia, com uma ideia simples: tornar acessíveis a todos produtos práticos e de alta qualidade para a casa, o jardim e a vida quotidiana - sem passar por grandes mercados e sem forçar os clientes a pagar antes de verem o que estão a comprar.</p>
-<p>Foi assim que nasceu o <a href="/">kivopick.com</a>: uma vitrine com curadoria de itens que testamos antes de listá-los. Nada de gadgets inúteis, nada de produtos escolhidos apenas pela margem – cada item em kivopick.com resolve um problema real.</p>
+<p><strong>CAPITALADV S.R.L.</strong> tem sede em Milano, Itália (Corso Buenos Aires 64), com uma ideia simples: oferecer produtos práticos para a casa, o jardim e o dia a dia, com pagamento na entrega.</p>
 <h2>O que fazemos</h2>
 <ul>
-<li>Selecionamos produtos práticos para casa e jardim, provenientes diretamente de fornecedores europeus certificados.</li>
-<li>Testamos cada item antes de listá-lo: se não nos convence, não vendemos.</li>
-<li>Enviamos dentro de 24-48 horas para 18 países europeus com os correios mais confiáveis.</li>
+<li><strong>Enviamos</strong> em 24-48 horas.</li>
 <li>Garantimos o pagamento na entrega: você só paga ao transportador — em dinheiro — quando a encomenda estiver em suas mãos.</li>
-<li>Apoiamos nossos clientes com uma central de atendimento no idioma nativo, 6 dias por semana.</li>
+<li><strong>Apoiamos</strong> os nossos clientes por e-mail e confirmamos cada encomenda por telefone.</li>
 </ul>
 <h2>Nossos valores</h2>
 <ul>
 <li>Transparência total — Sem custos ocultos, sem surpresas. O preço que você vê é o preço que você paga, com frete sempre incluído.</li>
-<li>Cliente em primeiro lugar – Se não estiver satisfeito, você terá 30 dias para devolver o produto e obter reembolso total. Sem perguntas, sem espera.</li>
-<li>Qualidade antes do preço — Trabalhamos com fornecedores europeus certificados. Nossos produtos estão em conformidade com os regulamentos ambientais e de segurança da UE.</li>
-<li>Atendimento local — Nossas equipes de atendimento ao cliente falam seu idioma e respondem em até 1 hora durante a semana.</li>
+<li>Cliente em primeiro lugar – Se não estiver satisfeito, você terá 30 dias para devolver o produto e obter reembolso total. Os custos de devolução ficam a cargo do cliente, salvo produto defeituoso, danificado ou errado.</li>
 </ul>
 <h2>Pelos números</h2>
 <ul>
-<li>Mais de 3.842 avaliações de clientes verificadas</li>
-<li>Classificação média 4,8 / 5</li>
-<li>18 países europeus servidos com entrega 24-48h</li>
 <li>Reembolso garantido em 30 dias (além dos 14 dias exigidos pela legislação da UE)</li>
 <li>Garantia legal de 24 meses para todos os produtos</li>
 </ul>

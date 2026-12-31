@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -14,7 +16,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Despre noi | kivopick.com</title>
-<meta content="kivopick.com este marca CAPITALADV S.R.L.: alegem manual produse utile pentru viața de zi cu zi, expediate 24-48h cu ramburs în 18 țări europene." name="description"/>
+<meta content="kivopick.com este marca CAPITALADV S.R.L.: alegem manual produse utile pentru viața de zi cu zi, expediate 24-48h cu ramburs." name="description"/>
 <meta content="info@kivopick.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -24,6 +26,7 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'ro', COOKIE_TEXT: 'Folosim cookie-uri tehnice și cookie-uri de la terți.', COOKIE_ACCEPT: 'Accept', COOKIE_LEARN: 'Află mai mult' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
@@ -35,28 +38,20 @@
 <h1>Despre noi</h1>
 <p class="policy-page__updated">kivopick.com este marca CAPITALADV S.R.L. — o companie cu sediul în Milano, Italia, care vă aduce acasă produse atent selectate, utile.</p>
 <h2>Povestea noastră</h2>
-<p>CAPITALADV S.R.L. are sediul în Corso Buenos Aires 64, 20124 Milano, Italia, cu o idee simplă: să facă produse practice, de înaltă calitate pentru casă, grădină și viața de zi cu zi, accesibile tuturor — fără a trece prin piețe masive și fără a forța clienții să plătească înainte de a vedea ce cumpără.</p>
-<p>Așa s-a născut <a href="/">kivopick.com</a>: o vitrină curată de articole pe care le testăm noi înșine înainte de a le enumera. Fără gadgeturi inutile, fără produse alese doar pentru marjă - fiecare articol de pe kivopick.com rezolvă o problemă reală.</p>
+<p><strong>CAPITALADV S.R.L.</strong> are sediul în Milano, Italia (Corso Buenos Aires 64), cu o idee simplă: să ofere produse practice pentru casă, grădină și viața de zi cu zi, cu plata la livrare.</p>
 <h2>Ce facem</h2>
 <ul>
-<li>Pregătim produse practice pentru casă și grădină, provenite direct de la furnizori europeni certificați.</li>
-<li>Testăm fiecare articol înainte de a-l lista: dacă nu ne convinge, nu îl vindem.</li>
-<li>Expediem în 24-48 de ore în 18 țări europene cu cei mai de încredere curieri.</li>
+<li><strong>Expediem</strong> în 24-48 de ore.</li>
 <li>Vă garantăm ramburs la livrare: plătiți curierului — în numerar — doar odată ce coletul este în mâinile dumneavoastră.</li>
-<li>Ne sprijinim clienții cu un call center în limba maternă, 6 zile pe săptămână.</li>
+<li><strong>Ne ajutăm</strong> clienții prin e-mail și confirmăm fiecare comandă telefonic.</li>
 </ul>
 <h2>Valorile noastre</h2>
 <ul>
 <li>Transparență totală — Fără costuri ascunse, fără surprize. Prețul pe care îl vedeți este prețul pe care îl plătiți, cu transportul întotdeauna inclus.</li>
-<li>Clientul în primul rând — Dacă nu sunteți mulțumit, aveți la dispoziție 30 de zile pentru a returna produsul pentru o rambursare completă. Fără întrebări, fără așteptări.</li>
-<li>Calitate înainte de preț — Lucrăm cu furnizori europeni certificați. Produsele noastre respectă reglementările UE de siguranță și mediu.</li>
-<li>Serviciu local — Echipele noastre de asistență pentru clienți vorbesc limba dvs. și răspund în termen de 1 oră în timpul săptămânii.</li>
+<li>Clientul în primul rând — Dacă nu sunteți mulțumit, aveți la dispoziție 30 de zile pentru a returna produsul pentru o rambursare completă. Costul returnării este suportat de client, cu excepția produselor defecte, deteriorate sau greșite.</li>
 </ul>
 <h2>După cifre</h2>
 <ul>
-<li>Peste 3.842 de recenzii verificate ale clienților</li>
-<li>Evaluare medie 4,8 / 5</li>
-<li>18 țări europene deservite cu livrare în 24-48 de ore</li>
 <li>Rambursare garantată în 30 de zile (dincolo de 14 zile impuse de legislația UE)</li>
 <li>Garanție legală de 24 de luni pentru fiecare produs</li>
 </ul>

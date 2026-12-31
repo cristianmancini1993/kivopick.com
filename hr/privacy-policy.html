@@ -7,13 +7,15 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Politika privatnosti | __FOLIJA IZRADE__</title>
+<title>Politika privatnosti | kivopick.com</title>
 <meta content="Politika privatnosti kivopick.com (CAPITALADV S.R.L.) — Kako prikupljamo, obrađujemo i štitimo vaše osobne podatke u skladu s GDPR-om." name="description"/>
 <meta content="info@kivopick.com" name="contact"/>
 <meta content="index, follow" name="robots"/>
@@ -25,11 +27,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'hr', COOKIE_TEXT: 'Koristimo tehničke kolačiće i kolačiće trećih strana.', COOKIE_ACCEPT: 'Prihvaćam', COOKIE_LEARN: 'Saznajte više' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/hr/">Početna</a></nav>
+<nav class="site-header__nav"><a href="/">Početna</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -39,7 +42,7 @@
 <h2>1. Voditelj obrade podataka</h2>
 <p>CAPITALADV S.R.L. — Corso Buenos Aires 64, 20124 Milano, Italia</p>
 <h2>2. Podaci koje prikupljamo</h2>
-<p>Prilikom narudžbe prikupljamo sljedeće osobne podatke: ime i prezime, broj telefona, adresu za dostavu. Također automatski prikupljamo tehničke podatke (IP adresu, vrstu preglednika, posjećene stranice) u sigurnosne i analitičke svrhe.</p>
+<p>Kada naručujete, prikupljamo ime i prezime, broj telefona i adresu dostave. Automatski prikupljamo i tehničke podatke (IP adresu, vrstu preglednika, posjećene stranice) te identifikatore oglasne poveznice koja vas je dovela na stranicu (npr. gclid, utm).</p>
 <h2>3. Svrha obrade</h2>
 <p>Vaši podaci se obrađuju isključivo za:</p>
 <ul>
@@ -49,20 +52,22 @@
 <li>ispuniti porezne i računovodstvene obveze prema talijanskom i zakonu EU</li>
 </ul>
 <h2>4. Pravna osnova</h2>
-<p>Obrada se temelji na izvršenju kupoprodajnog ugovora (čl. 6.1.b GDPR) i na poštivanju zakonskih obveza (čl. 6.1.c GDPR).</p>
+<p>Obrada se temelji na izvršenju kupoprodajnog ugovora (čl. 6. st. 1. toč. b GDPR-a), na poštovanju zakonskih obveza (toč. c) te, za oglasne kolačiće, na vašoj privoli (toč. a).</p>
 <h2>5. Zadržavanje podataka</h2>
 <p>Podaci povezani s narudžbom čuvaju se 10 godina u skladu s talijanskim poreznim obvezama. Tehnički podaci o pregledavanju čuvaju se najviše 12 mjeseci.</p>
 <h2>6. Primatelji podataka</h2>
 <p>Vaši se podaci mogu dijeliti s:</p>
 <ul>
-<li>partnerski kuriri za dostavu (npr. BRT, GLS, DHL, DPD, Royal Mail)</li>
+<li>dostavne službe, radi dostave</li>
 <li>porezne i upravne vlasti kada to zahtijeva zakon</li>
 <li>IT pružatelji usluga koji upravljaju infrastrukturom stranice (prema posebnom Ugovoru o obradi podataka u skladu s čl. 28 GDPR)</li>
+<li>pružatelji usluga koji primaju narudžbe i potvrđuju ih telefonom</li>
+<li>Google (Google Ads), radi mjerenja našeg oglašavanja; oglasni kolačići koriste se samo uz vašu privolu</li>
 </ul>
 <h2>7. Vaša prava (GDPR)</h2>
 <p>U svakom trenutku možete ostvariti svoja prava na pristup, ispravak, brisanje, ograničenje obrade, prenosivost podataka i prigovor pisanjem na info@kivopick.com . Također imate pravo podnijeti žalbu talijanskom tijelu za zaštitu podataka (www.garanteprivacy.it) ili vašem nacionalnom nadzornom tijelu.</p>
 <h2>8. Transferi izvan EU</h2>
-<p>Vaši podaci pohranjeni su na poslužiteljima koji se nalaze u Europskoj uniji. Svaki prijenos izvan EU-a događa se samo u zemljama s odlukom o primjerenosti ili prema standardnim ugovornim klauzulama.</p>
+<p>Neki pružatelji usluga (npr. Google) mogu obrađivati podatke izvan Europske unije; takav prijenos obavlja se samo na temelju odluke o primjerenosti ili standardnih ugovornih klauzula.</p>
 <h2>9. Promjene ove Politike privatnosti</h2>
 <p>CAPITALADV S.R.L. zadržava pravo izmjene ove Politike privatnosti u bilo kojem trenutku. Ažuriranja će biti objavljena na ovoj stranici s datumom promjene.</p>
 <h2>10. Kontakt</h2>

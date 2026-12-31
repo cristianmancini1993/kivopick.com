@@ -6,6 +6,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,12 +26,13 @@
 <link rel="stylesheet" href="/assets/css/home.css">
 <script>window.SITE_CONFIG = { GEO: 'en', COOKIE_TEXT: 'We use technical and third-party cookies.', COOKIE_ACCEPT: 'Accept', COOKIE_LEARN: 'Learn more' };</script>
 <script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 
 <header class="site-header"><div class="site-header__inner">
   <a href="/" class="site-logo"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-  <nav class="site-header__nav"><a href="/en/">Home</a></nav>
+  <nav class="site-header__nav"><a href="/">Home</a></nav>
 </div></header>
 
 <main class="policy-page">
@@ -42,7 +45,7 @@
     <p>CAPITALADV S.R.L. — Corso Buenos Aires 64, 20124 Milano, Italia. Email: <a href="mailto:info@kivopick.com">info@kivopick.com</a></p>
 
     <h2>2. Data we collect</h2>
-    <p>We collect the following personal data when you place an order: full name, phone number, delivery address. We also automatically collect technical data (IP address, browser type, pages visited) for security and analytics purposes.</p>
+    <p>When you place an order we collect your name, phone number and delivery address. We also automatically collect technical data (IP address, browser type, pages visited) and the identifiers of the ad link that brought you to the site (e.g. gclid, utm).</p>
 
     <h2>3. Purpose of processing</h2>
     <p>Your data is processed exclusively to:</p>
@@ -54,7 +57,7 @@
     </ul>
 
     <h2>4. Legal basis</h2>
-    <p>Processing is based on the performance of a sales contract (Art. 6.1.b GDPR) and on compliance with legal obligations (Art. 6.1.c GDPR).</p>
+    <p>Processing is based on the performance of a sales contract (Art. 6.1.b GDPR), on compliance with legal obligations (Art. 6.1.c GDPR) and, for advertising cookies, on your consent (Art. 6.1.a GDPR).</p>
 
     <h2>5. Data retention</h2>
     <p>Order-related data is retained for 10 years in compliance with Italian tax obligations. Technical browsing data is retained for a maximum of 12 months.</p>
@@ -62,16 +65,18 @@
     <h2>6. Data recipients</h2>
     <p>Your data may be shared with:</p>
     <ul>
-      <li>partner couriers for shipping (e.g. BRT, GLS, DHL, DPD, Royal Mail)</li>
+      <li>couriers, for delivery</li>
       <li>tax and administrative authorities when required by law</li>
       <li>IT providers managing the site infrastructure (under a specific Data Processing Agreement pursuant to Art. 28 GDPR)</li>
+      <li>providers that receive orders and confirm them by phone</li>
+      <li>Google (Google Ads), to measure our advertising; advertising cookies are used only with your consent</li>
     </ul>
 
     <h2>7. Your rights (GDPR)</h2>
     <p>At any time you can exercise your rights of <strong>access, rectification, erasure, restriction of processing, data portability and objection</strong> by writing to <a href="mailto:info@kivopick.com">info@kivopick.com</a>. You also have the right to lodge a complaint with the Italian Data Protection Authority (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">www.garanteprivacy.it</a>) or your national supervisory authority.</p>
 
     <h2>8. Transfers outside the EU</h2>
-    <p>Your data is stored on servers located in the European Union. Any transfers outside the EU only occur to countries with an adequacy decision or under Standard Contractual Clauses.</p>
+    <p>Some providers (such as Google) may process data outside the European Union; such transfers take place only on the basis of an adequacy decision or Standard Contractual Clauses.</p>
 
     <h2>9. Changes to this Privacy Policy</h2>
     <p>CAPITALADV S.R.L. reserves the right to modify this Privacy Policy at any time. Updates will be published on this page with the date of the change.</p>

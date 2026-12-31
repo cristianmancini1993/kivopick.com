@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'pt', COOKIE_TEXT: 'Utilizamos cookies técnicos e de terceiros.', COOKIE_ACCEPT: 'Aceitar', COOKIE_LEARN: 'Saiba mais' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/pt/">Início</a></nav>
+<nav class="site-header__nav"><a href="/">Início</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -40,17 +43,15 @@
 <h2>2. Cookies técnicos (sempre ativos)</h2>
 <p>Utilizamos cookies técnicos essenciais ao funcionamento do site (gestão de consentimento, segurança, sessão). Estes cookies não requerem o consentimento do utilizador ao abrigo dos regulamentos aplicáveis.</p>
 <ul>
-<li>df_cookie_consent — armazena seu consentimento de cookie (duração: 12 meses)</li>
-<li>df_countdown_end — cronômetro de oferta promocional (duração: 24 horas)</li>
+<li><strong>df_cookie_consent</strong> — guarda no navegador a sua escolha sobre cookies (até apagar os dados do site)</li>
+<li><strong>df_gclid, df_utm_source e semelhantes</strong> — identificadores da ligação publicitária, guardados no armazenamento local do navegador para associar uma encomenda ao anúncio (até apagar os dados do site)</li>
 </ul>
 <h2>3. Cookies analíticos e de marketing (é necessário consentimento)</h2>
-<p>Somente com o seu consentimento explícito utilizamos cookies de terceiros para análise, marketing e remarketing através de:</p>
+<p>Só se aceitar no banner usamos cookies publicitários de:</p>
 <ul>
-<li>Meta (Facebook) Pixel — para medir a eficácia de nossas campanhas publicitárias e criar públicos de remarketing. Meta política de privacidade: facebook.com/policy.php</li>
-<li>Google Analytics — para análise anônima de tráfego. Política de privacidade: políticas.google.com/privacy</li>
-<li>Google Ads – para acompanhamento de conversões e remarketing</li>
+<li><strong>Google Ads</strong> — medição de conversões e remarketing. Política de privacidade: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
 </ul>
-<p>Estes cookies são instalados somente após o consentimento explícito do usuário através do banner de cookies que aparece na sua primeira visita.</p>
+<p>Enquanto não aceitar, não são instalados cookies publicitários: a etiqueta da Google funciona em modo de consentimento e apenas envia sinais sem cookies.</p>
 <h2>4. Como gerenciar cookies</h2>
 <p>Você pode aceitar ou rejeitar cookies através do banner exibido na sua primeira visita. Você também pode alterar suas preferências a qualquer momento nas configurações do seu navegador:</p>
 <ul>

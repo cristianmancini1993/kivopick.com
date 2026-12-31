@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'ro', COOKIE_TEXT: 'Folosim cookie-uri tehnice și cookie-uri de la terți.', COOKIE_ACCEPT: 'Accept', COOKIE_LEARN: 'Află mai mult' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/ro/">Pagina principală</a></nav>
+<nav class="site-header__nav"><a href="/">Pagina principală</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -43,17 +46,10 @@
 <li>Numărul comenzii (il veți găsi în confirmare)</li>
 <li>Produs de returnat</li>
 <li>Motivul returnării (opțional, dar util pentru îmbunătățirea serviciului nostru)</li>
-<li>IBAN pentru rambursare</li>
 </ul>
 <p>Vă vom trimite instrucțiunile detaliate de returnare în termen de 24 de ore.</p>
 <h2>3. Starea produsului</h2>
-<p>Produsul trebuie returnat:</p>
-<ul>
-<li>în ambalajul original</li>
-<li>complet cu toate accesoriile (baterii, încărcător, manual etc.)</li>
-<li>în stare nedeteriorată</li>
-</ul>
-<p>Sunt acceptate semnele normale de inspecție: dreptul de retragere vă permite să „examinați” articolul așa cum ați proceda într-un magazin fizic.</p>
+<p>Puteți examina și încerca produsul ca într-un magazin. Răspundeți numai pentru diminuarea valorii cauzată de o manipulare diferită de cea necesară pentru a stabili natura, caracteristicile și funcționarea acestuia. Dacă este posibil, returnați-l cu toate accesoriile și în ambalajul original: nu este o condiție pentru retragere.</p>
 <h2>4. Costuri de transport pentru retur</h2>
 <p>Costul de retur este suportat de client, cu excepția următoarelor cazuri în care CAPITALADV S.R.L. acoperă și costurile de retur:</p>
 <ul>
@@ -62,7 +58,7 @@
 <li>Produs deteriorat în timpul transportului</li>
 </ul>
 <h2>5. Termenul de rambursare</h2>
-<p>Rambursarea se face in termen de 14 zile de la primirea produsului returnat, prin transfer bancar la codul IBAN furnizat de client. Rambursarea acoperă întreaga sumă plătită, excluzând orice costuri de transport de retur suportate de client.</p>
+<p>Rambursăm toate sumele plătite în termen de 14 zile de la data la care suntem informați despre retragere; putem amâna rambursarea până primim produsul sau dovada expedierii, oricare are loc prima. Trimiteți produsul în termen de 14 zile de la notificare. Deoarece plata se face în numerar la livrare, rambursarea se face prin transfer bancar: vă vom cere IBAN-ul pentru a o efectua (nu este necesar pentru a începe returul). Costurile de retur suportate de dumneavoastră nu se rambursează.</p>
 <h2>6. Produs defect</h2>
 <p>În cazul unui produs defect sau neconform, aveți dreptul, la alegerea dvs., să:</p>
 <ul>
@@ -70,17 +66,15 @@
 <li>Rambursarea integrală a sumei plătite</li>
 </ul>
 <p>Garanția legală de conformitate acoperă produsele timp de 24 de luni de la livrare, conform articolelor 128-135 din Codul Consumatorului italian.</p>
-<h2>7. Articole care nu sunt eligibile pentru returnare</h2>
-<p>Prin lege, anumite produse nu sunt acoperite de dreptul de retragere (de exemplu, articole personalizate, sigilate din motive de igienă odată deschise, software/conținut digital desigilat). Aceste cazuri nu se aplică majorității produselor noastre, dar vor fi semnalate explicit în pagina produsului, dacă este relevant.</p>
-<h2>8. Procedura simplificată</h2>
+<h2>7. Procedura simplificată</h2>
 <ol style="list-style:decimal;padding-left:1.25rem">
 <li>Trimiteți un e-mail la info@kivopick.com în termen de 30 de zile</li>
 <li>Primiți instrucțiuni de returnare</li>
 <li>Trimiteți produsul în depozitul nostru</li>
-<li>Primim coletul și verificăm starea acestuia</li>
-<li>Procesăm rambursarea în termen de 14 zile</li>
+<li>Primim coletul</li>
+<li>Vă rambursăm în termenele indicate la punctul 5</li>
 </ol>
-<h2>9. Contact pentru rambursări și retururi</h2>
+<h2>8. Contact pentru rambursări și retururi</h2>
 <p>Pentru orice informații despre rambursări și retururi: info@kivopick.com</p>
 </div>
 </main>

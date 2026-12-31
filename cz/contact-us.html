@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -54,6 +56,7 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 </script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
@@ -63,18 +66,17 @@ document.addEventListener('DOMContentLoaded', function () {
 <main class="policy-page">
 <div class="container policy-page__inner">
 <h1>Kontaktujte nás</h1>
-<p class="policy-page__updated">Potřebujete pomoci s objednávkou, dopravou nebo vrácením peněz? Napište nám – ve všední dny obvykle odpovídáme do 1 hodiny.</p>
+<p class="policy-page__updated">Potřebujete pomoc s objednávkou, doručením nebo vrácením peněz? Napište nám e-mail.</p>
 <div class="contact-grid">
 <div class="contact-card">
 <div class="contact-card__icon">📧</div>
 <h3>E-mail</h3>
 <p>V případě jakýchkoli dotazů pište na:</p>
 <p>info@kivopick.com</p>
-<p style="font-size:0.875rem">Ve všední dny odpovídáme do 1 hodiny, o víkendu do 24 hodin.</p>
 </div>
 <div class="contact-card">
 <div class="contact-card__icon">🕒</div>
-<h3>Otevírací doba call centra</h3>
+<h3>Provozní doba zákaznické podpory</h3>
 <p style="margin-bottom:0.25rem">Pondělí – pátek: 09:00 – 19:00 CET</p>
 <p style="margin-bottom:0.25rem">Sobota: 09:00 – 13:00 CET</p>
 <p>Neděle: zavřeno</p>
@@ -84,12 +86,6 @@ document.addEventListener('DOMContentLoaded', function () {
 <h3>Velitelství</h3>
 <p>CAPITALADV S.R.L.</p>
 <p>Corso Buenos Aires 64, 20124 Milano, Italia</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">💬</div>
-<h3>Často kladené otázky</h3>
-<p>Než nás oslovíte, podívejte se na často kladené otázky – možná najdete okamžitou odpověď:</p>
-<p>Přejděte na FAQ →</p>
 </div>
 </div>
 <form class="contact-form" id="contact-form" novalidate="">

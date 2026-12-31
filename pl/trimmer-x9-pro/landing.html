@@ -6,13 +6,15 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
   gtag('config', 'AW-18412106936');
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Trimmer X9 PRO™ — Akumulatorowa podkaszarka dziś</title>
-<meta name="description" content="Trimmer X9 PRO™: 300 m² ogrodu na jednym ładowaniu. Silnik bezszczotkowy, 2 akumulatory, 4 tarcze. Płatność za pobraniem, dostawa 24/48h. Dziś za 299 zł.">
+<title>Trimmer X9 PRO™ — Akumulatorowa podkaszarka</title>
+<meta name="description" content="Trimmer X9 PRO™: Zadbany ogród bez benzyny. Silnik bezszczotkowy, 2 akumulatory, 4 tarcze. Płatność za pobraniem, dostawa 24/48h.">
 <meta name="contact" content="info@kivopick.com">
 <meta name="theme-color" content="#007e41">
 <link rel="canonical" href="https://kivopick.com/pl/trimmer-x9-pro/landing.html">
@@ -26,12 +28,12 @@
 <link rel="alternate" hreflang="x-default" href="https://kivopick.com/pl/trimmer-x9-pro/landing.html">
 <meta property="og:type" content="product">
 <meta property="og:title" content="Trimmer X9 PRO™">
-<meta property="og:description" content="300 m² ogrodu na jednym ładowaniu. Kompletny zestaw za 299 zł, płatność za pobraniem.">
-<meta property="og:image" content="https://kivopick.com/assets/img/products/trimmer-x9-pro/hero.webp">
+<meta property="og:description" content="Zadbany ogród bez benzyny. Kompletny zestaw za 299 zł, płatność za pobraniem.">
+<meta property="og:image" content="https://kivopick.com/assets/img/products/trimmer-x9-pro/benefit-1.webp">
 <meta property="og:url" content="https://kivopick.com/pl/trimmer-x9-pro/landing.html">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="preload" as="image" type="image/webp" href="/assets/img/products/trimmer-x9-pro/hero.webp" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="/assets/img/products/trimmer-x9-pro/benefit-1.webp" fetchpriority="high">
 <link rel="stylesheet" href="/assets/css/variables.css">
 <link rel="stylesheet" href="/assets/css/reset.css">
 <link rel="stylesheet" href="/assets/css/components.css">
@@ -41,8 +43,8 @@
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Trimmer X9 PRO",
-  "image": "https://kivopick.com/assets/img/products/trimmer-x9-pro/hero.webp",
-  "description": "Akumulatorowa podkaszarka z silnikiem bezszczotkowym, dwoma akumulatorami, 4 wymiennymi tarczami, 1,2 kg. Płatność za pobraniem.",
+  "image": "https://kivopick.com/assets/img/products/trimmer-x9-pro/benefit-1.webp",
+  "description": "Akumulatorowa podkaszarka z silnikiem bezszczotkowym, dwoma akumulatorami, 4 wymiennymi tarczami. Płatność za pobraniem.",
   "brand": { "@type": "Brand", "name": "Trimmer X9 PRO" },
   "offers": {
     "@type": "Offer",
@@ -77,12 +79,12 @@ window.SITE_CONFIG = {
 <script src="/assets/js/tracking.js" defer></script>
 <script src="/assets/js/main.js" defer></script>
 <script src="/assets/js/form-handler.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body class="x9-page">
 
 
 <main>
-<div class="gsx-annbar">DZIŚ 50% TANIEJ</div>
 
 <section class="trim-hero">
   <div class="trim-hero__wrap">
@@ -93,77 +95,59 @@ window.SITE_CONFIG = {
       </div>
 
       <h1>
-        300 m² ogrodu na jednym ładowaniu.
+        Zadbany ogród bez benzyny.
         <span class="trim-green-highlight">
           Żegnaj benzyno, mieszance i szarpaniu sznurka.
         </span>
       </h1>
 
       <p class="trim-subtitle">
-        Trimmer X9 PRO™: Tnie, przycina i formuje z milimetrową precyzją. Zapomnij o kłopotach ze starymi narzędziami: przy zaledwie <b>1,2 kg</b> i mocy <b>2 akumulatorów litowo-jonowych 60V</b> pielęgnacja trawnika staje się szybka i lekka. Czysta moc, zero przeszkód.
+        Trimmer X9 PRO™: Tnie, przycina i formuje. Zapomnij o kłopotach ze starymi narzędziami: dzięki mocy <b>2 akumulatorów litowo-jonowych 21V</b> pielęgnacja trawnika staje się szybka i lekka. Czysta moc, zero przeszkód.
       </p>
 
       <div class="trim-hero__image mobile-only">
-        <img fetchpriority="high" src="/assets/img/products/trimmer-x9-pro/hero.webp" alt="Trimmer X9 PRO kompletny zestaw" decoding="async" loading="eager" fetchpriority="high" width="900" height="900">
+        <img fetchpriority="high" src="/assets/img/products/trimmer-x9-pro/benefit-1.webp" alt="Trimmer X9 PRO podczas pracy w ogrodzie" decoding="async" loading="eager" fetchpriority="high" width="900" height="900">
       </div>
 
       <div class="c4x-price-box">
         <div class="c4x-price-top">
-          <div class="c4x-sale-badge">-50%</div>
 
           <div class="c4x-price-content">
             <div class="c4x-price-row">
               <span class="c4x-new-price">299 zł</span>
-              <span class="c4x-old-price">598 zł</span>
             </div>
           </div>
         </div>
 
-        <div class="c4x-stock-bar">
-          <div class="c4x-stock-bar-fill"></div>
-        </div>
-        <div class="c4x-stock-text">🔥 Zostało tylko <strong>7 sztuk</strong> w tej cenie</div>
       </div>
 
       <ul class="trim-benefits">
         <li>
           <span>🔋</span>
           <div>
-            <strong>2 akumulatory w prezencie = praca bez przerw.</strong>
-            Jeden w użyciu, drugi się ładuje. Nigdy nie stajesz w połowie ogrodu z rozładowaną baterią.
-          </div>
+            <strong>2 akumulatory w zestawie = praca bez przerw.</strong> Gdy jedna bateria pracuje, druga może się ładować.</div>
         </li>
 
         <li>
           <span>⚙️</span>
           <div>
-            <strong>Silnik bezszczotkowy 3500W — działa 3 razy dłużej.</strong>
-            Żadnych części, które się zużywają, żadnego serwisu, żadnego mechanika. Włączasz i działa przez lata.
-          </div>
+            <strong>Silnik bezszczotkowy.</strong> Bez szczotek do wymiany i bez przygotowywania mieszanki.</div>
         </li>
 
         <li>
           <span>🪚</span>
           <div>
-            <strong>Zmiana tarczy w 10 sekund, bez narzędzi.</strong>
+            <strong>Wymienne tarcze.</strong>
             Automatyczna żyłka, tarcza 40 zębów, tarcza 3 zęby, nóż wielofunkcyjny. Zestaw na trawę, chwasty, krzewy i krawędzie.
           </div>
         </li>
 
-        <li>
-          <span>🔇</span>
-          <div>
-            <strong>Tylko 70 dB hałasu.</strong>
-            Benzynowa podkaszarka robi 95–105 dB. Pracujesz w sobotę o 8 rano, nie budząc sąsiadów.
-          </div>
-        </li>
 
         <li>
           <span>💸</span>
           <div>
             <strong>Jedno ładowanie kosztuje mniej niż 0,65 zł</strong>
-            Żegnaj kanistrom benzyny mieszanej z olejem. Oszczędność z pierwszego miesiąca pokrywa już część zestawu.
-          </div>
+            Żegnaj kanistrom benzyny mieszanej z olejem.</div>
         </li>
       </ul>
 
@@ -179,7 +163,7 @@ window.SITE_CONFIG = {
     </div>
 
     <div class="trim-hero__image desktop-only">
-      <img fetchpriority="high" src="/assets/img/products/trimmer-x9-pro/hero.webp" alt="Trimmer X9 PRO kompletny zestaw" decoding="async" loading="eager" fetchpriority="high" width="900" height="900">
+      <img fetchpriority="high" src="/assets/img/products/trimmer-x9-pro/benefit-1.webp" alt="Trimmer X9 PRO podczas pracy w ogrodzie" decoding="async" loading="eager" fetchpriority="high" width="900" height="900">
     </div>
 
   </div>
@@ -187,7 +171,7 @@ window.SITE_CONFIG = {
 
 <section class="c4x-trust-box">
   <div class="c4x-trust-header">
-    BEZPIECZNY ZAKUP • DOSTAWA EKSPRESOWA • PEŁNA GWARANCJA
+    BEZPIECZNY ZAKUP • DOSTAWA EKSPRESOWA • GWARANCJA 2 LATA
   </div>
   <div class="c4x-trust-list">
     <div class="c4x-trust-item">
@@ -207,45 +191,19 @@ window.SITE_CONFIG = {
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">🔒</div>
       <div class="c4x-trust-text">
-        <strong>Zakup chroniony</strong><br>
-        Twoje dane osobowe są chronione w 100%
+        <strong>Zakup chroniony</strong><br> Twoje dane są przetwarzane zgodnie z Polityką prywatności
       </div>
     </div>
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">🛡️</div>
       <div class="c4x-trust-text">
         <strong>Gwarancja 2 lata</strong><br>
-        Możesz zwrócić bez obaw w ciągu 30 dni
+        Możesz zwrócić w ciągu 30 dni (koszt odesłania pokrywa klient)
       </div>
     </div>
   </div>
 </section>
 
-<section class="c4x-order-stock-section">
-  <div class="c4x-stock-title">
-    Sztuki jeszcze dostępne
-  </div>
-  <div class="c4x-stock-wrap">
-    <div class="c4x-stock-bar-bg">
-      <div class="c4x-stock-bar-fill" style="width:40%;"></div>
-      <div class="c4x-stock-bar-label">
-        ZOSTAŁO TYLKO <span>7</span> SZTUK
-      </div>
-    </div>
-  </div>
-  <div class="c4x-warning-box">
-    <div class="c4x-warning-title">Ważne!</div>
-    <div class="c4x-warning-subtitle">
-      Magazyn szybko się opróżnia!
-    </div>
-    <div class="c4x-warning-text">
-      Właśnie teraz wielu innych klientów patrzy na ten produkt: dlatego sztuki znikają tak szybko.
-    </div>
-    <div class="c4x-warning-text c4x-warning-text-last">
-      Kup teraz i zabezpiecz jedną z ostatnich sztuk w dzisiejszej cenie promocyjnej.
-    </div>
-  </div>
-</section>
 
 
 <section class="x9-form-section" id="FORM">
@@ -287,16 +245,14 @@ window.SITE_CONFIG = {
         Wreszcie podkaszarka, która upraszcza Ci weekend
       </h2>
 
-      <p>
-        Mniej przerw, mniej serwisu, mniej hałasu. Po prostu szybciej posprzątany ogród.
-      </p>
+      <p>Bez mieszanki, bez szarpania linki i ciszej niż silnik spalinowy.</p>
     </div>
 
     <div class="benefits-grid">
 
       <div class="benefit-card">
         <div class="benefit-image">
-          <img loading="lazy" src="/assets/img/products/trimmer-x9-pro/benefit-1.webp" alt="Zadbany ogród szybciej" decoding="async" loading="lazy" width="760" height="760">
+          <img loading="lazy" src="/assets/img/products/trimmer-x9-pro/benefit-1.webp" alt="Trimmer X9 PRO podczas pracy w ogrodzie" decoding="async" loading="lazy" width="760" height="760">
         </div>
 
         <div class="benefit-content">
@@ -310,9 +266,6 @@ window.SITE_CONFIG = {
             Gdy narzędzie pracuje szybko i bez przerw, ogród przestaje być ciężarem. Z 2 akumulatorami i 4 wymiennymi tarczami przechodzisz z zadania na zadanie bez zatrzymywania się na ładowanie czy zmianę narzędzia.
           </p>
 
-          <div class="benefit-highlight">
-            300 m² ogrodu w mniej niż godzinę.
-          </div>
 
           <p>
             Co zrobisz z zaoszczędzonym czasem, to już Twoja sprawa.
@@ -322,53 +275,29 @@ window.SITE_CONFIG = {
 
       <div class="benefit-card">
         <div class="benefit-image">
-          <img loading="lazy" src="/assets/img/products/trimmer-x9-pro/benefit-2.webp" alt="Zerowy serwis podkaszarki" decoding="async" loading="lazy" width="760" height="760">
+          <img loading="lazy" src="/assets/img/products/trimmer-x9-pro/benefit-2.webp" alt="Baterie i jednostka napędowa Trimmer X9 PRO" decoding="async" loading="lazy" width="760" height="760">
         </div>
 
         <div class="benefit-content">
           <div class="benefit-icon">🔧</div>
 
-          <h3>
-            Ostatni raz płacisz za naprawę podkaszarki
-          </h3>
+          <h3>Mniej konserwacji</h3>
 
-          <p>
-            Silnik bezszczotkowy nie ma części, które się zużywają. Akumulatory wymienia się osobno — nie musisz kupować całego zestawu.
-          </p>
-
-          <div class="benefit-highlight">
-            Proste części. Mniej kosztów. Mniej problemów.
-          </div>
-
-          <p>
-            Tarcze są uniwersalnym standardem — znajdziesz je online lub w każdym sklepie żelaznym. Trzy lata po zakupie tego zestawu nie wydałeś ani złotówki na serwis.
-          </p>
+          <p>Silnik bezszczotkowy nie ma świecy, filtra paliwa ani gaźnika. Każdą baterię można wymienić osobno.</p>
         </div>
       </div>
 
       <div class="benefit-card">
-        <div class="benefit-image">
-          <img loading="lazy" src="/assets/img/products/trimmer-x9-pro/benefit-3.webp" alt="Cicha podkaszarka do ogrodu" decoding="async" loading="lazy" width="760" height="760">
-        </div>
 
         <div class="benefit-content">
-          <div class="benefit-icon">🔇</div>
+          <div class="benefit-icon">🔋</div>
 
-          <h3>
-            Pracujesz, kiedy chcesz. Bez przeprosin u sąsiadów.
-          </h3>
+          <h3>Bez benzyny i bez spalin</h3>
 
-          <p>
-            70 dB to poziom ożywionej rozmowy. 95-105 dB to benzynowa podkaszarka w ruchu — jak młot pneumatyczny.
-          </p>
+<p>Działa na akumulator: nie trzeba przygotowywać mieszanki, nie ma spalin ani linki rozrusznika do szarpania.</p>
 
-          <div class="benefit-highlight">
-            Koszisz w sobotę o 8 rano, nie budząc bloku.
-          </div>
+          <div class="benefit-highlight">Jeden przycisk i pracujesz.</div>
 
-          <p>
-            Z Trimmer X9 PRO możesz pracować przy roślinach, bez ochrony słuchu i bez skarg. Ogród zaczyna sprawiać przyjemność.
-          </p>
         </div>
       </div>
 
@@ -395,7 +324,7 @@ window.SITE_CONFIG = {
   <div class="tx-cmp-header">
     <div class="tx-cmp-label">⚖️ Porównanie</div>
     <h2>Benzyna czy Trimmer X9 PRO: różnicę czuć od pierwszego cięcia</h2>
-    <p>Ta sama praca zrobiona. Połowa wysiłku, zero tankowania.</p>
+    <p>Ten sam ogród, bez benzyny i bez tankowania.</p>
   </div>
 
   <div class="tx-cmp-table">
@@ -414,14 +343,10 @@ window.SITE_CONFIG = {
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Waga</div>
       <div class="tx-cmp-no">Ciężka na ramieniu, plecy to czują</div>
-      <div class="tx-cmp-yes">✅ 1,2 kg, szelki w zestawie</div>
+      <div class="tx-cmp-yes">✅ Szelki w zestawie</div>
     </div>
 
-    <div class="tx-cmp-row">
-      <div class="tx-cmp-comp">Hałas</div>
-      <div class="tx-cmp-no">95–105 dB</div>
-      <div class="tx-cmp-yes">✅ 70 dB — praca w sobotę o 8 rano</div>
-    </div>
+    
 
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Koszt użycia</div>
@@ -432,7 +357,7 @@ window.SITE_CONFIG = {
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Serwis</div>
       <div class="tx-cmp-no">Świeca, filtr, gaźnik, mechanik</div>
-      <div class="tx-cmp-yes">✅ Silnik bezszczotkowy: żadnych zużywających się części</div>
+      <div class="tx-cmp-yes">✅ Silnik bezszczotkowy: bez świecy i gaźnika</div>
     </div>
 
     <div class="tx-cmp-row">
@@ -479,14 +404,12 @@ window.SITE_CONFIG = {
         <div class="kit-component">
           ⚙️ Korpus główny z silnikiem bezszczotkowym 21V
         </div>
-        <div class="kit-benefit">
-          Silnik bezobsługowy, który działa latami — część, która zmienia wszystko
-        </div>
+        <div class="kit-benefit">Silnik bezszczotkowy, bez szczotek do wymiany</div>
       </div>
 
       <div class="kit-row">
         <div class="kit-component">
-          🔋 2 akumulatory 21V LiPo w zestawie
+          🔋 2 akumulatory 21V w zestawie
         </div>
         <div class="kit-benefit">
           Jeden pracuje, drugi się ładuje — nigdy się nie zatrzymujesz
@@ -515,18 +438,14 @@ window.SITE_CONFIG = {
         <div class="kit-component">
           🪚 Tarcza metalowa 40 zębów
         </div>
-        <div class="kit-benefit">
-          Na krzewy, chwasty i twardą roślinność — tnie wszystko
-        </div>
+        <div class="kit-benefit">Na cienkie krzewy i zarośla</div>
       </div>
 
       <div class="kit-row">
         <div class="kit-component">
           🔩 Tarcza 3 zęby ze stali
         </div>
-        <div class="kit-benefit">
-          Na pniaki i korzenie — nóż do ciężkiej pracy
-        </div>
+        <div class="kit-benefit">Na gęste chwasty i jeżyny</div>
       </div>
 
       <div class="kit-row">
@@ -542,15 +461,12 @@ window.SITE_CONFIG = {
         <div class="kit-component">
           🎽 Regulowane szelki + kółka podporowe
         </div>
-        <div class="kit-benefit">
-          Rozkłada ciężar — pracujesz godzinami, nie czując ramion
-        </div>
+        <div class="kit-benefit">Pomaga rozłożyć ciężar na ramionach</div>
       </div>
 
       <div class="kit-row">
         <div class="kit-component">
-          🧵 Żyłka zapasowa w 5 kolorach
-        </div>
+          🧵 Żyłka zapasowa</div>
         <div class="kit-benefit">
           Uniwersalna kompatybilność — nigdy nie zostaniesz bez żyłki
         </div>
@@ -585,9 +501,7 @@ window.SITE_CONFIG = {
           <span>Kupowałem już bezprzewodowe podkaszarki, które mnie zawiodły.</span>
           <strong>+</strong>
         </summary>
-        <div class="faq-answer">
-          Wiemy. Większość używa silników szczotkowych, które zużywają się po 18 miesiącach. Trimmer X9 PRO ma silnik bezszczotkowy — żywotność nawet 3 razy dłuższa. To różnica między produktem jednorazowym a narzędziem zaprojektowanym na lata.
-        </div>
+        <div class="faq-answer">Trimmer X9 PRO ma silnik bezszczotkowy, bez szczotek węglowych do wymiany. Masz 30 dni na przetestowanie zgodnie z warunkami zwrotu.</div>
       </details>
 
       <details class="faq-item">
@@ -595,9 +509,7 @@ window.SITE_CONFIG = {
           <span>Czy będzie wystarczająco mocny na chwasty i twardą roślinność?</span>
           <strong>+</strong>
         </summary>
-        <div class="faq-answer">
-          Stalowa tarcza 3-zębowa jest przeznaczona do cięższej pracy: pniaki, korzenie, twarda roślinność. Przy 21V i silniku bezszczotkowym Trimmer X9 PRO daje moment obrotowy do intensywnych prac domowych. To nie zabawka.
-        </div>
+        <div class="faq-answer">Stalowa tarcza 3-zębna służy do gęstych chwastów i jeżyn. Nie używaj jej do pniaków, korzeni ani drewna.</div>
       </details>
 
       <details class="faq-item">
@@ -605,9 +517,7 @@ window.SITE_CONFIG = {
           <span>A jeśli akumulator zepsuje się po 2 latach?</span>
           <strong>+</strong>
         </summary>
-        <div class="faq-answer">
-          Możesz wymienić tylko akumulator 21V, bez kupowania całego zestawu. Jednostka główna jest zaprojektowana na lata: zmieniasz tylko to, co potrzeba, kiedy potrzeba.
-        </div>
+        <div class="faq-answer">Możesz wymienić samą baterię, bez kupowania całego zestawu od nowa.</div>
       </details>
 
       <details class="faq-item">
@@ -626,7 +536,7 @@ window.SITE_CONFIG = {
           <strong>+</strong>
         </summary>
         <div class="faq-answer">
-          Masz 30 dni na wypróbowanie. Jeśli z jakiegokolwiek powodu nie będziesz zadowolony, możesz poprosić o zwrot zgodnie z warunkami zwrotów. Zero ryzyka po Twojej stronie.
+          Masz 30 dni na wypróbowanie. Jeśli z jakiegokolwiek powodu nie będziesz zadowolony, możesz poprosić o zwrot zgodnie z warunkami zwrotów. Koszt odesłania pokrywa klient, z wyjątkiem produktu wadliwego lub błędnie wysłanego.
         </div>
       </details>
 

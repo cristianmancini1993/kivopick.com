@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'sk', COOKIE_TEXT: 'Používame technické súbory cookie a súbory cookie tretích strán.', COOKIE_ACCEPT: 'Súhlasím', COOKIE_LEARN: 'Viac informácií' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/sk/">Domov</a></nav>
+<nav class="site-header__nav"><a href="/">Domov</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -40,17 +43,15 @@
 <h2>2. Technické cookies (vždy aktívne)</h2>
 <p>Používame technické cookies nevyhnutné pre prevádzku webovej stránky (správa súhlasu, bezpečnosť, relácia). Tieto cookies nevyžadujú súhlas používateľa podľa platných predpisov.</p>
 <ul>
-<li>df_cookie_consent – ​​ukladá váš súhlas so súbormi cookie (trvanie: 12 mesiacov)</li>
-<li>df_countdown_end — časovač propagačnej ponuky (trvanie: 24 hodín)</li>
+<li><strong>df_cookie_consent</strong> — ukladá v prehliadači vašu voľbu o cookies (do vymazania údajov stránky)</li>
+<li><strong>df_gclid, df_utm_source a podobné</strong> — identifikátory z reklamného odkazu uložené v lokálnom úložisku prehliadača na priradenie objednávky k reklame (do vymazania údajov stránky)</li>
 </ul>
 <h2>3. Analytické a marketingové cookies (vyžaduje sa súhlas)</h2>
-<p>Iba s vaším výslovným súhlasom používame súbory cookie tretích strán na analýzu, marketing a remarketing prostredníctvom:</p>
+<p>Len ak ich v lište prijmete, používame reklamné súbory cookie:</p>
 <ul>
-<li>Meta (Facebook) Pixel – na meranie efektivity našich reklamných kampaní a vytváranie remarketingových publík. Meta zásady ochrany osobných údajov: facebook.com/policy.php</li>
-<li>Google Analytics — pre anonymnú analýzu návštevnosti. Zásady ochrany osobných údajov: policies.google.com/privacy</li>
-<li>Google Ads – na sledovanie konverzií a remarketing</li>
+<li><strong>Google Ads</strong> — meranie konverzií a remarketing. Zásady ochrany súkromia: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
 </ul>
-<p>Tieto súbory cookie sa inštalujú až po výslovnom súhlase používateľa prostredníctvom bannera súborov cookie, ktorý sa zobrazí pri vašej prvej návšteve.</p>
+<p>Kým ich neprijmete, reklamné súbory cookie sa neukladajú: značka Google beží v režime súhlasu a odosiela iba signály bez cookies.</p>
 <h2>4. Ako spravovať súbory cookie</h2>
 <p>Súbory cookie môžete prijať alebo odmietnuť prostredníctvom bannera, ktorý sa zobrazí pri vašej prvej návšteve. Svoje preferencie môžete kedykoľvek zmeniť aj prostredníctvom nastavení prehliadača:</p>
 <ul>

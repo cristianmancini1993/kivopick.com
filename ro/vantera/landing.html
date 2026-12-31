@@ -6,6 +6,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -13,7 +15,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>VANTERA™ — Motocoasă pe baterie, kit complet</title>
-<meta name="description" content="VANTERA™: taie, retează și modelează cu 2 baterii, motor brushless și kit de lame. 1,2 kg, ramburs la livrare, livrare 24/48h.">
+<meta name="description" content="VANTERA™: taie, retează și modelează cu 2 baterii, motor brushless și kit de lame, ramburs la livrare, livrare 24/48h.">
 <meta name="contact" content="info@kivopick.com">
 <meta name="theme-color" content="#007e41">
 <link rel="canonical" href="https://kivopick.com/ro/vantera/landing.html">
@@ -25,7 +27,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:type" content="product">
 <meta property="og:title" content="VANTERA™ — Kit complet la 399 lei">
-<meta property="og:description" content="300 m² de grădină cu o singură încărcare. 2 baterii, motor brushless, ramburs la livrare.">
+<meta property="og:description" content="O grădină îngrijită fără benzină. 2 baterii, motor brushless, ramburs la livrare.">
 <meta property="og:image" content="https://kivopick.com/assets/img/products/vantera/hero.webp">
 <meta property="og:url" content="https://kivopick.com/ro/vantera/landing.html">
 <meta name="twitter:card" content="summary_large_image">
@@ -43,7 +45,7 @@
   "@type": "Product",
   "name": "VANTERA",
   "image": "https://kivopick.com/assets/img/products/vantera/hero.webp",
-  "description": "Motocoasă pe baterie cu motor brushless, 2 baterii și kit de lame: fir automat, disc 40 dinți, disc 3 dinți și lamă multifuncțională. Doar 1,2 kg.",
+  "description": "Motocoasă pe baterie cu motor brushless, 2 baterii și kit de lame: fir automat, disc 40 dinți, disc 3 dinți și lamă multifuncțională.",
   "brand": { "@type": "Brand", "name": "VANTERA" },
   "offers": {
     "@type": "Offer",
@@ -78,9 +80,9 @@ window.SITE_CONFIG = {
 </script>
 <script src="/assets/js/tracking.js" defer></script>
 <script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body class="vantera">
-<div class="announce-bar" role="status">AZI REDUCERE DE 50%</div>
 
 <section class="trim-hero">
   <div class="trim-hero__wrap">
@@ -89,67 +91,49 @@ window.SITE_CONFIG = {
         ✅ Ramburs la livrare · Livrare 24/48h
       </div>
       <h1>
-        300 m² de grădină cu o singură încărcare.
+        O grădină îngrijită fără benzină.
         <span class="trim-green-highlight">
           Adio definitiv la benzină, amestec și smucituri.
         </span>
       </h1>
       <p class="trim-subtitle">
-        VANTERA™: Taie, retează și modelează cu precizie milimetrică. Uită necazurile uneltelor vechi: cu doar <b>1,2 kg</b> și puterea a <b>2 baterii litiu-ion de 48V</b>, îngrijirea gazonului devine rapidă și ușoară. Putere pură, zero obstacole.
+        VANTERA™: Taie, retează și modelează. Uită necazurile uneltelor vechi: cu puterea a <b>2 baterii litiu-ion de 48V</b>, îngrijirea gazonului devine rapidă și ușoară. Putere pură, zero obstacole.
       </p>
       <div class="trim-hero__image mobile-only">
-        <img decoding="async" src="/assets/img/products/vantera/hero.webp" alt="VANTERA kit complet" width="1254" height="1254" fetchpriority="high">
+        <img decoding="async" src="/assets/img/products/vantera/hero.webp" alt="VANTERA la lucru în grădină" width="1254" height="1254" fetchpriority="high">
       </div>
       <div class="c4x-price-box">
         <div class="c4x-price-top">
-          <div class="c4x-sale-badge">-50%</div>
           <div class="c4x-price-content">
             <div class="c4x-price-row">
               <span class="c4x-new-price">399 lei</span>
-              <span class="c4x-old-price">798 lei</span>
             </div>
           </div>
         </div>
-        <div class="c4x-stock-bar">
-          <div class="c4x-stock-bar-fill"></div>
-        </div>
-        <div class="c4x-stock-text">🔥 Mai sunt doar <strong>7 bucăți</strong> la acest preț</div>
       </div>
       <ul class="trim-benefits">
         <li>
           <span>🔋</span>
           <div>
-            <strong>2 baterii cadou = lucru continuu, fără pauze.</strong>
-            Una în uz, cealaltă la încărcat. Nu te oprești niciodată în mijlocul grădinii cu bateria descărcată.
-          </div>
+            <strong>2 baterii incluse = lucru continuu, fără pauze.</strong> Cât folosești o baterie, cealaltă se poate încărca.</div>
         </li>
         <li>
           <span>⚙️</span>
           <div>
-            <strong>Motor brushless 3500W — durează de 3 ori mai mult.</strong>
-            Nicio piesă care se uzează, zero întreținere, zero mecanic. Pornește și funcționează ani de zile.
-          </div>
+            <strong>Motor brushless.</strong> Fără perii de schimbat și fără amestec de pregătit.</div>
         </li>
         <li>
           <span>🪚</span>
           <div>
-            <strong>Schimb de lamă în 10 secunde, fără unelte.</strong>
+            <strong>Lame interschimbabile.</strong>
             Fir automat, disc 40 dinți, disc 3 dinți, lamă multifuncțională. Un kit pentru iarbă, mărăcini, tufișuri și borduri.
-          </div>
-        </li>
-        <li>
-          <span>🔇</span>
-          <div>
-            <strong>Doar 70 dB de zgomot.</strong>
-            Motocoasa pe benzină face 95–105 dB. Lucrezi sâmbăta la 8 fără să trezești vecinii.
           </div>
         </li>
         <li>
           <span>💸</span>
           <div>
             <strong>O încărcare costă mai puțin de 0,75 lei</strong>
-            Adio canistrelor de benzină amestecată cu ulei. Economia din prima lună acoperă deja o parte din kit.
-          </div>
+            Adio canistrelor de benzină amestecată cu ulei.</div>
         </li>
       </ul>
       <a href="#FORM" class="trim-cta">
@@ -162,14 +146,14 @@ window.SITE_CONFIG = {
       </div>
     </div>
     <div class="trim-hero__image desktop-only">
-      <img decoding="async" src="/assets/img/products/vantera/hero.webp" alt="VANTERA kit complet" width="1254" height="1254">
+      <img decoding="async" src="/assets/img/products/vantera/hero.webp" alt="VANTERA la lucru în grădină" width="1254" height="1254">
     </div>
   </div>
 </section>
 
 <section class="c4x-trust-box">
   <div class="c4x-trust-header">
-    CUMPĂRĂTURĂ SIGURĂ • LIVRARE EXPRESS • GARANȚIE COMPLETĂ
+    CUMPĂRĂTURĂ SIGURĂ • LIVRARE EXPRESS • GARANȚIE 2 ANI
   </div>
   <div class="c4x-trust-list">
     <div class="c4x-trust-item">
@@ -189,45 +173,19 @@ window.SITE_CONFIG = {
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">🔒</div>
       <div class="c4x-trust-text">
-        <strong>Cumpărătură protejată</strong><br>
-        Datele tale personale sunt protejate 100%
+        <strong>Cumpărătură protejată</strong><br> Datele tale sunt prelucrate conform Politicii de confidențialitate
       </div>
     </div>
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">🛡️</div>
       <div class="c4x-trust-text">
         <strong>Garanție 2 ani</strong><br>
-        Îl poți returna fără griji în 30 de zile
+        Îl poți returna în 30 de zile (returnarea este suportată de client)
       </div>
     </div>
   </div>
 </section>
 
-<section class="c4x-order-stock-section">
-  <div class="c4x-stock-title">
-    Bucăți încă disponibile
-  </div>
-  <div class="c4x-stock-wrap">
-    <div class="c4x-stock-bar-bg">
-      <div class="c4x-stock-bar-fill" style="width:40%;"></div>
-    </div>
-    <div class="c4x-stock-bar-label">
-        MAI SUNT DOAR <span>7</span> BUCĂȚI
-      </div>
-  </div>
-  <div class="c4x-warning-box">
-    <div class="c4x-warning-title">Important!</div>
-    <div class="c4x-warning-subtitle">
-      Depozitul se golește rapid!
-    </div>
-    <div class="c4x-warning-text">
-      Chiar acum mulți alți clienți au ochii pe acest produs: de aceea stocul scade atât de repede.
-    </div>
-    <div class="c4x-warning-text c4x-warning-text-last">
-      Cumpără acum și asigură-ți una dintre ultimele bucăți la prețul de azi.
-    </div>
-  </div>
-</section>
 
 <section class="tx-form-section" id="FORM">
   <div class="tx-form-card">
@@ -268,10 +226,6 @@ window.SITE_CONFIG = {
       </h2>
     </div>
 
-    <div class="problem-image">
-      <img decoding="async" loading="lazy" src="/assets/img/products/vantera/problema.webp" alt="Unelte de grădină ieftine care nu își țin promisiunile">
-    </div>
-
     <div class="problem-content">
       <p>
         Știi povestea pe de rost. Comanzi online o motocoasă ieftină.
@@ -289,14 +243,6 @@ window.SITE_CONFIG = {
         te lasă în drum tocmai când ai nevoie, și fiecare pornire e o luptă
         cu șnurul de smucire.
       </p>
-
-      <div class="problem-truth">
-        <span>❌</span>
-        <p>
-          Aici nu e vorba de ghinion.<br>
-          <strong>Adevărul e că uneltele de câțiva euro se nasc ca să le cumperi din nou — nu ca să reziste ani de zile.</strong>
-        </p>
-      </div>
     </div>
 
     <div class="problem-cta"><a href="#FORM" class="t77bn-cta">Ia-ți acum VANTERA ↓</a></div>
@@ -314,39 +260,29 @@ window.SITE_CONFIG = {
 
     <div class="t77bx-media">
       <div class="t77bx-frame">
-        <img decoding="async" loading="lazy" src="/assets/img/products/vantera/meccanismo.webp" alt="VANTERA și motorul său fără perii">
+        <img decoding="async" loading="lazy" src="/assets/img/products/vantera/meccanismo.webp" alt="VANTERA: capul de tăiere">
         <span class="t77bx-chip">⚙️ Brushless</span>
       </div>
     </div>
 
     <div class="t77bx-body">
-      <p class="t77bx-lead">
-        Într-un motor tradițional găsești perii de carbon, iar materialul ăsta e făcut să se uzeze. După 18-24 de luni de lucru, puterea scade. Temperatura crește. Și mai devreme sau mai târziu totul se oprește.
-      </p>
+      <p class="t77bx-lead">Într-un motor tradițional lucrează perii de carbon, care se uzează în timp.</p>
 
       <div class="t77bx-cards">
         <div class="t77bx-card t77bx-card--key">
           <div class="t77bx-ic">✅</div>
           <div class="t77bx-txt">
-            <strong>La brushless periile nu există deloc.</strong>
-            Zero perii = zero frecare internă care se uzează = zero scădere de putere odată cu sezoanele.
+            <strong>La brushless periile nu există deloc.</strong> Fără perii înseamnă că nu ai perii de verificat sau de schimbat.
           </div>
         </div>
 
         <div class="t77bx-card">
           <div class="t77bx-ic">🔧</div>
           <div class="t77bx-txt">
-            <strong>Este exact motorul montat pe VANTERA.</strong>
-            De aceea durata de viață trece cu mult peste a tunsoriilor ieftine obișnuite.
+            <strong>Este exact motorul montat pe VANTERA.</strong> Pornește de la un buton, fără amestec și fără șnur.
           </div>
         </div>
       </div>
-
-      <p class="t77bx-note">
-        E același raționament care desparte un motor pe benzină de unul electric de performanță: mai puține piese care se freacă, randament mai bun, durată mai mare.
-      </p>
-
-      <div class="t77bx-final">Aici nu e vorba de reclamă. <b>Vorbește ingineria.</b></div>
     </div>
 
     <div class="t77bx-cta"><a href="#FORM" class="t77bn-cta">Ia-ți acum VANTERA ↓</a></div>
@@ -360,47 +296,37 @@ window.SITE_CONFIG = {
     <div class="t77bn-head">
       <div class="t77bn-label">✅ Avantajele concrete</div>
       <h2>Iată motocoasa care îți ușurează weekendul</h2>
-      <p>Te oprești mai puțin, pui mai puține mâini, faci mult mai puțin zgomot. Și verdele revine în ordine în mult mai puțin timp.</p>
+      <p>Fără amestec, fără smucituri la șnur și mai puțin zgomot decât un motor pe benzină.</p>
     </div>
 
     <div class="t77bn-rows">
 
       <div class="t77bn-row">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/vantera/benefit1.webp" alt="Gazon pus la punct în timp scurt">
-        </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">⏱️</div>
           <h3>Gata cu weekendurile sacrificate în grădină</h3>
           <p>Dacă unealta merge și nu te obligă la opriri continue, îngrijirea verdelui nu te mai apasă. Ai 2 baterii și 4 lame care se schimbă din zbor: treci de la un tip de tăiere la altul fără să te oprești să încarci sau să iei altă unealtă.</p>
-          <div class="t77bn-hl">Un teren de 300 m² gata în mai puțin de o oră.</div>
           <p>Cum folosești orele care îți rămân, decizi tu.</p>
         </div>
       </div>
 
       <div class="t77bn-row t77bn-row--rev">
         <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/vantera/benefit2.webp" alt="Motocoasă care nu cere întreținere">
+          <img decoding="async" loading="lazy" src="/assets/img/products/vantera/benefit2.webp" alt="Baterii și unitatea motor VANTERA">
         </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">🔧</div>
-          <h3>Ultima ta factură de reparație pentru o motocoasă</h3>
-          <p>În brushless nu e nimic care să se uzeze. Și fiecare baterie se schimbă separat — fără să cumperi tot kitul din nou.</p>
-          <div class="t77bn-hl">Piese ușor de găsit. Cheltuieli reduse. Mai puține bătăi de cap.</div>
-          <p>Lamele respectă măsura universală: le găsești online sau la magazinul de scule de lângă casă. La trei ani de la cumpărarea acestui kit, întreținerea te-a costat zero euro.</p>
+          <h3>Mai puțină întreținere</h3>
+          <p>Motorul brushless nu are bujie, filtru de benzină sau carburator. Fiecare baterie se poate schimba separat.</p>
         </div>
       </div>
 
       <div class="t77bn-row">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/vantera/benefit3.webp" alt="Mașină de tuns iarba silențioasă pentru grădină">
-        </div>
         <div class="t77bn-c">
-          <div class="t77bn-ic">🔇</div>
-          <h3>Taie la ora care îți convine. Fără scuze față de vecini.</h3>
-          <p>Suntem la 70 dB, cât două persoane care discută cu aprindere. Un model pe benzină în funcțiune merge între 95-105 dB: practic un ciocan pneumatic.</p>
-          <div class="t77bn-hl">Pornești sâmbătă la 8 și lași tot blocul să doarmă.</div>
-          <p>VANTERA te lasă să finișezi lângă straturi fără căști antifonice și fără proteste. Îngrijirea grădinii devine din nou o plăcere.</p>
+          <div class="t77bn-ic">🔋</div>
+          <h3>Fără benzină și fără fum</h3>
+<p>Funcționează pe baterie: nu ai amestec de pregătit, nu scoate gaze de eșapament și nu are șnur de tras.</p>
+          <div class="t77bn-hl">Un buton și pornește.</div>
         </div>
       </div>
 
@@ -424,7 +350,7 @@ window.SITE_CONFIG = {
   <div class="tx-cmp-header">
     <div class="tx-cmp-label">⚖️ Comparația</div>
     <h2>Benzină sau VANTERA: diferența se simte de la prima tăiere</h2>
-    <p>Aceeași treabă terminată. Jumătate din efort, zero alimentări.</p>
+    <p>Aceeași grădină, fără benzină și fără alimentări.</p>
   </div>
   <div class="tx-cmp-table">
     <div class="tx-cmp-table-header">
@@ -440,13 +366,9 @@ window.SITE_CONFIG = {
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Greutate</div>
       <div class="tx-cmp-no">Greu pe umăr, spatele o simte</div>
-      <div class="tx-cmp-yes">✅ 1,2 kg, cu ham inclus</div>
+      <div class="tx-cmp-yes">✅ Ham inclus</div>
     </div>
-    <div class="tx-cmp-row">
-      <div class="tx-cmp-comp">Zgomot</div>
-      <div class="tx-cmp-no">95–105 dB</div>
-      <div class="tx-cmp-yes">✅ 70 dB — lucrezi sâmbăta la 8</div>
-    </div>
+    
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Cost per utilizare</div>
       <div class="tx-cmp-no">Canistre de benzină amestecată cu ulei</div>
@@ -455,7 +377,7 @@ window.SITE_CONFIG = {
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Întreținere</div>
       <div class="tx-cmp-no">Bujie, filtru, carburator, mecanic</div>
-      <div class="tx-cmp-yes">✅ Motor brushless: nicio piesă care se uzează</div>
+      <div class="tx-cmp-yes">✅ Motor brushless: fără bujie și carburator</div>
     </div>
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Accesorii</div>
@@ -484,15 +406,15 @@ window.SITE_CONFIG = {
         <div>Componentă</div>
         <div>De ce contează</div>
       </div>
-      <div class="kit-row"><div class="kit-component">⚙️ Corp principal motor brushless 48V</div><div class="kit-benefit">Motor fără întreținere care ține ani — piesa care schimbă totul</div></div>
-      <div class="kit-row"><div class="kit-component">🔋 2 baterii 48V LiPo incluse</div><div class="kit-benefit">Una lucrează, cealaltă se încarcă — nu te oprești niciodată</div></div>
+      <div class="kit-row"><div class="kit-component">⚙️ Corp principal motor brushless 48V</div><div class="kit-benefit">Motor brushless fără perii de schimbat</div></div>
+      <div class="kit-row"><div class="kit-component">🔋 2 baterii 48V incluse</div><div class="kit-benefit">Una lucrează, cealaltă se încarcă — nu te oprești niciodată</div></div>
       <div class="kit-row"><div class="kit-component">⚡ Încărcător rapid 60–90 min</div><div class="kit-benefit">Încarci în timpul prânzului și după-amiaza ești gata</div></div>
       <div class="kit-row"><div class="kit-component">🌿 Cap cu fir automat</div><div class="kit-benefit">Pentru iarbă înaltă și borduri precise — fir 1,6 mm, schimb universal</div></div>
-      <div class="kit-row"><div class="kit-component">🪚 Disc metalic 40 dinți</div><div class="kit-benefit">Pentru tufișuri, mărăcini și vegetație dură — taie tot</div></div>
-      <div class="kit-row"><div class="kit-component">🔩 Disc 3 dinți din oțel</div><div class="kit-benefit">Pentru cioate și rădăcini — lama de lucru greu</div></div>
+      <div class="kit-row"><div class="kit-component">🪚 Disc metalic 40 dinți</div><div class="kit-benefit">Pentru tufișuri subțiri și mărăcinișuri</div></div>
+      <div class="kit-row"><div class="kit-component">🔩 Disc 3 dinți din oțel</div><div class="kit-benefit">Pentru buruieni dese și mărăcini</div></div>
       <div class="kit-row"><div class="kit-component">✂️ Lamă multifuncțională</div><div class="kit-benefit">Pentru finisaje precise pe gazon compact</div></div>
-      <div class="kit-row"><div class="kit-component">🎽 Ham reglabil + roți de sprijin</div><div class="kit-benefit">Distribuie greutatea — lucrezi ore fără să simți brațele</div></div>
-      <div class="kit-row"><div class="kit-component">🧵 Fir de rezervă 5 culori</div><div class="kit-benefit">Compatibil standard universal — nu rămâi niciodată fără</div></div>
+      <div class="kit-row"><div class="kit-component">🎽 Ham reglabil + roți de sprijin</div><div class="kit-benefit">Ajută la distribuirea greutății pe umeri</div></div>
+      <div class="kit-row"><div class="kit-component">🧵 Fir de rezervă</div><div class="kit-benefit">Compatibil standard universal — nu rămâi niciodată fără</div></div>
     </div>
   </div>
 </section>
@@ -508,15 +430,15 @@ window.SITE_CONFIG = {
     <div class="faq-list">
       <details class="faq-item" open>
         <summary><span>Am mai cumpărat motocoase fără fir care m-au dezamăgit.</span><strong>+</strong></summary>
-        <div class="faq-answer">Știm. Majoritatea folosesc motoare cu perii care se uzează după 18 luni. VANTERA folosește motor brushless fără perii — durata de viață e de până la 3 ori mai mare. E diferența dintre un produs de unică folosință și o unealtă proiectată să țină.</div>
+        <div class="faq-answer">VANTERA are motor brushless, fără perii de carbon de schimbat. Ai 30 de zile să îl încerci, conform condițiilor de retur.</div>
       </details>
       <details class="faq-item">
         <summary><span>Va fi destul de puternic pentru mărăcini și vegetație dură?</span><strong>+</strong></summary>
-        <div class="faq-answer">Discul cu 3 dinți din oțel e gândit pentru lucrări mai grele, precum cioate, rădăcini și vegetație dură. La 48V cu motor brushless, VANTERA oferă un cuplu potrivit pentru lucrări casnice intense. Nu e o jucărie.</div>
+        <div class="faq-answer">Discul de oțel cu 3 dinți este gândit pentru buruieni dese și mărăcini. Nu îl folosi pe cioate, rădăcini sau lemn.</div>
       </details>
       <details class="faq-item">
         <summary><span>Și dacă bateria se strică după 2 ani?</span><strong>+</strong></summary>
-        <div class="faq-answer">Poți înlocui doar bateria 48V, fără să recumperi tot kitul. Unitatea principală e proiectată să țină ani: schimbi doar ce trebuie, când trebuie.</div>
+        <div class="faq-answer">Poți înlocui doar bateria, fără să cumperi din nou tot kitul.</div>
       </details>
       <details class="faq-item">
         <summary><span>Nu am încredere să plătesc înainte să văd produsul.</span><strong>+</strong></summary>
@@ -524,7 +446,7 @@ window.SITE_CONFIG = {
       </details>
       <details class="faq-item">
         <summary><span>Și dacă nu sunt mulțumit?</span><strong>+</strong></summary>
-        <div class="faq-answer">Ai 30 de zile să-l încerci. Dacă din orice motiv nu ești mulțumit, poți cere rambursarea conform condițiilor de retur. Zero riscuri din partea ta.</div>
+        <div class="faq-answer">Ai 30 de zile să-l încerci. Dacă din orice motiv nu ești mulțumit, poți cere rambursarea conform condițiilor de retur. Costul returnării este suportat de client, cu excepția produselor defecte sau greșite.</div>
       </details>
     </div>
     <div class="faq-trust-box">

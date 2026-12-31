@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'hu', COOKIE_TEXT: 'Technikai és harmadik féltől származó sütiket használunk.', COOKIE_ACCEPT: 'Elfogadom', COOKIE_LEARN: 'További információk' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/hu/">Kezdőlap</a></nav>
+<nav class="site-header__nav"><a href="/">Kezdőlap</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -40,17 +43,15 @@
 <h2>2. Technikai cookie-k (mindig aktívak)</h2>
 <p>A weboldal működéséhez (beleegyezéskezelés, biztonság, munkamenet) elengedhetetlen technikai sütiket használunk. Ezekhez a sütikhez a vonatkozó szabályozás értelmében nincs szükség a felhasználó hozzájárulására.</p>
 <ul>
-<li>df_cookie_consent – ​​eltárolja a cookie-hoz való hozzájárulását (időtartam: 12 hónap)</li>
-<li>df_countdown_end — promóciós ajánlat időzítője (időtartam: 24 óra)</li>
+<li><strong>df_cookie_consent</strong> — a böngészőben tárolja a sütikkel kapcsolatos döntését (a webhelyadatok törléséig)</li>
+<li><strong>df_gclid, df_utm_source és hasonlók</strong> — a hirdetési link azonosítói a böngésző helyi tárhelyén, a rendelés hirdetéshez kapcsolásához (a webhelyadatok törléséig)</li>
 </ul>
 <h2>3. Analytics és marketing cookie-k (beleegyezés szükséges)</h2>
-<p>Csak az Ön kifejezett beleegyezésével használunk harmadik féltől származó cookie-kat elemzési, marketing és remarketing célokra:</p>
+<p>Csak akkor használunk hirdetési sütiket, ha a sávban elfogadja:</p>
 <ul>
-<li>Meta (Facebook) Pixel – hirdetési kampányaink hatékonyságának mérésére és remarketingközönségek létrehozására. Meta adatvédelmi szabályzat: facebook.com/policy.php</li>
-<li>Google Analytics – névtelen forgalomelemzéshez. Adatvédelmi irányelvek: policy.google.com/privacy</li>
-<li>Google Ads – a konverziókövetéshez és a remarketinghez</li>
+<li><strong>Google Ads</strong> — konverziómérés és remarketing. Adatvédelmi irányelvek: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
 </ul>
-<p>Ezek a cookie-k csak akkor kerülnek telepítésre, ha a felhasználó kifejezett hozzájárulását adta az első látogatáskor megjelenő cookie-szalagon keresztül.</p>
+<p>Amíg nem fogadja el, nem helyezünk el hirdetési sütiket: a Google-címke hozzájárulási módban működik, és csak süti nélküli jeleket küld.</p>
 <h2>4. A cookie-k kezelése</h2>
 <p>A cookie-k elfogadását vagy elutasítását az első látogatáskor megjelenő banneren keresztül tudja elfogadni. A beállításokat a böngésző beállításaiban is bármikor módosíthatja:</p>
 <ul>

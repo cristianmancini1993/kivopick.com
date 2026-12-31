@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -25,11 +27,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'ro', COOKIE_TEXT: 'Folosim cookie-uri tehnice și cookie-uri de la terți.', COOKIE_ACCEPT: 'Accept', COOKIE_LEARN: 'Află mai mult' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/ro/">Pagina principală</a></nav>
+<nav class="site-header__nav"><a href="/">Pagina principală</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -39,7 +42,7 @@
 <h2>1. Operator de date</h2>
 <p>CAPITALADV S.R.L. — Corso Buenos Aires 64, 20124 Milano, Italia</p>
 <h2>2. Datele pe care le colectăm</h2>
-<p>Colectăm următoarele date personale atunci când plasați o comandă: nume complet, număr de telefon, adresa de livrare. De asemenea, colectăm automat date tehnice (adresă IP, tip de browser, pagini vizitate) în scopuri de securitate și analiză.</p>
+<p>Când plasați o comandă colectăm numele, numărul de telefon și adresa de livrare. Colectăm automat și date tehnice (adresa IP, tipul de browser, paginile vizitate) și identificatorii linkului publicitar care v-a adus pe site (de ex. gclid, utm).</p>
 <h2>3. Scopul prelucrarii</h2>
 <p>Datele dumneavoastră sunt prelucrate exclusiv pentru:</p>
 <ul>
@@ -49,20 +52,22 @@
 <li>îndeplini obligațiile fiscale și contabile conform legislației italiene și ale UE</li>
 </ul>
 <h2>4. Temeiul juridic</h2>
-<p>Prelucrarea se bazează pe executarea unui contract de vânzare (Art. 6.1.b GDPR) și pe respectarea obligațiilor legale (Art. 6.1.c GDPR).</p>
+<p>Prelucrarea se bazează pe executarea unui contract de vânzare (art. 6 alin. 1 lit. b GDPR), pe respectarea obligațiilor legale (lit. c) și, pentru cookie-urile publicitare, pe consimțământul dumneavoastră (lit. a).</p>
 <h2>5. Păstrarea datelor</h2>
 <p>Datele legate de comenzi sunt păstrate timp de 10 ani, în conformitate cu obligațiile fiscale italiene. Datele tehnice de navigare sunt păstrate maxim 12 luni.</p>
 <h2>6. Destinatarii datelor</h2>
 <p>Datele dvs. pot fi partajate cu:</p>
 <ul>
-<li>curieri parteneri pentru expediere (de exemplu, BRT, GLS, DHL, DPD, Royal Mail)</li>
+<li>firme de curierat, pentru livrare</li>
 <li>autorităților fiscale și administrative atunci când este cerut de lege</li>
 <li>Furnizorii IT care gestionează infrastructura site-ului (în conformitate cu un anumit Acord de prelucrare a datelor în conformitate cu art. 28 GDPR)</li>
+<li>furnizori care primesc comenzile și le confirmă telefonic</li>
+<li>Google (Google Ads), pentru măsurarea publicității noastre; cookie-urile publicitare sunt folosite numai cu consimțământul dumneavoastră</li>
 </ul>
 <h2>7. Drepturile tale (GDPR)</h2>
 <p>În orice moment vă puteți exercita drepturile de acces, rectificare, ștergere, restricționare a prelucrării, portabilitatea datelor și opoziție scriind la info@kivopick.com . De asemenea, aveți dreptul de a depune o plângere la Autoritatea Italiană pentru Protecția Datelor ( www.garanteprivacy.it ) sau la autoritatea națională de supraveghere.</p>
 <h2>8. Transferuri în afara UE</h2>
-<p>Datele dumneavoastră sunt stocate pe servere situate în Uniunea Europeană. Orice transferuri în afara UE au loc numai către țări cu o decizie de adecvare sau în conformitate cu Clauze Contractuale Standard.</p>
+<p>Unii furnizori (precum Google) pot prelucra date în afara Uniunii Europene; aceste transferuri au loc numai pe baza unei decizii de adecvare sau a Clauzelor Contractuale Standard.</p>
 <h2>9. Modificări ale acestei Politici de confidențialitate</h2>
 <p>CAPITALADV S.R.L. își rezervă dreptul de a modifica această Politică de confidențialitate în orice moment. Actualizările vor fi publicate pe această pagină cu data modificării.</p>
 <h2>10. Contact</h2>

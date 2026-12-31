@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'hu', COOKIE_TEXT: 'Technikai és harmadik féltől származó sütiket használunk.', COOKIE_ACCEPT: 'Elfogadom', COOKIE_LEARN: 'További információk' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/hu/">Kezdőlap</a></nav>
+<nav class="site-header__nav"><a href="/">Kezdőlap</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -38,7 +41,7 @@
 <h2>1. Az eladó személyazonossága</h2>
 <p>CAPITALADV S.R.L. – Székhely: Corso Buenos Aires 64, 20124 Milano, Italia</p>
 <h2>2. Termékek és árak</h2>
-<p>A weboldalon feltüntetett árak euróban értendők és az ÁFA-t tartalmazzák. Az árak a megrendelés időpontjában érvényesek. Az Eladó fenntartja a jogot, hogy az árakat bármikor előzetes értesítés nélkül módosítsa; az alkalmazott ár azonban a megrendelés leadásakor megjelenő ár.</p>
+<p>Az árak az egyes termékoldalakon feltüntetett pénznemben értendők, és tartalmazzák az áfát. A rendelés elküldésekor megjelenített ár érvényes.</p>
 <h2>3. Rendelési folyamat</h2>
 <p>A Vevő megrendelését a weboldalon található űrlap kitöltésével adja le. A megrendelést 24 munkaórán belül telefonon visszaigazolja valamelyik szolgáltatónk. A telefonos visszaigazolás a vásárlási folyamat szerves része.</p>
 <h2>4. Fizetés – Utánvét</h2>
@@ -50,12 +53,10 @@
 <h2>7. Jogi megfelelőségi garancia</h2>
 <p>A termékekre az Olasz Fogyasztói Kódex 128. és azt követő cikkei által biztosított 24 hónapos jogi megfelelőségi garancia vonatkozik. A garancia a szállítás időpontjában meglévő megfelelőségi hibákra vonatkozik.</p>
 <h2>8. A felelősség korlátozása</h2>
-<p>A CAPITALADV S.R.L. nem vállal felelősséget a termékek nem rendeltetésszerű használatából, a Vevő által végrehajtott módosításokból vagy a használati utasítás be nem tartásából eredő károkért. Az Eladó felelőssége minden esetben a rendelés összegére korlátozódik.</p>
+<p>A CAPITALADV S.R.L. nem felel a helytelen használatból, a Vevő által végzett módosításokból vagy a használati utasítás be nem tartásából eredő károkért. E feltételek semmiben sem korlátozzák az Eladó felelősségét ott, ahol azt jogszabály nem engedi, sem a fogyasztó törvényes jogait.</p>
 <h2>9. Irányadó jog és joghatóság</h2>
-<p>Ezekre a feltételekre az olasz jog az irányadó. A fogyasztók esetében a fogyasztó lakóhelye vagy lakóhelye szerinti bíróság az illetékes. Minden egyéb jogvita esetében a Trentoi Bíróság kizárólagos illetékessége.</p>
-<h2>10. Online vitarendezés (ODR)</h2>
-<p>Az 524/2013/EU rendelettel összhangban tájékoztatjuk Önt, hogy az európai online vitarendezési (ODR) platformot a következő címen érheti el: ec.europa.eu/consumers/odr.</p>
-<h2>11. Kapcsolat</h2>
+<p>E feltételekre az olasz jog irányadó; a fogyasztót megilleti a lakóhelye szerinti ország kötelező szabályainak védelme is. Fogyasztók esetében a lakóhely szerinti bíróság illetékes. Minden más jogvitában a milánói bíróság kizárólagosan illetékes.</p>
+<h2>10. Kapcsolat</h2>
 <p>Kérdés esetén: info@kivopick.com</p>
 </div>
 </main>

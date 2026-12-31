@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'pl', COOKIE_TEXT: 'Używamy plików cookie technicznych i stron trzecich.', COOKIE_ACCEPT: 'Akceptuję', COOKIE_LEARN: 'Dowiedz się więcej' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/pl/">Strona główna</a></nav>
+<nav class="site-header__nav"><a href="/">Strona główna</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -38,7 +41,7 @@
 <h2>1. Tożsamość Sprzedającego</h2>
 <p>CAPITALADV S.R.L. — Siedziba spółki: Corso Buenos Aires 64, 20124 Milano, Italia</p>
 <h2>2. Produkty i ceny</h2>
-<p>Ceny na stronie podane są w walucie Euro i zawierają podatek VAT. Ceny obowiązują w chwili złożenia zamówienia. Sprzedawca zastrzega sobie prawo do zmiany cen w dowolnym momencie bez uprzedniego powiadomienia; jednakże stosowana jest cena wyświetlona w momencie złożenia zamówienia.</p>
+<p>Ceny są podane w walucie wskazanej na każdej stronie produktu i zawierają VAT. Obowiązuje cena wyświetlana w momencie złożenia zamówienia.</p>
 <h2>3. Proces zamówienia</h2>
 <p>Kupujący składa zamówienie poprzez wypełnienie formularza znajdującego się na stronie internetowej. Zamówienie potwierdzane jest telefonicznie w ciągu 24 godzin roboczych przez jednego z naszych operatorów. Potwierdzenie telefoniczne jest integralną częścią procesu zakupu.</p>
 <h2>4. Płatność — gotówką przy odbiorze</h2>
@@ -50,12 +53,10 @@
 <h2>7. Prawna gwarancja zgodności</h2>
 <p>Produkty objęte są 24-miesięczną prawną gwarancją zgodności przewidzianą w art. 128 i następnych włoskiego kodeksu konsumenckiego. Gwarancja obejmuje wady zgodności istniejące w momencie dostawy.</p>
 <h2>8. Ograniczenie odpowiedzialności</h2>
-<p>CAPITALADV S.R.L. nie ponosi odpowiedzialności za szkody powstałe w wyniku nieprawidłowego użytkowania produktów, modyfikacji dokonanych przez Kupującego lub niezastosowania się do instrukcji użytkowania. Odpowiedzialność Sprzedawcy jest w każdym przypadku ograniczona do kwoty zamówienia.</p>
+<p>CAPITALADV S.R.L. nie odpowiada za szkody spowodowane niewłaściwym użytkowaniem, modyfikacjami dokonanymi przez Kupującego lub nieprzestrzeganiem instrukcji obsługi. Żadne postanowienie regulaminu nie ogranicza odpowiedzialności Sprzedawcy tam, gdzie prawo na to nie pozwala, ani ustawowych praw konsumenta.</p>
 <h2>9. Prawo właściwe i jurysdykcja</h2>
-<p>Warunki te podlegają prawu włoskiemu. W przypadku konsumentów właściwym jest sąd właściwy ze względu na miejsce zamieszkania lub zamieszkania konsumenta. W przypadku wszystkich innych sporów wyłączną jurysdykcją jest Sąd w Trydencie.</p>
-<h2>10. Internetowe rozstrzyganie sporów (ODR)</h2>
-<p>Zgodnie z rozporządzeniem (UE) nr 524/2013 informujemy, że możesz uzyskać dostęp do europejskiej platformy internetowego rozstrzygania sporów (ODR) pod adresem: ec.europa.eu/consumers/odr.</p>
-<h2>11. Kontakt</h2>
+<p>Niniejsze warunki podlegają prawu włoskiemu; konsument zachowuje też ochronę przepisów bezwzględnie obowiązujących w kraju swojego zamieszkania. Dla konsumentów właściwy jest sąd miejsca zamieszkania. W pozostałych sporach wyłącznie właściwy jest sąd w Mediolanie.</p>
+<h2>10. Kontakt</h2>
 <p>W przypadku jakichkolwiek zapytań: info@kivopick.com</p>
 </div>
 </main>

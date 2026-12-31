@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -14,7 +16,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Apie mus | kivopick.com</title>
-<meta content="kivopick.com yra CAPITALADV S.R.L. prekės ženklas: kasdien renkame naudingus produktus, kurie pristatomi 24–48 val. su grynaisiais į 18 Europos šalių." name="description"/>
+<meta content="kivopick.com yra CAPITALADV S.R.L. prekės ženklas: kasdien renkame naudingus produktus, kurie pristatomi 24–48 val. su grynaisiais." name="description"/>
 <meta content="info@kivopick.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -24,6 +26,7 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'lt', COOKIE_TEXT: 'Naudojame techninius ir trečiųjų šalių slapukus.', COOKIE_ACCEPT: 'Priimti', COOKIE_LEARN: 'Sužinoti daugiau' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
@@ -35,28 +38,20 @@
 <h1>Apie mus</h1>
 <p class="policy-page__updated">kivopick.com yra CAPITALADV S.R.L. – Milano (Italija) įsikūrusios įmonės, kuri į jūsų namus pristato kruopščiai atrinktus, naudingus produktus, prekės ženklas.</p>
 <h2>Mūsų istorija</h2>
-<p>CAPITALADV S.R.L. yra įsikūrusi Corso Buenos Aires 64, 20124 Milano, Italia, turint vieną paprastą idėją: padaryti praktiškus, aukštos kokybės produktus namams, sodui ir kasdieniam gyvenimui prieinamus kiekvienam – nevaikščiojant didžiulėse prekyvietėse ir nepriverčiant klientų mokėti dar nepamačius, ką perka.</p>
-<p>Taip gimė <a href="/">kivopick.com</a>: kuruojama vitrina daiktų, kuriuos išbandome patys prieš įtraukdami juos į sąrašą. Jokių nenaudingų įtaisų, jokių produktų, atrinktų vien dėl maržos – kiekviena kivopick.com esanti prekė išsprendžia tikrą problemą.</p>
+<p><strong>CAPITALADV S.R.L.</strong> įsikūrusi Milane, Italijoje (Corso Buenos Aires 64). Mūsų idėja paprasta: siūlyti praktiškas prekes namams, sodui ir kasdienybei, už kurias mokama pristatymo metu.</p>
 <h2>Ką mes darome</h2>
 <ul>
-<li>Kuriame praktinius gaminius namams ir sodui, gaunamus tiesiogiai iš sertifikuotų Europos tiekėjų.</li>
-<li>Kiekvieną prekę išbandome prieš įtraukdami į sąrašą: jei mūsų neįtikina, neparduodame.</li>
-<li>Išsiunčiame per 24-48 valandas per 18 Europos šalių su patikimiausiais kurjeriais.</li>
+<li><strong>Išsiunčiame</strong> per 24-48 valandas.</li>
 <li>Garantuojame grynaisiais pristatymo metu: sumokėsite kurjeriui grynaisiais tik tada, kai paketas bus jūsų rankose.</li>
-<li>Mes palaikome savo klientus skambučių centru gimtąja kalba 6 dienas per savaitę.</li>
+<li><strong>Padedame</strong> klientams el. paštu ir kiekvieną užsakymą patvirtiname telefonu.</li>
 </ul>
 <h2>Mūsų vertybės</h2>
 <ul>
 <li>Visiškas skaidrumas – jokių paslėptų išlaidų, jokių netikėtumų. Kaina, kurią matote, yra jūsų mokama kaina, įskaitant siuntimo išlaidas.</li>
-<li>Pirmiausia klientas – jei nesate patenkinti, turite 30 dienų grąžinti prekę ir susigrąžinti visus pinigus. Jokių klausimų, jokio laukimo.</li>
-<li>Kokybė prieš kainą – Dirbame su sertifikuotais Europos tiekėjais. Mūsų gaminiai atitinka ES saugos ir aplinkosaugos reikalavimus.</li>
-<li>Vietinė paslauga – mūsų klientų aptarnavimo komandos kalba jūsų kalba ir atsako per 1 valandą darbo dienomis.</li>
+<li>Pirmiausia klientas – jei nesate patenkinti, turite 30 dienų grąžinti prekę ir susigrąžinti visus pinigus. Grąžinimo siuntimo išlaidas apmoka klientas, išskyrus brokuotos, pažeistos ar ne tos prekės atvejus.</li>
 </ul>
 <h2>Pagal skaičius</h2>
 <ul>
-<li>Daugiau nei 3 842 patikrintų klientų atsiliepimai</li>
-<li>4,8 / 5 vidutinis įvertinimas</li>
-<li>18 Europos šalių aptarnaujama 24-48 val</li>
 <li>Garantuojamas 30 dienų grąžinimas (virš 14 dienų, reikalaujamų pagal ES teisę)</li>
 <li>Kiekvienam produktui suteikiama 24 mėnesių teisinė garantija</li>
 </ul>

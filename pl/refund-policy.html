@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'pl', COOKIE_TEXT: 'Używamy plików cookie technicznych i stron trzecich.', COOKIE_ACCEPT: 'Akceptuję', COOKIE_LEARN: 'Dowiedz się więcej' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/pl/">Strona główna</a></nav>
+<nav class="site-header__nav"><a href="/">Strona główna</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -43,17 +46,10 @@
 <li>Numer zamówienia (znajdziesz go w potwierdzeniu)</li>
 <li>Produkt do zwrotu</li>
 <li>Powód zwrotu (opcjonalny, ale pomocny w ulepszaniu naszych usług)</li>
-<li>IBAN zwrotu</li>
 </ul>
 <p>W ciągu 24 godzin wyślemy Ci szczegółowe instrukcje dotyczące zwrotu.</p>
 <h2>3. Stan produktu</h2>
-<p>Produkt należy zwrócić:</p>
-<ul>
-<li>w oryginalnym opakowaniu</li>
-<li>w komplecie ze wszystkimi akcesoriami (baterie, ładowarka, instrukcja obsługi itp.)</li>
-<li>w nieuszkodzonym stanie</li>
-</ul>
-<p>Akceptowane są normalne oznaki kontroli: prawo do odstąpienia od umowy pozwala na „sprawdzenie” przedmiotu tak, jak w sklepie stacjonarnym.</p>
+<p>Możesz obejrzeć i wypróbować produkt tak jak w sklepie. Odpowiadasz jedynie za zmniejszenie wartości wynikające z korzystania z niego w sposób wykraczający poza to, co jest konieczne do stwierdzenia charakteru, cech i funkcjonowania. W miarę możliwości odeślij go z wszystkimi akcesoriami i w oryginalnym opakowaniu: nie jest to warunek odstąpienia od umowy.</p>
 <h2>4. Koszty wysyłki zwrotnej</h2>
 <p>Koszt przesyłki zwrotnej pokrywa Klient, z wyjątkiem następujących przypadków, w których CAPITALADV S.R.L. pokrywa również koszty wysyłki zwrotnej:</p>
 <ul>
@@ -62,7 +58,7 @@
 <li>Produkt uszkodzony w transporcie</li>
 </ul>
 <h2>5. Harmonogram zwrotu pieniędzy</h2>
-<p>Zwrot środków następuje w ciągu 14 dni od otrzymania zwracanego produktu, przelewem na podany przez Klienta numer IBAN. Zwrot obejmuje pełną zapłaconą kwotę, z wyłączeniem wszelkich kosztów wysyłki zwrotnej poniesionych przez klienta.</p>
+<p>Zwracamy wszystkie otrzymane płatności w ciągu 14 dni od dnia, w którym dowiemy się o odstąpieniu; możemy wstrzymać się ze zwrotem do czasu otrzymania produktu lub dowodu jego odesłania, zależnie od tego, co nastąpi wcześniej. Odeślij produkt w ciągu 14 dni od powiadomienia nas. Ponieważ płatność następuje gotówką przy odbiorze, zwrot realizujemy przelewem: poprosimy o numer IBAN, aby go wykonać (nie jest potrzebny do rozpoczęcia zwrotu). Koszt odesłania pokrywany przez klienta nie podlega zwrotowi.</p>
 <h2>6. Produkt wadliwy</h2>
 <p>W przypadku wadliwego lub niezgodnego produktu masz prawo – według własnego wyboru – do:</p>
 <ul>
@@ -70,17 +66,15 @@
 <li>Pełny zwrot wpłaconej kwoty</li>
 </ul>
 <p>Prawna gwarancja zgodności obejmuje produkty przez 24 miesiące od dostawy, zgodnie z art. 128-135 włoskiego kodeksu konsumenckiego.</p>
-<h2>7. Przedmioty nie podlegają zwrotowi</h2>
-<p>Zgodnie z prawem niektóre produkty nie są objęte prawem do odstąpienia od umowy (np. produkty spersonalizowane, zapieczętowane ze względów higienicznych po otwarciu, oprogramowanie/treści cyfrowe po otwarciu). Przypadki te nie dotyczą większości naszych produktów, ale w stosownych przypadkach zostaną wyraźnie oznaczone na stronie produktu.</p>
-<h2>8. Uproszczona procedura</h2>
+<h2>7. Uproszczona procedura</h2>
 <ol style="list-style:decimal;padding-left:1.25rem">
 <li>Wyślij e-mail na adres info@kivopick.com w ciągu 30 dni</li>
 <li>Otrzymaj instrukcje dotyczące zwrotu</li>
 <li>Wyślij produkt do naszego magazynu</li>
-<li>Odbieramy przesyłkę i sprawdzamy jej stan</li>
-<li>Zwrot środków realizujemy w ciągu 14 dni</li>
+<li>Otrzymujemy paczkę</li>
+<li>Zwracamy pieniądze w terminach określonych w punkcie 5</li>
 </ol>
-<h2>9. Kontakt w sprawie zwrotów pieniędzy i zwrotów</h2>
+<h2>8. Kontakt w sprawie zwrotów pieniędzy i zwrotów</h2>
 <p>Wszelkie informacje na temat zwrotów i zwrotów można uzyskać pod adresem info@kivopick.com</p>
 </div>
 </main>

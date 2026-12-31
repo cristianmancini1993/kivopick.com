@@ -6,6 +6,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -13,7 +15,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ZENTROX™ — Podkaszarka akumulatorowa, kompletny zestaw</title>
-<meta name="description" content="ZENTROX™: tnie, przycina i formuje z 2 bateriami, silnikiem bezszczotkowym i zestawem tarcz. 1,2 kg, płatność przy odbiorze, dostawa 24/48h.">
+<meta name="description" content="ZENTROX™: tnie, przycina i formuje z 2 bateriami, silnikiem bezszczotkowym i zestawem tarcz, płatność przy odbiorze, dostawa 24/48h.">
 <meta name="contact" content="info@kivopick.com">
 <meta name="theme-color" content="#007e41">
 <link rel="canonical" href="https://kivopick.com/pl/zentrox/landing.html">
@@ -25,7 +27,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:type" content="product">
 <meta property="og:title" content="ZENTROX™ — Kompletny zestaw za 299 zł">
-<meta property="og:description" content="300 m² ogrodu na jednym ładowaniu. 2 baterie, silnik bezszczotkowy, płatność przy odbiorze.">
+<meta property="og:description" content="Zadbany ogród bez benzyny. 2 baterie, silnik bezszczotkowy, płatność przy odbiorze.">
 <meta property="og:image" content="https://kivopick.com/assets/img/products/zentrox/hero.webp?v=466828a8">
 <meta property="og:url" content="https://kivopick.com/pl/zentrox/landing.html">
 <meta name="twitter:card" content="summary_large_image">
@@ -43,7 +45,7 @@
   "@type": "Product",
   "name": "ZENTROX",
   "image": "https://kivopick.com/assets/img/products/zentrox/hero.webp?v=466828a8",
-  "description": "Podkaszarka akumulatorowa z silnikiem bezszczotkowym, 2 bateriami i zestawem tarcz: żyłka automatyczna, tarcza 40 zębów, tarcza 3 zęby i tarcza wielofunkcyjna. Tylko 1,2 kg.",
+  "description": "Podkaszarka akumulatorowa z silnikiem bezszczotkowym, 2 bateriami i zestawem tarcz: żyłka automatyczna, tarcza 40 zębów, tarcza 3 zęby i tarcza wielofunkcyjna.",
   "brand": { "@type": "Brand", "name": "ZENTROX" },
   "offers": {
     "@type": "Offer",
@@ -78,9 +80,9 @@ window.SITE_CONFIG = {
 </script>
 <script src="/assets/js/tracking.js" defer></script>
 <script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body class="zentrox">
-<div class="announce-bar" role="status">DZIŚ 50% RABATU</div>
 
 <section class="trim-hero">
   <div class="trim-hero__wrap">
@@ -89,67 +91,49 @@ window.SITE_CONFIG = {
         ✅ Płatność przy odbiorze · Dostawa 24/48h
       </div>
       <h1>
-        300 m² ogrodu na jednym ładowaniu.
+        Zadbany ogród bez benzyny.
         <span class="trim-green-highlight">
           Koniec z benzyną, mieszanką i szarpaniem linki.
         </span>
       </h1>
       <p class="trim-subtitle">
-        ZENTROX™: Tnie, przycina i formuje z milimetrową precyzją. Zapomnij o udręce starych narzędzi: przy zaledwie <b>1,2 kg</b> i mocy <b>2 baterii litowo-jonowych 48V</b> pielęgnacja trawnika jest szybka i lekka. Czysta moc, zero przeszkód.
+        ZENTROX™: Tnie, przycina i formuje. Zapomnij o udręce starych narzędzi: dzięki mocy <b>2 baterii litowo-jonowych 48V</b> pielęgnacja trawnika jest szybka i lekka. Czysta moc, zero przeszkód.
       </p>
       <div class="trim-hero__image mobile-only">
-        <img decoding="async" src="/assets/img/products/zentrox/hero.webp?v=466828a8" alt="ZENTROX kompletny zestaw" width="1254" height="1254" fetchpriority="high">
+        <img decoding="async" src="/assets/img/products/zentrox/hero.webp?v=466828a8" alt="ZENTROX podczas pracy w ogrodzie" width="1254" height="1254" fetchpriority="high">
       </div>
       <div class="c4x-price-box">
         <div class="c4x-price-top">
-          <div class="c4x-sale-badge">-50%</div>
           <div class="c4x-price-content">
             <div class="c4x-price-row">
               <span class="c4x-new-price">299 zł</span>
-              <span class="c4x-old-price">598 zł</span>
             </div>
           </div>
         </div>
-        <div class="c4x-stock-bar">
-          <div class="c4x-stock-bar-fill"></div>
-        </div>
-        <div class="c4x-stock-text">🔥 Zostało tylko <strong>7 sztuk</strong> w tej cenie</div>
       </div>
       <ul class="trim-benefits">
         <li>
           <span>🔋</span>
           <div>
-            <strong>2 baterie w prezencie = praca bez przerw.</strong>
-            Jedna w użyciu, druga na ładowaniu. Nigdy nie stajesz w środku ogrodu z rozładowaną baterią.
-          </div>
+            <strong>2 baterie w zestawie = praca bez przerw.</strong> Gdy jedna bateria pracuje, druga może się ładować.</div>
         </li>
         <li>
           <span>⚙️</span>
           <div>
-            <strong>Silnik bezszczotkowy 3500W — działa 3 razy dłużej.</strong>
-            Żadnej części, która się zużywa, zero serwisu, zero mechanika. Włączasz i działa przez lata.
-          </div>
+            <strong>Silnik bezszczotkowy.</strong> Bez szczotek do wymiany i bez przygotowywania mieszanki.</div>
         </li>
         <li>
           <span>🪚</span>
           <div>
-            <strong>Wymiana tarczy w 10 sekund, bez narzędzi.</strong>
+            <strong>Wymienne tarcze.</strong>
             Żyłka automatyczna, tarcza 40 zębów, tarcza 3 zęby, tarcza wielofunkcyjna. Zestaw na trawę, jeżyny, krzewy i krawędzie.
-          </div>
-        </li>
-        <li>
-          <span>🔇</span>
-          <div>
-            <strong>Tylko 70 dB hałasu.</strong>
-            Podkaszarka spalinowa robi 95–105 dB. Pracujesz w sobotę o 8 rano, nie budząc sąsiadów.
           </div>
         </li>
         <li>
           <span>💸</span>
           <div>
             <strong>Jedno ładowanie kosztuje mniej niż 0,65 zł</strong>
-            Koniec z kanistrami benzyny mieszanej z olejem. Oszczędność z pierwszego miesiąca pokrywa już część zestawu.
-          </div>
+            Koniec z kanistrami benzyny mieszanej z olejem.</div>
         </li>
       </ul>
       <a href="#FORM" class="trim-cta">
@@ -162,14 +146,14 @@ window.SITE_CONFIG = {
       </div>
     </div>
     <div class="trim-hero__image desktop-only">
-      <img decoding="async" src="/assets/img/products/zentrox/hero.webp?v=466828a8" alt="ZENTROX kompletny zestaw" width="1254" height="1254">
+      <img decoding="async" src="/assets/img/products/zentrox/hero.webp?v=466828a8" alt="ZENTROX podczas pracy w ogrodzie" width="1254" height="1254">
     </div>
   </div>
 </section>
 
 <section class="c4x-trust-box">
   <div class="c4x-trust-header">
-    BEZPIECZNY ZAKUP • WYSYŁKA EKSPRESOWA • PEŁNA GWARANCJA
+    BEZPIECZNY ZAKUP • WYSYŁKA EKSPRESOWA • GWARANCJA 2 LATA
   </div>
   <div class="c4x-trust-list">
     <div class="c4x-trust-item">
@@ -189,45 +173,19 @@ window.SITE_CONFIG = {
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">🔒</div>
       <div class="c4x-trust-text">
-        <strong>Zakup chroniony</strong><br>
-        Twoje dane osobowe są chronione w 100%
+        <strong>Zakup chroniony</strong><br> Twoje dane są przetwarzane zgodnie z Polityką prywatności
       </div>
     </div>
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">🛡️</div>
       <div class="c4x-trust-text">
         <strong>Gwarancja 2 lata</strong><br>
-        Możesz zwrócić bez stresu w ciągu 30 dni
+        Możesz zwrócić w ciągu 30 dni (koszt odesłania pokrywa klient)
       </div>
     </div>
   </div>
 </section>
 
-<section class="c4x-order-stock-section">
-  <div class="c4x-stock-title">
-    Dostępne jeszcze sztuki
-  </div>
-  <div class="c4x-stock-wrap">
-    <div class="c4x-stock-bar-bg">
-      <div class="c4x-stock-bar-fill" style="width:40%;"></div>
-    </div>
-    <div class="c4x-stock-bar-label">
-        ZOSTAŁO TYLKO <span>7</span> SZTUK
-      </div>
-  </div>
-  <div class="c4x-warning-box">
-    <div class="c4x-warning-title">Ważne!</div>
-    <div class="c4x-warning-subtitle">
-      Magazyn szybko się opróżnia!
-    </div>
-    <div class="c4x-warning-text">
-      Właśnie teraz wielu innych klientów patrzy na ten produkt: dlatego sztuki znikają tak szybko.
-    </div>
-    <div class="c4x-warning-text c4x-warning-text-last">
-      Kup teraz i zabezpiecz jedną z ostatnich sztuk w dzisiejszej cenie promocyjnej.
-    </div>
-  </div>
-</section>
 
 <section class="tx-form-section" id="FORM">
   <div class="tx-form-card">
@@ -268,10 +226,6 @@ window.SITE_CONFIG = {
       </h2>
     </div>
 
-    <div class="problem-image">
-      <img decoding="async" loading="lazy" src="/assets/img/products/zentrox/problema.webp?v=c7b1199c" alt="Tanie narzędzia ogrodowe, które nie dotrzymują obietnic">
-    </div>
-
     <div class="problem-content">
       <p>
         Znasz tę historię na pamięć. Zamawiasz w sieci tanią podkaszarkę.
@@ -289,14 +243,6 @@ window.SITE_CONFIG = {
         staje akurat gdy jej potrzebujesz, a każde odpalenie to walka
         ze sznurkiem rozrusznika.
       </p>
-
-      <div class="problem-truth">
-        <span>❌</span>
-        <p>
-          Tu nie ma nic wspólnego ze pech.<br>
-          <strong>Prawda jest taka, że tanie narzędzia powstają po to, by kupować je od nowa — nie po to, by służyć latami.</strong>
-        </p>
-      </div>
     </div>
 
     <div class="problem-cta"><a href="#FORM" class="t77bn-cta">Weź teraz swój ZENTROX ↓</a></div>
@@ -314,39 +260,29 @@ window.SITE_CONFIG = {
 
     <div class="t77bx-media">
       <div class="t77bx-frame">
-        <img decoding="async" loading="lazy" src="/assets/img/products/zentrox/meccanismo.webp?v=3e3684a6" alt="ZENTROX i jego silnik bezszczotkowy">
+        <img decoding="async" loading="lazy" src="/assets/img/products/zentrox/meccanismo.webp?v=3e3684a6" alt="ZENTROX: głowica tnąca">
         <span class="t77bx-chip">⚙️ Brushless</span>
       </div>
     </div>
 
     <div class="t77bx-body">
-      <p class="t77bx-lead">
-        W tradycyjnym silniku są szczotki węglowe, a to materiał stworzony do zużycia. Po 18–24 miesiącach pracy moc spada. Temperatura rośnie. I prędzej czy później wszystko staje.
-      </p>
+      <p class="t77bx-lead">W tradycyjnym silniku pracują szczotki węglowe, które z czasem się zużywają.</p>
 
       <div class="t77bx-cards">
         <div class="t77bx-card t77bx-card--key">
           <div class="t77bx-ic">✅</div>
           <div class="t77bx-txt">
-            <strong>W silniku brushless szczotek po prostu nie ma.</strong>
-            Zero szczotek = zero tarcia wewnętrznego, które się zużywa = zero spadku mocy z sezonu na sezon.
+            <strong>W silniku brushless szczotek po prostu nie ma.</strong> Brak szczotek to brak szczotek do kontrolowania i wymiany.
           </div>
         </div>
 
         <div class="t77bx-card">
           <div class="t77bx-ic">🔧</div>
           <div class="t77bx-txt">
-            <strong>To dokładnie ten silnik, który jest w ZENTROX.</strong>
-            Dlatego jego żywotność wykracza daleko poza zwykłe tanie kosiarki.
+            <strong>To dokładnie ten silnik, który jest w ZENTROX.</strong> Uruchamiasz jednym przyciskiem, bez mieszanki i bez linki.
           </div>
         </div>
       </div>
-
-      <p class="t77bx-note">
-        To ta sama logika, która oddziela silnik spalinowy od elektrycznego wysokiej wydajności: mniej elementów, które się ocierają, lepsza sprawność, dłuższa żywotność.
-      </p>
-
-      <div class="t77bx-final">Tu nie chodzi o reklamę. <b>Mówi inżynieria.</b></div>
     </div>
 
     <div class="t77bx-cta"><a href="#FORM" class="t77bn-cta">Weź teraz swój ZENTROX ↓</a></div>
@@ -360,47 +296,34 @@ window.SITE_CONFIG = {
     <div class="t77bn-head">
       <div class="t77bn-label">✅ Konkretne korzyści</div>
       <h2>Oto podkaszarka, która odciąża Twój weekend</h2>
-      <p>Rzadziej się zatrzymujesz, mniej się męczysz, hałasu jest znacznie mniej. A zieleń wraca do porządku znacznie szybciej.</p>
+      <p>Bez mieszanki, bez szarpania linki i ciszej niż silnik spalinowy.</p>
     </div>
 
     <div class="t77bn-rows">
 
       <div class="t77bn-row">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/zentrox/benefit1.webp?v=66b42313" alt="Trawnik ogarnięty w krótkim czasie">
-        </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">⏱️</div>
           <h3>Koniec z weekendami poświęconymi ogrodowi</h3>
           <p>Jeśli narzędzie działa i nie zmusza Cię do ciągłych przerw, pielęgnacja ogrodu przestaje ciążyć. Masz 2 baterie i 4 tarcze wymieniane w lot: przechodzisz z jednego cięcia na drugie bez zatrzymywania się na ładowanie ani po inne narzędzie.</p>
-          <div class="t77bn-hl">Działka 300 m² ogarnięta w mniej niż godzinę.</div>
           <p>Jak spędzisz pozostałe godziny, decydujesz Ty.</p>
         </div>
       </div>
 
       <div class="t77bn-row t77bn-row--rev">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/zentrox/benefit2.webp?v=ebb886fb" alt="Podkaszarka, która nie wymaga konserwacji">
-        </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">🔧</div>
-          <h3>Twój ostatni rachunek za naprawę podkaszarki</h3>
-          <p>W silniku brushless nie ma nic, co by się zużywało. A każdą baterię wymieniasz osobno — bez obowiązku kupowania całego zestawu od nowa.</p>
-          <div class="t77bn-hl">Części łatwe do zdobycia. Niższe wydatki. Mniej zmartwień.</div>
-          <p>Tarcze mają uniwersalny rozmiar: kupisz je w sieci albo w sklepie żelaznym za rogiem. Trzy lata po zakupie tego zestawu konserwacja kosztowała Cię zero złotych.</p>
+          <h3>Mniej konserwacji</h3>
+          <p>Silnik bezszczotkowy nie ma świecy, filtra paliwa ani gaźnika. Każdą baterię można wymienić osobno.</p>
         </div>
       </div>
 
       <div class="t77bn-row">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/zentrox/benefit3.webp?v=dc2a87d4" alt="Cicha kosa do ogrodu">
-        </div>
         <div class="t77bn-c">
-          <div class="t77bn-ic">🔇</div>
-          <h3>Tnij o dowolnej porze. Bez przeprosin wobec sąsiadów.</h3>
-          <p>Mamy 70 dB, jak dwie osoby kłócące się z zapałem. Spalinowy model w ruchu to 95–105 dB: praktycznie młot pneumatyczny.</p>
-          <div class="t77bn-hl">Zaczynasz w sobotę o 8 i pozwalasz spać całemu blokowi.</div>
-          <p>ZENTROX pozwala wykańczać przy rabatach bez nauszników i bez protestów. Pielęgnacja ogrodu znów sprawia przyjemność.</p>
+          <div class="t77bn-ic">🔋</div>
+          <h3>Bez benzyny i bez spalin</h3>
+<p>Działa na akumulator: nie trzeba przygotowywać mieszanki, nie ma spalin ani linki rozrusznika do szarpania.</p>
+          <div class="t77bn-hl">Jeden przycisk i pracujesz.</div>
         </div>
       </div>
 
@@ -424,7 +347,7 @@ window.SITE_CONFIG = {
   <div class="tx-cmp-header">
     <div class="tx-cmp-label">⚖️ Porównanie</div>
     <h2>Benzyna czy ZENTROX: różnicę czuć od pierwszego cięcia</h2>
-    <p>Ta sama skończona praca. Połowa wysiłku, zero tankowania.</p>
+    <p>Ten sam ogród, bez benzyny i bez tankowania.</p>
   </div>
   <div class="tx-cmp-table">
     <div class="tx-cmp-table-header">
@@ -440,13 +363,9 @@ window.SITE_CONFIG = {
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Waga</div>
       <div class="tx-cmp-no">Ciężka na ramieniu, plecy to czują</div>
-      <div class="tx-cmp-yes">✅ 1,2 kg, szelki w zestawie</div>
+      <div class="tx-cmp-yes">✅ Szelki w zestawie</div>
     </div>
-    <div class="tx-cmp-row">
-      <div class="tx-cmp-comp">Hałas</div>
-      <div class="tx-cmp-no">95–105 dB</div>
-      <div class="tx-cmp-yes">✅ 70 dB — praca w sobotę o 8 rano</div>
-    </div>
+    
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Koszt użycia</div>
       <div class="tx-cmp-no">Kanistry benzyny z olejem</div>
@@ -455,7 +374,7 @@ window.SITE_CONFIG = {
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Serwis</div>
       <div class="tx-cmp-no">Świeca, filtr, gaźnik, mechanik</div>
-      <div class="tx-cmp-yes">✅ Silnik bezszczotkowy: żadnej części, która się zużywa</div>
+      <div class="tx-cmp-yes">✅ Silnik bezszczotkowy: bez świecy i gaźnika</div>
     </div>
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Akcesoria</div>
@@ -484,15 +403,15 @@ window.SITE_CONFIG = {
         <div>Element</div>
         <div>Dlaczego to ważne</div>
       </div>
-      <div class="kit-row"><div class="kit-component">⚙️ Korpus główny z silnikiem bezszczotkowym 48V</div><div class="kit-benefit">Silnik bez serwisu, który działa latami — część, która zmienia wszystko</div></div>
-      <div class="kit-row"><div class="kit-component">🔋 2 baterie 48V LiPo w zestawie</div><div class="kit-benefit">Jedna pracuje, druga się ładuje — nigdy nie stajesz</div></div>
+      <div class="kit-row"><div class="kit-component">⚙️ Korpus główny z silnikiem bezszczotkowym 48V</div><div class="kit-benefit">Silnik bezszczotkowy, bez szczotek do wymiany</div></div>
+      <div class="kit-row"><div class="kit-component">🔋 2 baterie 48V w zestawie</div><div class="kit-benefit">Jedna pracuje, druga się ładuje — nigdy nie stajesz</div></div>
       <div class="kit-row"><div class="kit-component">⚡ Szybka ładowarka 60–90 min</div><div class="kit-benefit">Ładujesz w czasie obiadu i po południu jesteś gotowy</div></div>
       <div class="kit-row"><div class="kit-component">🌿 Głowica żyłkowa automatyczna</div><div class="kit-benefit">Na wysoką trawę i precyzyjne krawędzie — żyłka 1,6 mm, uniwersalny zamiennik</div></div>
-      <div class="kit-row"><div class="kit-component">🪚 Tarcza metalowa 40 zębów</div><div class="kit-benefit">Na krzewy, jeżyny i twardą roślinność — tnie wszystko</div></div>
-      <div class="kit-row"><div class="kit-component">🔩 Tarcza 3 zęby ze stali</div><div class="kit-benefit">Na pniaki i korzenie — tarcza do ciężkiej pracy</div></div>
+      <div class="kit-row"><div class="kit-component">🪚 Tarcza metalowa 40 zębów</div><div class="kit-benefit">Na cienkie krzewy i zarośla</div></div>
+      <div class="kit-row"><div class="kit-component">🔩 Tarcza 3 zęby ze stali</div><div class="kit-benefit">Na gęste chwasty i jeżyny</div></div>
       <div class="kit-row"><div class="kit-component">✂️ Tarcza wielofunkcyjna</div><div class="kit-benefit">Na precyzyjne wykończenie zbitych trawników</div></div>
-      <div class="kit-row"><div class="kit-component">🎽 Regulowane szelki + kółka podporowe</div><div class="kit-benefit">Rozkłada ciężar — pracujesz godzinami, nie czując ramion</div></div>
-      <div class="kit-row"><div class="kit-component">🧵 Żyłka zapasowa 5 kolorów</div><div class="kit-benefit">Uniwersalny standard — nigdy nie zostajesz bez niej</div></div>
+      <div class="kit-row"><div class="kit-component">🎽 Regulowane szelki + kółka podporowe</div><div class="kit-benefit">Pomaga rozłożyć ciężar na ramionach</div></div>
+      <div class="kit-row"><div class="kit-component">🧵 Żyłka zapasowa</div><div class="kit-benefit">Uniwersalny standard — nigdy nie zostajesz bez niej</div></div>
     </div>
   </div>
 </section>
@@ -508,15 +427,15 @@ window.SITE_CONFIG = {
     <div class="faq-list">
       <details class="faq-item" open>
         <summary><span>Kupowałem już podkaszarki bezprzewodowe, które mnie zawiodły.</span><strong>+</strong></summary>
-        <div class="faq-answer">Wiemy. Większość ma silniki szczotkowe, które zużywają się po 18 miesiącach. ZENTROX ma silnik bezszczotkowy — żywotność nawet 3 razy dłuższa. To różnica między produktem jednorazowym a narzędziem zaprojektowanym, by służyć.</div>
+        <div class="faq-answer">ZENTROX ma silnik bezszczotkowy, bez szczotek węglowych do wymiany. Masz 30 dni na przetestowanie zgodnie z warunkami zwrotu.</div>
       </details>
       <details class="faq-item">
         <summary><span>Czy będzie wystarczająco mocny na jeżyny i twardą roślinność?</span><strong>+</strong></summary>
-        <div class="faq-answer">Tarcza 3 zęby ze stali jest przeznaczona do cięższej pracy: pniaki, korzenie, twarda roślinność. Przy 48V i silniku bezszczotkowym ZENTROX daje moment obrotowy do intensywnej pracy wokół domu. To nie zabawka.</div>
+        <div class="faq-answer">Stalowa tarcza 3-zębna służy do gęstych chwastów i jeżyn. Nie używaj jej do pniaków, korzeni ani drewna.</div>
       </details>
       <details class="faq-item">
         <summary><span>A jeśli bateria padnie po 2 latach?</span><strong>+</strong></summary>
-        <div class="faq-answer">Wymieniasz tylko baterię 48V, bez kupowania całego zestawu od nowa. Jednostka główna jest zaprojektowana na lata: zmieniasz tylko to, co trzeba, kiedy trzeba.</div>
+        <div class="faq-answer">Możesz wymienić samą baterię, bez kupowania całego zestawu od nowa.</div>
       </details>
       <details class="faq-item">
         <summary><span>Nie ufam płatności, zanim zobaczę produkt.</span><strong>+</strong></summary>
@@ -524,7 +443,7 @@ window.SITE_CONFIG = {
       </details>
       <details class="faq-item">
         <summary><span>A jeśli nie będę zadowolony?</span><strong>+</strong></summary>
-        <div class="faq-answer">Masz 30 dni na przetestowanie. Jeśli z dowolnego powodu nie będziesz zadowolony, możesz poprosić o zwrot pieniędzy zgodnie z warunkami. Zero ryzyka po Twojej stronie.</div>
+        <div class="faq-answer">Masz 30 dni na przetestowanie. Jeśli z dowolnego powodu nie będziesz zadowolony, możesz poprosić o zwrot pieniędzy zgodnie z warunkami. Koszt odesłania pokrywa klient, z wyjątkiem produktu wadliwego lub błędnie wysłanego.</div>
       </details>
     </div>
     <div class="faq-trust-box">

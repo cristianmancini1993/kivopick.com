@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'lt', COOKIE_TEXT: 'Naudojame techninius ir trečiųjų šalių slapukus.', COOKIE_ACCEPT: 'Priimti', COOKIE_LEARN: 'Sužinoti daugiau' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/lt/">Pagrindinis</a></nav>
+<nav class="site-header__nav"><a href="/">Pagrindinis</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -43,17 +46,10 @@
 <li>Užsakymo numeris (jį rasite patvirtinime)</li>
 <li>Grąžintina prekė</li>
 <li>Grąžinimo priežastis (neprivaloma, bet naudinga gerinant mūsų paslaugą)</li>
-<li>IBAN už pinigų grąžinimą</li>
 </ul>
 <p>Išsamias grąžinimo instrukcijas atsiųsime per 24 valandas.</p>
 <h2>3. Prekės būklė</h2>
-<p>Prekė turi būti grąžinta:</p>
-<ul>
-<li>originalioje pakuotėje</li>
-<li>su visais priedais (baterijomis, pakrovėju, instrukcija ir kt.)</li>
-<li>nepažeistos būklės</li>
-</ul>
-<p>Priimami įprasti apžiūros požymiai: sutarties atsisakymo teisė leidžia „apžiūrėti“ prekę taip, kaip fizinėje parduotuvėje.</p>
+<p>Prekę galite apžiūrėti ir išbandyti taip, kaip parduotuvėje. Atsakote tik už vertės sumažėjimą dėl veiksmų, kurie nebuvo būtini prekės pobūdžiui, savybėms ir veikimui nustatyti. Jei įmanoma, grąžinkite ją su visais priedais ir originalioje pakuotėje: tai nėra sutarties atsisakymo sąlyga.</p>
 <h2>4. Grąžinimo siuntimo išlaidos</h2>
 <p>Grąžinimo siuntimo išlaidas padengia klientas, išskyrus šiuos atvejus, kai CAPITALADV S.R.L. taip pat padengia grąžinimo siuntimo išlaidas:</p>
 <ul>
@@ -62,7 +58,7 @@
 <li>Gaminys sugadintas transportavimo metu</li>
 </ul>
 <h2>5. Grąžinimo laiko juosta</h2>
-<p>Pinigai grąžinami per 14 dienų nuo grąžinamos prekės gavimo, banko pavedimu į kliento pateiktą IBAN. Grąžinama visa sumokėta suma, neįskaitant grąžinimo siuntimo išlaidų, kurias padengia klientas.</p>
+<p>Visas sumokėtas sumas grąžiname per 14 dienų nuo tos dienos, kai sužinome apie atsisakymą; grąžinimą galime sulaikyti, kol gausime prekę arba įrodymą, kad ją išsiuntėte, atsižvelgiant į tai, kas įvyksta anksčiau. Prekę išsiųskite per 14 dienų nuo pranešimo. Kadangi mokama grynaisiais pristatymo metu, pinigai grąžinami banko pavedimu: paprašysime IBAN, kad galėtume jį atlikti (grąžinimui pradėti jo nereikia). Jūsų apmokamos grąžinimo išlaidos nekompensuojamos.</p>
 <h2>6. Sugedusi prekė</h2>
 <p>Jei gaminys yra brokuotas arba neatitinka reikalavimų, jūs savo pasirinkimu turite teisę:</p>
 <ul>
@@ -70,17 +66,15 @@
 <li>Visas sumokėtos sumos grąžinimas</li>
 </ul>
 <p>Teisinė atitikties garantija gaminiams taikoma 24 mėnesius nuo pristatymo, kaip nustatyta Italijos vartotojų kodekso 128–135 straipsniuose.</p>
-<h2>7. Prekės, kurių grąžinti negalima</h2>
-<p>Pagal įstatymą tam tikriems gaminiams sutarties atsisakymo teisė netaikoma (pvz., asmeniniams poreikiams pritaikytoms prekėms, užklijuotiems higienos sumetimais, atidarius, programinei įrangai/skaitmeniniam turiniui atplėšti). Šie atvejai netaikomi daugumai mūsų produktų, tačiau, jei reikia, jie bus aiškiai pažymėti produkto puslapyje.</p>
-<h2>8. Supaprastinta procedūra</h2>
+<h2>7. Supaprastinta procedūra</h2>
 <ol style="list-style:decimal;padding-left:1.25rem">
 <li>El. paštu info@kivopick.com per 30 dienų</li>
 <li>Gaukite grąžinimo instrukcijas</li>
 <li>Siųskite prekę į mūsų sandėlį</li>
-<li>Priimame pakuotę ir patikriname jos būklę</li>
-<li>Pinigų grąžinimą apdorojame per 14 dienų</li>
+<li>Gauname siuntą</li>
+<li>Pinigus grąžiname per 5 punkte nurodytus terminus</li>
 </ol>
-<h2>9. Kreipkitės dėl pinigų grąžinimo ir grąžinimo</h2>
+<h2>8. Kreipkitės dėl pinigų grąžinimo ir grąžinimo</h2>
 <p>Jei reikia informacijos apie pinigų grąžinimą ir grąžinimą: info@kivopick.com</p>
 </div>
 </main>

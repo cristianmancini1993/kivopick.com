@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -14,7 +16,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>O nás | kivopick.com</title>
-<meta content="kivopick.com je značka CAPITALADV S.R.L.: ručne vyberáme užitočné produkty pre každodenný život, odosielame 24-48 hodín na dobierku do 18 európskych krajín." name="description"/>
+<meta content="kivopick.com je značka CAPITALADV S.R.L.: ručne vyberáme užitočné produkty pre každodenný život, odosielame 24-48 hodín na dobierku." name="description"/>
 <meta content="info@kivopick.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -24,6 +26,7 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'sk', COOKIE_TEXT: 'Používame technické súbory cookie a súbory cookie tretích strán.', COOKIE_ACCEPT: 'Súhlasím', COOKIE_LEARN: 'Viac informácií' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
@@ -35,28 +38,20 @@
 <h1>O nás</h1>
 <p class="policy-page__updated">kivopick.com je značka CAPITALADV S.R.L. — spoločnosti so sídlom v Milano (Taliansko), ktorá do vášho domova prináša starostlivo vybrané užitočné produkty.</p>
 <h2>Náš príbeh</h2>
-<p>CAPITALADV S.R.L. sídli v Corso Buenos Aires 64, 20124 Milano, Italia, s jednou jednoduchou myšlienkou: sprístupniť praktické, vysokokvalitné produkty pre dom, záhradu a každodenný život každému – bez toho, aby ste museli prechádzať obrovskými trhmi a bez toho, aby ste zákazníkov nútili platiť skôr, ako uvidia, čo kupujú.</p>
-<p>Tak sa zrodil <a href="/">kivopick.com</a>: kurátorská ukážka položiek, ktoré si sami testujeme predtým, ako ich uvedieme na zoznam. Žiadne zbytočné pomôcky, žiadne produkty vyberané len pre maržu – každá položka na kivopick.com rieši skutočný problém.</p>
+<p><strong>CAPITALADV S.R.L.</strong> sídli v Miláne v Taliansku (Corso Buenos Aires 64) a má jednoduchú myšlienku: ponúkať praktické výrobky pre domácnosť, záhradu a každodenný život s platbou na dobierku.</p>
 <h2>Čo robíme</h2>
 <ul>
-<li>Ponúkame praktické produkty pre dom a záhradu, ktoré pochádzajú priamo od certifikovaných európskych dodávateľov.</li>
-<li>Každú položku pred uvedením na trh otestujeme: ak nás nepresvedčí, nepredáme ju.</li>
-<li>Doručujeme do 24-48 hodín do 18 európskych krajín s najspoľahlivejšími kuriérmi.</li>
+<li><strong>Odosielame</strong> do 24-48 hodín.</li>
 <li>Garantujeme dobierku: platíte len kuriérovi — v hotovosti — keď je balík vo vašich rukách.</li>
-<li>Našich zákazníkov podporujeme prostredníctvom call centra v rodnom jazyku, 6 dní v týždni.</li>
+<li><strong>Pomáhame</strong> zákazníkom e-mailom a každú objednávku potvrdzujeme telefonicky.</li>
 </ul>
 <h2>Naše hodnoty</h2>
 <ul>
 <li>Úplná transparentnosť – žiadne skryté náklady, žiadne prekvapenia. Cena, ktorú vidíte, je cena, ktorú zaplatíte, pričom poštovné je vždy zahrnuté.</li>
-<li>Na prvom mieste zákazník – Ak nie ste spokojní, máte 30 dní na vrátenie produktu a vrátenie peňazí. Žiadne otázky, žiadne čakanie.</li>
-<li>Kvalita pred cenou — Spolupracujeme s certifikovanými európskymi dodávateľmi. Naše produkty spĺňajú bezpečnostné a environmentálne predpisy EÚ.</li>
-<li>Miestny servis — Naše tímy služieb zákazníkom hovoria vaším jazykom a počas pracovných dní odpovedajú do 1 hodiny.</li>
+<li>Na prvom mieste zákazník – Ak nie ste spokojní, máte 30 dní na vrátenie produktu a vrátenie peňazí. Náklady na vrátenie znáša zákazník, s výnimkou chybného, poškodeného alebo nesprávne zaslaného tovaru.</li>
 </ul>
 <h2>Podľa čísel</h2>
 <ul>
-<li>Viac ako 3 842 overených zákazníckych recenzií</li>
-<li>Priemerné hodnotenie 4,8 / 5</li>
-<li>18 európskych krajín slúžilo s doručením 24-48 hodín</li>
 <li>Garancia 30-dňového vrátenia peňazí (nad 14 dní vyžadovaných právom EÚ)</li>
 <li>Zákonná záruka 24 mesiacov na každý produkt</li>
 </ul>

@@ -6,6 +6,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -13,7 +15,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Fornax™ | 89,00 €</title>
-<meta name="description" content="Su nauju profesionaliu grandininiu pjūklu Fornax™ pjauk bet kokį kamieną ar šaką iki 40 cm greitai ir tiksliai, nevargindamas rankų">
+<meta name="description" content="Su nauju profesionaliu grandininiu pjūklu Fornax™ pjauk kamienus ir šakas iki 40 cm greitai ir tiksliai">
 <meta name="contact" content="info@nexofind.com">
 <meta name="theme-color" content="#14181f">
 <link rel="canonical" href="https://kivopick.com/lt/fornax/landing.html">
@@ -28,7 +30,7 @@
  "@type": "Product",
  "name": "Fornax™",
  "image": "https://kivopick.com/assets/img/products/fornax/hero-v2.webp",
- "description": "Su nauju profesionaliu grandininiu pjūklu Fornax™ pjauk bet kokį kamieną ar šaką iki 40 cm greitai ir tiksliai, nevargindamas rankų",
+ "description": "Su nauju profesionaliu grandininiu pjūklu Fornax™ pjauk kamienus ir šakas iki 40 cm greitai ir tiksliai",
  "brand": {
   "@type": "Brand",
   "name": "Fornax"
@@ -61,61 +63,43 @@ window.SITE_CONFIG = {
   .trim-hero h1 { font-size: 46px; line-height: 1.04; letter-spacing: -1.2px; }
 }
 </style>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
-<div class="announce-bar" role="status">DABAR FORNAX™ SU -50% NUOLAIDA</div>
 <section class="trim-hero">
   <div class="trim-hero__wrap">
     <div class="trim-hero__content">
       <div class="trim-badge">✅ Greitas pristatymas per 24/48 valandas ir apmokėjimas PRISTATYMO metu</div>
       <h1>
-        Su nauju profesionaliu grandininiu pjūklu Fornax™ pjauk bet kokį kamieną ar šaką iki 40 cm
-        <span class="trim-green-highlight">greitai ir tiksliai, nevargindamas rankų</span>
+        Su nauju profesionaliu grandininiu pjūklu Fornax™ pjauk kamienus ir šakas iki 40 cm
+        <span class="trim-green-highlight">greitai ir tiksliai</span>
       </h1>
-      <p class="trim-subtitle">Jokio laido, jokio nuolatinio tepimo, jokio rankinio reguliavimo: <strong>SmartSpann™ automatiškai išlaiko grandinę įtemptą</strong>, kol tu pjauni toliau. Su <strong>1500 W bešepetėliu varikliu</strong> Fornax™ perpjauna net <strong>kietus kamienus vienu ypu</strong>. Du akumuliatoriai suteikia <strong>8 valandas bendro veikimo laiko</strong>.</p>
+      <p class="trim-subtitle">Jokio laido, jokio nuolatinio tepimo, jokio rankinio reguliavimo: <strong>SmartSpann automatiškai išlaiko grandinę įtemptą</strong>, kol tu pjauni toliau. Su <strong>1500 W bešepetėliu varikliu</strong> Fornax™ perpjauna net <strong>kietus kamienus</strong>.</p>
       <div class="trim-hero__image mobile-only">
-        <img decoding="async" src="/assets/img/products/fornax/hero-v2.webp" alt="Fornax™ — Su nauju profesionaliu grandininiu pjūklu Fornax™ pjauk bet kokį kamieną ar šaką iki 40 cm greitai ir tiksliai" width="1000" height="1000" fetchpriority="high">
+        <img decoding="async" src="/assets/img/products/fornax/hero-v2.webp" alt="Fornax™ — Su nauju profesionaliu grandininiu pjūklu Fornax™ pjauk kamienus ir šakas iki 40 cm greitai ir tiksliai" width="1000" height="1000" fetchpriority="high">
       </div>
       <div class="c4x-price-box">
         <div class="c4x-price-top">
-          <div class="c4x-sale-badge">-50%</div>
           <div class="c4x-price-content">
             <div class="c4x-price-row">
               <span class="c4x-new-price">89,00 €</span>
-              <span class="c4x-old-price">178,00 €</span>
             </div>
           </div>
         </div>
-        <div class="c4x-stock-bar"><div class="c4x-stock-bar-fill"></div></div>
-        <div class="c4x-stock-text">🔥 Pasiūlymas baigiasi šiandien: -50% + priedai ir pristatymas NEMOKAMAI</div>
       </div>
       <ul class="trim-benefits">
         <li>
           <span>⛓️</span>
           <div>
             <strong>Grandinė įsitempia pati:</strong>
-            SmartSpann™ aptinka atsilaisvėjusią grandinę ir įtempia ją bepjaunant.
+            SmartSpann išlaiko grandinę įtemptą bepjaunant.
           </div>
         </li>
         <li>
           <span>🪵</span>
           <div>
-            <strong>Pjauna bet kokią medieną:</strong>
-            Deimantine danga padengti dantys švariai perpjauna iki 40 cm skersmens kamienus ir šakas.
-          </div>
-        </li>
-        <li>
-          <span>🪶</span>
-          <div>
-            <strong>Lengvas rankoje:</strong>
-            Vos 2,4 kg su pjovimo juosta ir akumuliatoriumi – tai tausoja rankas ir pečius.
-          </div>
-        </li>
-        <li>
-          <span>🔋</span>
-          <div>
-            <strong>Ištvermė be laido:</strong>
-            Su abiem akumuliatoriais dirbi iš viso 8 valandas.
+            <strong>Pjauna medieną:</strong>
+            Aštrūs grandinės dantys perpjauna iki 40 cm skersmens kamienus ir šakas.
           </div>
         </li>
         <li>
@@ -129,7 +113,7 @@ window.SITE_CONFIG = {
       <a class="trim-cta" href="#FORM">UŽSISAKYK DABAR</a>
     </div>
     <div class="trim-hero__image desktop-only">
-      <img decoding="async" src="/assets/img/products/fornax/hero-v2.webp" alt="Fornax™ — Su nauju profesionaliu grandininiu pjūklu Fornax™ pjauk bet kokį kamieną ar šaką iki 40 cm greitai ir tiksliai" width="1000" height="1000" fetchpriority="high">
+      <img decoding="async" src="/assets/img/products/fornax/hero-v2.webp" alt="Fornax™ — Su nauju profesionaliu grandininiu pjūklu Fornax™ pjauk kamienus ir šakas iki 40 cm greitai ir tiksliai" width="1000" height="1000" fetchpriority="high">
     </div>
   </div>
 </section>
@@ -146,22 +130,8 @@ window.SITE_CONFIG = {
     </div>
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">↩️</div>
-      <div class="c4x-trust-text"><strong>Nemokamas grąžinimas per 120 dienų</strong></div>
+      <div class="c4x-trust-text"><strong>Grąžinimas per 30 dienų (grąžinimo siuntimą apmoka klientas)</strong></div>
     </div>
-  </div>
-</section>
-<section class="c4x-order-stock-section">
-  <div class="c4x-stock-title">DABAR FORNAX™ SU -50% NUOLAIDA</div>
-  <div class="c4x-stock-wrap">
-    <div class="c4x-stock-bar-bg">
-      <div class="c4x-stock-bar-fill"></div>
-      <div class="c4x-stock-bar-label">PASIŪLYMAS BAIGIASI ŠIANDIEN</div>
-    </div>
-  </div>
-  <div class="c4x-warning-box">
-    <div class="c4x-warning-title">178,00 € → 89,00 €</div>
-    <div class="c4x-warning-subtitle">Šiandien tik už 89,00 € vietoj 178,00 €</div>
-    <div class="c4x-warning-text">2 ličio jonų akumuliatoriai NEMOKAMAI · Greitasis kroviklis NEMOKAMAI · 2 grandinės su deimantine danga padengtais dantimis NEMOKAMAI · Įrankiai NEMOKAMAI · Nešiojimo lagaminas NEMOKAMAI</div>
   </div>
 </section>
 <section class="t77-order" id="FORM">
@@ -196,7 +166,6 @@ window.SITE_CONFIG = {
       <h2>Ar tavo rankos ir pečiai dega dar prieš perpjaunant pirmąjį kamieną?</h2>
     </div>
     <div class="problem-image">
-      <img decoding="async" loading="lazy" src="/assets/img/products/fornax/problema.webp" alt="Išsekęs vyras klūpo sode ir laiko skaudantį petį, priešais jį senas sunkus grandininis pjūklas, du kamienai ir krūva šakų" width="1000" height="1000">
     </div>
     <div class="problem-copy">
       <p>Šeštadienio rytas sode, priešais tave kalnas šakų ir storas kamienas. Netrukus ima degti rankos ir pečiai, gelia nugarą, dreba pirštai. Senas pjūklas sunkus kaip švinas, o grandinė vėl atsilaisvėjusi. Vadinasi: pjūklą išjungti, ieškoti veržliarakčio, įtempti. O tu dar nepadarei nė pusės darbo.</p>
@@ -218,13 +187,12 @@ window.SITE_CONFIG = {
 <section class="t77bx-sec t77bx-sec--light" style="background:linear-gradient(150deg,#e8f3ec 0%,#f4faf6 55%,#eef6f1 100%)">
   <div class="t77bx-wrap">
     <div class="t77bx-head">
-      <div class="t77bx-eyebrow"><span></span>SmartSpann™: automatinis grandinės įtempimas jutikliu</div>
+      <div class="t77bx-eyebrow"><span></span>SmartSpann: automatinis grandinės įtempimas</div>
       <h2 style="color:#151515">Įprasti grandininiai pjūklai tave stabdo. Fornax™ tiesiog pjauna toliau.</h2>
     </div>
     <div class="t77bx-media">
       <div class="t77bx-frame">
-        <img decoding="async" loading="lazy" src="/assets/img/products/fornax/meccanismo.webp" alt="Fornax™ akumuliatorinio grandininio pjūklo skerspjūvio vaizdas su bešepetėliu varikliu, pavara, elektronika ir akumuliatoriumi viduje" width="1000" height="1000">
-        <span class="t77bx-chip">⚙️ SmartSpann™</span>
+        <span class="t77bx-chip">⚙️ SmartSpann</span>
       </div>
     </div>
     <div class="t77bx-body">
@@ -233,19 +201,19 @@ window.SITE_CONFIG = {
         <div class="t77bx-card t77bx-card--key">
           <div class="t77bx-ic">⛓️</div>
           <div class="t77bx-txt">
-            <strong>SmartSpann™ įtempia grandinę tau bepjaunant.</strong>
-            Integruotas jutiklis aptinka, kada grandinės įtempimas susilpnėja, ir automatiškai jį sureguliuoja. Tavo rankos tuo metu lieka ant rankenos.
+            <strong>SmartSpann įtempia grandinę tau bepjaunant.</strong>
+            Įtempimas vyksta automatiškai. Tavo rankos tuo metu lieka ant rankenos.
           </div>
         </div>
         <div class="t77bx-card">
           <div class="t77bx-ic">🪚</div>
           <div class="t77bx-txt">
-            <strong>Fornax™ suteikia galią, SmartSpann™ – tinkamą grandinės įtempimą.</strong>
-            1500 W variklis ir du akumuliatoriai su 8 valandų bendru veikimo laiku: jėga ir ištvermė ilgiems darbams.
+            <strong>Fornax™ suteikia galią, SmartSpann – tinkamą grandinės įtempimą.</strong>
+            1500 W variklis ir du akumuliatoriai: jėga ir ištvermė ilgiems darbams.
           </div>
         </div>
       </div>
-      <p class="t77bx-note">Pagalvok apie savo dviratį: jei grandinė atsilaisvėjusi, ji barška ir nušoka – tenka lipti žemyn. SmartSpann™ yra tarsi dviratis, kuris važiuodamas pats išlaiko grandinę įtemptą.</p>
+      <p class="t77bx-note">Pagalvok apie savo dviratį: jei grandinė atsilaisvėjusi, ji barška ir nušoka – tenka lipti žemyn. SmartSpann yra tarsi dviratis, kuris važiuodamas pats išlaiko grandinę įtemptą.</p>
       <div class="t77bx-final">Mažiau sukinėti veržles. <b>Daugiau pjauti.</b></div>
     </div>
   </div>
@@ -258,29 +226,20 @@ window.SITE_CONFIG = {
     </div>
     <div class="t77bn-rows">
       <div class="t77bn-row">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/fornax/benefit-motor.webp" alt="Galingas 1500 W bešepetėlis variklis" width="400" height="400">
-        </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">⚡</div>
           <h3>Galingas 1500 W bešepetėlis variklis</h3>
-          <p>Galingas naujausios kartos 1500 W bešepetėlis variklis garantuoja švarius ir tikslius pjūvius per trumpą laiką, nevargindamas rankų, ir kartu užtikrina maksimalų našumą bei patikimumą Apsaugos sistema su greitu šilumos nuvedimu pasirūpina, kad variklis neperkaistų ir nesugestų net ilgiau dirbant</p>
+          <p>Galingas naujausios kartos 1500 W bešepetėlis variklis garantuoja švarius ir tikslius pjūvius per trumpą laiką. Apsaugos sistema su greitu šilumos nuvedimu padeda išsklaidyti variklio šilumą</p>
         </div>
       </div>
       <div class="t77bn-row t77bn-row--rev">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/fornax/benefit-akku.webp" alt="8 valandos bendro veikimo laiko" width="600" height="600">
-        </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">🔋</div>
-          <h3>8 valandos bendro veikimo laiko</h3>
-          <p>Du į komplektą įeinantys padidintos talpos ličio akumuliatoriai garantuoja 8 valandų bendrą veikimo laiką – idealu, kad be vargo užbaigtum net ilgesnius darbus greitasis kroviklis užtikrina greitą įkrovimą per 1 valandą</p>
+          <h3>2 akumuliatoriai komplekte</h3>
+          <p>Komplekte yra du ličio akumuliatoriai ir greitasis kroviklis: vieną naudojate, kitas kraunasi.</p>
         </div>
       </div>
       <div class="t77bn-row">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/fornax/benefit-schmierung.webp" alt="Automatinis tepimas" width="400" height="400">
-        </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">🛢️</div>
           <h3>Automatinis tepimas</h3>
@@ -288,23 +247,10 @@ window.SITE_CONFIG = {
         </div>
       </div>
       <div class="t77bn-row t77bn-row--rev">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/fornax/benefit-kette.webp" alt="Deimantine danga padengti dantys bet kokiai medienai" width="400" height="400">
-        </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">⛓️</div>
-          <h3>Deimantine danga padengti dantys bet kokiai medienai</h3>
-          <p>Grandinė su deimantine danga padengtais dantimis ir automatiniu tepimu be pastangų pjauna bet kokią medieną iki 40 cm skersmens Grandinės įtempimas sureguliuojamas automatiškai dėl jutiklio, kuris aptinka susilpnėjusį įtempimą, o tau nereikia nutraukti darbo</p>
-        </div>
-      </div>
-      <div class="t77bn-row">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/fornax/hero.webp" alt="Vos 2,4 kg svorio" width="600" height="600">
-        </div>
-        <div class="t77bn-c">
-          <div class="t77bn-ic">🪶</div>
-          <h3>Vos 2,4 kg svorio</h3>
-          <p>Mažas 2,4 kg svoris, įskaitant pjovimo juostą ir akumuliatorių, tausoja rankas ir pečius net po kelias valandas trunkančio darbo</p>
+          <h3>Aštri grandinė medienai</h3>
+          <p>Grandinė su aštriais dantimis ir automatiniu tepimu pjauna medieną iki 40 cm skersmens. Grandinės įtempimas sureguliuojamas automatiškai</p>
         </div>
       </div>
     </div>
@@ -318,7 +264,7 @@ window.SITE_CONFIG = {
     <div class="kit-header">
       <div class="kit-label">📦 Štai kas yra tavo pakuotėje</div>
       <h2>Užsisakyk Fornax™ dabar ir gauk:</h2>
-      <p>2 metų garantija + dar 1 metai, jei užsisakysi šiandien</p>
+      <p>2 metų garantija</p>
     </div>
     <div class="kit-table">
       <div class="kit-table-header">
@@ -326,39 +272,39 @@ window.SITE_CONFIG = {
         <div>Kam tau to reikia</div>
       </div>
       <div class="kit-row">
-        <div class="kit-component">🪚 1 Fornax™ su -50% nuolaida</div>
-        <div class="kit-benefit">Tavo profesionalus akumuliatorinis grandininis pjūklas pjauna bet kokią medieną ir iki 40 cm skersmens kamienus.</div>
+        <div class="kit-component">🪚 1 Fornax™</div>
+        <div class="kit-benefit">Tavo profesionalus akumuliatorinis grandininis pjūklas pjauna medieną ir iki 40 cm skersmens kamienus.</div>
       </div>
       <div class="kit-row">
-        <div class="kit-component">🔋 2 padidintos talpos ličio akumuliatoriai</div>
-        <div class="kit-benefit">Padidintos talpos akumuliatoriai kartu suteikia 8 valandas bendro veikimo laiko: pakeiti akumuliatorių ir tiesiog pjauni toliau.</div>
+        <div class="kit-component">🔋 2 ličio akumuliatoriai</div>
+        <div class="kit-benefit">Pakeiti akumuliatorių ir tiesiog pjauni toliau.</div>
       </div>
       <div class="kit-row">
-        <div class="kit-component">🔌 1 greitasis kroviklis NEMOKAMAI</div>
+        <div class="kit-component">🔌 1 greitasis kroviklis</div>
         <div class="kit-benefit">Greitai įkrauna tavo akumuliatorius, kad tavo Fornax™ netrukus vėl būtų paruoštas darbui.</div>
       </div>
       <div class="kit-row">
-        <div class="kit-component">⛓️ 2 grandinės su deimantine danga padengtais dantimis NEMOKAMAI</div>
-        <div class="kit-benefit">Iš grūdinto, itin tvirto plieno su deimantine danga padengtais dantimis: taip bet kokią medieną pjauni švariai ir tiksliai.</div>
+        <div class="kit-component">⛓️ 2 grandinės aštriais dantimis</div>
+        <div class="kit-benefit">Iš grūdinto, itin tvirto plieno su aštriais dantimis: taip medieną pjauni švariai ir tiksliai.</div>
       </div>
       <div class="kit-row">
         <div class="kit-component">📘 Naudojimo instrukcija lietuvių kalba</div>
         <div class="kit-benefit">Viskas apie tavo Fornax™ naudojimą paaiškinta lietuvių kalba, kad galėtum iš karto pradėti.</div>
       </div>
       <div class="kit-row">
-        <div class="kit-component">🧤 Profesionalios pirštinės NEMOKAMAI</div>
+        <div class="kit-component">🧤 Profesionalios pirštinės</div>
         <div class="kit-benefit">Saugo tavo rankas pjaunant šakas ir kamienus.</div>
       </div>
       <div class="kit-row">
-        <div class="kit-component">🥽 Apsauginiai akiniai NEMOKAMAI</div>
+        <div class="kit-component">🥽 Apsauginiai akiniai</div>
         <div class="kit-benefit">Pjaunant saugo tavo akis nuo pjuvenų ir aplink lakiojančių medžio skiedrų.</div>
       </div>
       <div class="kit-row">
-        <div class="kit-component">🛢️ Tepimo rinkinys NEMOKAMAI</div>
+        <div class="kit-component">🛢️ Tepimo rinkinys</div>
         <div class="kit-benefit">Juo pripildyk alyvos bakelį, paspausk mygtuką – ir grandinė bus sutepama automatiškai.</div>
       </div>
       <div class="kit-row">
-        <div class="kit-component">🧰 Nešiojimo lagaminas NEMOKAMAI</div>
+        <div class="kit-component">🧰 Nešiojimo lagaminas</div>
         <div class="kit-benefit">Patogiai gabenk savo Fornax™ ir po darbo tvarkingai jį laikyk.</div>
       </div>
     </div>
@@ -376,7 +322,7 @@ window.SITE_CONFIG = {
     <div class="faq-list">
       <details class="faq-item" open>
         <summary><span>Kur galiu įsigyti Fornax™?</span><strong>+</strong></summary>
-        <div class="faq-answer">Fornax™ galima įsigyti tik išskirtinai internetu šioje svetainėje. Būkite atidūs, kad nepakliūtumėte į galimų sukčių spąstus ir neįsigytumėte prastos kokybės padirbinių, siūlomų ne šioje svetainėje.</div>
+        <div class="faq-answer">Fornax™ galima užsisakyti internetu šioje svetainėje.</div>
       </details>
       <details class="faq-item">
         <summary><span>Ar galiu sumokėti pristatymo metu?</span><strong>+</strong></summary>
@@ -388,7 +334,7 @@ window.SITE_CONFIG = {
       </details>
       <details class="faq-item">
         <summary><span>Ar Fornax™ turi garantiją?</span><strong>+</strong></summary>
-        <div class="faq-answer">Fornax™ turi 60 dienų pasitenkinimo garantiją su pinigų grąžinimu bei 2 metų garantiją ir aptarnavimą Lietuvoje.</div>
+        <div class="faq-answer">Fornax™ galite grąžinti per 30 dienų nuo pristatymo (grąžinimo siuntimą apmoka klientas, išskyrus brokuotą ar ne tą prekę). Suteikiama 2 metų garantija.</div>
       </details>
       <details class="faq-item">
         <summary><span>Kokią pagalbą gausiu po užsakymo?</span><strong>+</strong></summary>
@@ -429,7 +375,7 @@ window.SITE_CONFIG = {
         <a href="/" class="site-logo" aria-label="kivopick.com home">
       <span class="site-logo__text" style="display:inline"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span>
         </a>
-        <p style="margin-top:1rem;max-width:340px">Prodotti utili per la vita quotidiana, consegna in 24-48 ore con pagamento alla consegna.</p>
+        <p style="margin-top:1rem;max-width:340px">Naudingi kasdieniai produktai, pristatymas per 24–48 valandas, apmokėjimas pristatymo metu.</p>
       </div>
       <div>
         <h4 class="site-footer__heading">Informacija</h4>

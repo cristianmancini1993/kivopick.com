@@ -6,6 +6,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -13,7 +15,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About us | kivopick.com</title>
-<meta name="description" content="kivopick.com is the brand of CAPITALADV S.R.L.: we hand-pick useful products for everyday life, shipped 24-48h with cash on delivery across 18 European countries.">
+<meta name="description" content="kivopick.com is the brand of CAPITALADV S.R.L.: useful products for everyday life, shipped 24-48h with cash on delivery.">
 <meta name="contact" content="info@kivopick.com">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap">
@@ -23,6 +25,7 @@
 <link rel="stylesheet" href="/assets/css/home.css">
 <script>window.SITE_CONFIG = { GEO: 'en', COOKIE_TEXT: 'We use technical and third-party cookies to improve your experience and for analytics.', COOKIE_ACCEPT: 'Accept', COOKIE_LEARN: 'Learn more' };</script>
 <script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 
@@ -37,31 +40,23 @@
     <p class="policy-page__updated">kivopick.com is the brand of CAPITALADV S.R.L. — a company based in Milano, Italy, that brings carefully selected, useful products to your home.</p>
 
     <h2>Our story</h2>
-    <p><strong>CAPITALADV S.R.L.</strong> is based in Milano, Italy (Corso Buenos Aires 64), with one simple idea: to make practical, high-quality products for the home, garden, and everyday life accessible to everyone — without going through massive marketplaces, and without forcing customers to pay before they see what they're buying.</p>
-    <p>That's how <strong><a href="/">kivopick.com</a></strong> was born: a curated showcase of items we test ourselves before listing them. No useless gadgets, no products picked for margin alone — every item on kivopick.com solves a real problem.</p>
+    <p><strong>CAPITALADV S.R.L.</strong> is based in Milano, Italy (Corso Buenos Aires 64), with a simple idea: to offer practical products for the home, garden and everyday life, paid on delivery.</p>
 
     <h2>What we do</h2>
     <ul>
-      <li><strong>We curate</strong> practical products for home and garden, sourced directly from certified European suppliers.</li>
-      <li><strong>We test</strong> every item before listing it: if it doesn't convince us, we don't sell it.</li>
-      <li><strong>We ship</strong> within 24-48 hours across 18 European countries with the most reliable couriers.</li>
+      <li><strong>We ship</strong> within 24-48 hours.</li>
       <li><strong>We guarantee</strong> cash on delivery: you only pay the courier — in cash — once the package is in your hands.</li>
-      <li><strong>We support</strong> our customers with a native-language call center, 6 days a week.</li>
+      <li><strong>We assist</strong> our customers by email and confirm every order by phone.</li>
     </ul>
 
     <h2>Our values</h2>
     <ul>
       <li><strong>Total transparency</strong> — No hidden costs, no surprises. The price you see is the price you pay, with shipping always included.</li>
-      <li><strong>Customer-first</strong> — If you're not satisfied, you have 30 days to return the product for a full refund. No questions, no waiting.</li>
-      <li><strong>Quality before price</strong> — We work with certified European suppliers. Our products comply with EU safety and environmental regulations.</li>
-      <li><strong>Local service</strong> — Our customer service teams speak your language and respond within 1 hour on weekdays.</li>
+      <li><strong>Customer-first</strong> — If you're not satisfied, you have 30 days to return the product for a full refund. Return shipping is at the customer's expense, except for defective, damaged or wrong items.</li>
     </ul>
 
     <h2>By the numbers</h2>
     <ul>
-      <li><strong>Over 3,842</strong> verified customer reviews</li>
-      <li><strong>4.8 / 5</strong> average rating</li>
-      <li><strong>18 European countries</strong> served with 24-48h delivery</li>
       <li><strong>30-day refund</strong> guaranteed (beyond the 14 days required by EU law)</li>
       <li><strong>24-month legal warranty</strong> on every product</li>
     </ul>

@@ -6,14 +6,16 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Orvyn™ — Smartwatch complet, 35 de zile baterie, 100+ sporturi</title>
-<meta name="description" content="Orvyn™: smartwatch complet cu autonomie de până la 35 de zile, peste 100 de moduri sportive, monitorizare a sănătății și notificări. Kit complet inclus, ramburs la livrare.">
+<title>Orvyn™ — Smartwatch complet, 100+ sporturi</title>
+<meta name="description" content="Orvyn™: smartwatch complet cu peste 100 de moduri sportive, monitorizare a sănătății și notificări. Kit complet inclus, ramburs la livrare.">
 <meta name="contact" content="info@kivopick.com">
 <meta name="theme-color" content="#14181f">
 <link rel="canonical" href="https://kivopick.com/ro/orvyn-374/landing.html">
@@ -31,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/glacierair-landing.css">
-<link as="image" fetchpriority="high" href="/assets/img/products/orvyn/hero.png?v=2" rel="preload">
+<link as="image" fetchpriority="high" href="/assets/img/products/orvyn/desc-3.png" rel="preload">
 <script>
 window.SITE_CONFIG = {
   GEO: 'ro',
@@ -49,6 +51,7 @@ window.SITE_CONFIG = {
 </script>
 <script src="/assets/js/tracking.js" defer></script>
 <script src="/assets/js/form-handler.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 
@@ -58,11 +61,10 @@ window.SITE_CONFIG = {
 
 <section class="hero wrap">
   <div class="hero-copy">
-    <span class="gift-strip">🎁 CADOU: CUREA EXTRA + ÎNCĂRCĂTOR MAGNETIC</span>
     <h1>Nu cumpăra o brățară, un pulsometru și un ceas sport.<br>Îți ajunge unul: <span class="hl">Orvyn™</span></h1>
-    <p class="lead">Până la <strong>35 de zile de autonomie</strong>, <strong>peste 100 de moduri sportive</strong>, apeluri, notificări și monitorizare a sănătății 24/7 — totul la încheietură. Compatibil cu Apple, Samsung, Xiaomi și altele. Elegant, rezistent la apă și gata de folosit, cu kitul complet inclus.</p>
+    <p class="lead"><strong>Peste 100 de moduri sportive</strong>, apeluri, notificări și monitorizare a sănătății 24/7 — totul la încheietură. Compatibil cu smartphone-uri Android și iOS. Elegant, rezistent la apă și gata de folosit, cu kitul complet inclus.</p>
     <div class="hero-image hero-image-mobile-only">
-      <img decoding="async" src="/assets/img/products/orvyn/hero.png?v=2" alt="Orvyn smartwatch complet" width="560" height="560" loading="eager" fetchpriority="high">
+      <img decoding="async" src="/assets/img/products/orvyn/desc-3.png" alt="Orvyn smartwatch complet" width="560" height="560" loading="eager" fetchpriority="high">
     </div>
     <div class="price-block">
       <span class="now">349,00 lei</span>
@@ -71,7 +73,7 @@ window.SITE_CONFIG = {
     <p class="form-note">🔒 Fără avans · Fără card · Plătești doar la livrare</p>
   </div>
   <div class="hero-image hero-image-desktop-only">
-    <img decoding="async" src="/assets/img/products/orvyn/hero.png?v=2" alt="Orvyn smartwatch complet" width="560" height="560" loading="eager" fetchpriority="high">
+    <img decoding="async" src="/assets/img/products/orvyn/desc-3.png" alt="Orvyn smartwatch complet" width="560" height="560" loading="eager" fetchpriority="high">
   </div>
 </section>
 
@@ -122,12 +124,11 @@ window.SITE_CONFIG = {
 
 <section class="why-block wrap">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/orvyn/desc-1.png?v=2" alt="Orvyn mereu conectat la încheietură" loading="lazy"></div>
     <div>
       <div class="num-eyebrow">01 — Mereu conectat</div>
       <h3>Apeluri, mesaje și notificări — totul de la încheietură</h3>
       <div class="tag-row"><span class="tag">Apeluri</span><span class="tag">Mesaje</span><span class="tag">Notificări</span><span class="tag">Bluetooth 5.2</span></div>
-      <p>Răspunde la apeluri, mesaje și alertele aplicațiilor favorite — fără să scoți telefonul. Compatibil cu <strong>iOS și Android</strong> (Apple, Samsung, Xiaomi și altele). <strong>Nu ai nevoie de nimic altceva la încheietură.</strong></p>
+      <p>Preia apeluri și citește mesajele și notificările aplicațiilor favorite de la încheietură. Compatibil cu <strong>iOS și Android</strong>; funcțiile pot varia în funcție de telefon.</p>
       <p class="italic">Rămâi disponibil de la birou la sală — un singur ceas, mereu pornit.</p>
     </div>
   </div>
@@ -140,7 +141,7 @@ window.SITE_CONFIG = {
       <div class="num-eyebrow">02 — Sănătatea sub control din prima zi</div>
       <h3>Inimă, somn, oxigen și stres — urmărite 24/7</h3>
       <div class="tag-row"><span class="tag">Puls</span><span class="tag">SpO₂</span><span class="tag">Somn</span><span class="tag">Stres</span></div>
-      <p>Măsoară pulsul, tensiunea, saturația și calitatea somnului non-stop, cu alerte inteligente dacă ceva nu e în regulă. <strong>Orvyn™ îți urmărește sănătatea — chiar și când te odihnești.</strong></p>
+      <p>Urmărește pulsul, saturația și somnul zi și noapte. <strong>Orvyn™ nu este un dispozitiv medical: valorile sunt orientative.</strong></p>
       <p class="italic">Gata cu ghicitul cum ai dormit sau te-ai antrenat — date clare din prima zi.</p>
     </div>
   </div>
@@ -151,9 +152,9 @@ window.SITE_CONFIG = {
     <div class="why-img"><img decoding="async" src="/assets/img/products/orvyn/desc-3.png?v=2" alt="Orvyn smartwatch rezistent la apă sub robinet" loading="lazy"></div>
     <div>
       <div class="num-eyebrow">03 — Elegant, sportiv, autonomie reală</div>
-      <h3>Până la 35 de zile de energie — de la birou la piscină</h3>
-      <div class="tag-row"><span class="tag">35 zile</span><span class="tag">5ATM</span><span class="tag">44 g</span></div>
-      <p>Carcasă din oțel inoxidabil, sticlă rezistentă la zgârieturi și rezistență la apă până la <strong>50 de metri</strong>. GPS integrat și <strong>peste 100 de moduri sportive</strong> pentru alergare, ciclism, înot, yoga și altele. <strong>Până la 35 de zile cu o singură încărcare.</strong></p>
+      <h3>De la birou la piscină</h3>
+      <div class="tag-row"><span class="tag">5ATM</span><span class="tag">44 g</span></div>
+      <p>Carcasă din oțel inoxidabil, sticlă rezistentă la zgârieturi și rezistență la apă până la <strong>50 de metri</strong>. GPS integrat și <strong>peste 100 de moduri sportive</strong> pentru alergare, ciclism, înot, yoga și altele.</p>
       <p class="italic">Cântărește doar 44 g — uiți că îl porți, până ai nevoie de el.</p>
     </div>
   </div>
@@ -164,12 +165,10 @@ window.SITE_CONFIG = {
   <h2>Gadgeturi separate vs Orvyn™</h2>
   <table>
     <tr><th></th><th>3 dispozitive separate</th><th class="highlight">Orvyn™</th></tr>
-    <tr><td>Cost</td><td>≈ 1.163,33 lei</td><td class="win">349,00 lei o singură dată</td></tr>
     <tr><td>Apeluri + sănătate + sport</td><td>Da, dar 3 dispozitive</td><td class="win">Totul într-unul</td></tr>
-    <tr><td>Baterie</td><td>Încărcare zilnică</td><td class="win">Până la 35 de zile</td></tr>
     <tr><td>Rezistență la apă</td><td>Variabilă</td><td class="win">50 de metri (5ATM)</td></tr>
     <tr><td>Kit accesorii</td><td>Adesea separat</td><td class="win">Curea + încărcător incluse</td></tr>
-    <tr><td>Garanție</td><td>Variabilă</td><td class="win">2 ani + retur 30 de zile</td></tr>
+    <tr><td>Garanție</td><td>Variabilă</td><td class="win">2 ani + retur 30 de zile (returnarea este suportată de client)</td></tr>
   </table>
 </section>
 
@@ -181,7 +180,6 @@ window.SITE_CONFIG = {
     <h2>📦 Kitul complet Orvyn™</h2>
   </div>
   <div class="kit-box">
-    <img decoding="async" src="/assets/img/products/orvyn/kit.png?v=2" alt="Kit complet Orvyn smartwatch" loading="lazy">
     <div class="kit-content">
       <div class="price-block" style="margin-bottom:16px;">
         <span class="now">349,00 lei</span>
@@ -193,7 +191,7 @@ window.SITE_CONFIG = {
         <li>1× Manual + ghid rapid</li>
         <li>Garanție 2 ani + suport în română</li>
         <li>Livrare gratuită 24/48 h în toată România</li>
-        <li>Retur 30 de zile, ramburs integral</li>
+        <li>Retur 30 de zile, ramburs integral (returnarea este suportată de client)</li>
         <li>Ramburs la livrare — plătești când ajunge</li>
       </ul>
       <a href="#order-form" class="cta-btn">DA, VREAU Orvyn™ →</a>
@@ -206,15 +204,15 @@ window.SITE_CONFIG = {
     <h2>Întrebări frecvente</h2>
   </div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Pot plăti când ajunge coletul?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Da. Plătești cash curierului la livrare, fără date de card. Tracking prin SMS și e-mail în 24–48 de ore.</p></div></div>
+    <div class="faq-a"><p>Da. Plătești cash curierului la livrare, fără date de card. Tracking prin SMS în 24–48 de ore.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Am nevoie de un tehnician ca să-l configurez?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Nu: deschizi cutia, îl încarci și îl asociezi cu telefonul prin Bluetooth. Ești gata în circa 60 de secunde. Kitul complet e inclus.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Este compatibil cu smartphone-ul meu?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Da. Orvyn™ funcționează cu iOS și Android (Bluetooth 5.2) — Apple, Samsung, Xiaomi și altele. Funcțiile de apeluri și notificări pot varia în funcție de model și țară.</p></div></div>
+    <div class="faq-a"><p>Da. Orvyn™ funcționează cu iOS și Android (Bluetooth 5.2). Funcțiile de apeluri și notificări pot varia în funcție de model și țară.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Este potrivit și pentru începători?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Da. Meniurile sunt simple, modurile sportive pornesc dintr-o atingere, iar monitorizarea sănătății rulează automat în fundal.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Îl pot returna dacă nu mă convinge?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Ai 30 de zile de retur cu ramburs integral, plus 2 ani de garanție și asistență clienți.</p></div></div>
+    <div class="faq-a"><p>Ai 30 de zile de retur cu ramburs integral, plus 2 ani de garanție și asistență clienți. Costul returnării este suportat de client, cu excepția produselor defecte sau greșite.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Cât costă livrarea și cât durează?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Livrarea este <strong>gratuită</strong> în toată România. Procesăm comanda în 24 de ore; curierul ajunge în 24/48 de ore lucrătoare.</p></div></div>
 </section>

@@ -6,6 +6,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -23,13 +25,14 @@
 <link rel="stylesheet" href="/assets/css/home.css">
 <script>window.SITE_CONFIG = { GEO: 'it', COOKIE_TEXT: 'Usiamo cookie tecnici e di terze parti.', COOKIE_ACCEPT: 'Accetta', COOKIE_LEARN: 'Scopri di più' };</script>
 <script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 
 <header class="site-header"><div class="site-header__inner">
   <a href="/" class="site-logo">
       <span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-  <nav class="site-header__nav"><a href="/it/">Home</a></nav>
+  <nav class="site-header__nav"><a href="/">Home</a></nav>
 </div></header>
 
 <main class="policy-page">
@@ -42,7 +45,7 @@
     <p>CAPITALADV S.R.L. — Sede legale: Corso Buenos Aires 64, 20124 Milano, Italia. Email: <a href="mailto:info@kivopick.com">info@kivopick.com</a>.</p>
 
     <h2>2. Prodotti e prezzi</h2>
-    <p>I prezzi indicati sul sito sono in Euro e includono l'IVA. I prezzi sono validi al momento dell'ordine. Il Venditore si riserva il diritto di modificare i prezzi in qualsiasi momento senza preavviso, fermo restando che il prezzo applicato è quello indicato al momento dell'invio dell'ordine.</p>
+    <p>I prezzi sono indicati nella valuta riportata su ciascuna pagina prodotto e includono l'IVA. Il prezzo applicato è quello indicato al momento dell'invio dell'ordine.</p>
 
     <h2>3. Modalità di ordine</h2>
     <p>L'Acquirente invia l'ordine compilando il modulo presente sul sito. L'ordine viene confermato telefonicamente entro 24 ore lavorative da un nostro operatore. La conferma telefonica è parte integrante del processo di acquisto.</p>
@@ -60,15 +63,13 @@
     <p>I prodotti sono coperti dalla <strong>garanzia legale di conformità di 24 mesi</strong> prevista dagli articoli 128 e seguenti del Codice del Consumo. La garanzia copre i difetti di conformità presenti al momento della consegna.</p>
 
     <h2>8. Limitazione di responsabilità</h2>
-    <p>CAPITALADV S.R.L. non risponde di danni derivanti da uso improprio dei prodotti, da modifiche apportate dall'Acquirente o da mancato rispetto delle istruzioni d'uso. La responsabilità del Venditore è in ogni caso limitata all'importo dell'ordine.</p>
+    <p>CAPITALADV S.R.L. non risponde dei danni causati da uso improprio, da modifiche apportate dall'Acquirente o dal mancato rispetto delle istruzioni d'uso. Nessuna clausola limita la responsabilità del Venditore nei casi in cui la legge non lo consente, né i diritti del consumatore previsti dalla legge.</p>
 
     <h2>9. Foro competente e legge applicabile</h2>
-    <p>I presenti termini sono regolati dalla legge italiana. Per i consumatori, è competente il foro del luogo di residenza o domicilio. Per le altre controversie, è competente esclusivo il <strong>Foro di Trento</strong>.</p>
+    <p>I presenti termini sono regolati dalla legge italiana; il consumatore conserva la tutela delle norme imperative del proprio paese di residenza. Per i consumatori è competente il foro del luogo di residenza o domicilio. Per le altre controversie è competente in via esclusiva il Foro di Milano.</p>
 
-    <h2>10. Risoluzione delle controversie online (ODR)</h2>
-    <p>In conformità al Regolamento (UE) 524/2013, ti informiamo che puoi accedere alla piattaforma europea di Risoluzione Online delle Controversie (ODR) all'indirizzo: <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">ec.europa.eu/consumers/odr</a>.</p>
 
-    <h2>11. Contatti</h2>
+    <h2>10. Contatti</h2>
     <p>Per qualsiasi richiesta: <a href="mailto:info@kivopick.com">info@kivopick.com</a></p>
 
   </div>

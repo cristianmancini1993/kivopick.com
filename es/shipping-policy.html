@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'es', COOKIE_TEXT: 'Usamos cookies técnicas y de terceros.', COOKIE_ACCEPT: 'Aceptar', COOKIE_LEARN: 'Más información' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/es/">Inicio</a></nav>
+<nav class="site-header__nav"><a href="/">Inicio</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -38,16 +41,16 @@
 <h2>1. Plazos de entrega</h2>
 <p>Las entregas se realizan en un plazo de 24-48 horas laborables tras la confirmación telefónica del pedido. Para islas menores y áreas remotas, la entrega puede demorar entre 3 y 5 días hábiles.</p>
 <h2>2. Gastos de envío</h2>
-<p>El envío es completamente gratuito en todos los pedidos, en cualquier lugar de nuestros 18 países europeos atendidos, sin valor mínimo de pedido.</p>
+<p>El envío es completamente gratuito en todos los pedidos, sin valor mínimo de pedido.</p>
 <h2>3. Mensajeros asociados</h2>
-<p>Trabajamos con los mensajeros europeos más fiables:</p>
+<p>Trabajamos con las siguientes empresas de transporte:</p>
 <ul>
 <li>BRT (Bartolini)</li>
 <li>GLS</li>
 <li>DHL</li>
 <li>DPD</li>
 <li>Correo Real (Reino Unido)</li>
-<li>En la publicación</li>
+<li>InPost</li>
 </ul>
 <p>El mensajero se elige en función de la zona de entrega y se comunica al cliente.</p>
 <h2>4. Seguimiento de pedidos</h2>
@@ -62,12 +65,10 @@
 <li>puedes rechazar la entrega y no pagar nada;</li>
 <li>o puedes aceptarlo con reserva de inspección en el documento de entrega.</li>
 </ul>
-<p>Infórmelo dentro de las 24 horas enviando un correo electrónico a info@kivopick.com con fotos del paquete dañado.</p>
+<p>Comunícanoslo lo antes posible escribiendo a <a href="mailto:info@kivopick.com">info@kivopick.com</a> con fotos del paquete dañado (esto no afecta a tus derechos legales).</p>
 <h2>8. Direcciones inalcanzables</h2>
 <p>Si el mensajero no puede completar la entrega debido a una dirección incorrecta o la ausencia del destinatario, se comunicará con usted para reprogramarla. Si no se organiza la recogida dentro de los 7 días, el paquete regresa al remitente y el pedido se cancela.</p>
-<h2>9. Envío internacional</h2>
-<p>Realizamos envíos a 18 países europeos: Italia, España, Francia, Alemania, Portugal, Grecia, Bulgaria, Rumanía, República Checa, Polonia, Estonia, Letonia, Lituania, Croacia, Hungría, Eslovenia, Eslovaquia y Reino Unido. Los tiempos y condiciones pueden variar ligeramente según el país de destino.</p>
-<h2>10. Contacto de soporte de envío</h2>
+<h2>9. Contacto de soporte de envío</h2>
 <p>Para cualquier problema relacionado con el envío: info@kivopick.com</p>
 </div>
 </main>

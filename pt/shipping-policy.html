@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'pt', COOKIE_TEXT: 'Utilizamos cookies técnicos e de terceiros.', COOKIE_ACCEPT: 'Aceitar', COOKIE_LEARN: 'Saiba mais' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/pt/">Início</a></nav>
+<nav class="site-header__nav"><a href="/">Início</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -38,9 +41,9 @@
 <h2>1. Prazos de entrega</h2>
 <p>As entregas são efetuadas no prazo de 24-48 horas úteis após a confirmação telefónica da encomenda. Para ilhas menores e áreas remotas, a entrega pode demorar de 3 a 5 dias úteis.</p>
 <h2>2. Custos de envio</h2>
-<p>O envio é totalmente gratuito para todas as encomendas, em qualquer lugar dos nossos 18 países europeus servidos, sem valor mínimo de encomenda.</p>
+<p>O envio é totalmente gratuito para todas as encomendas, sem valor mínimo de encomenda.</p>
 <h2>3. Correios parceiros</h2>
-<p>Trabalhamos com os correios europeus mais confiáveis:</p>
+<p>Trabalhamos com as seguintes transportadoras:</p>
 <ul>
 <li>BRT (Bartolini)</li>
 <li>GLS</li>
@@ -62,12 +65,10 @@
 <li>você pode recusar a entrega e não pagar nada;</li>
 <li>ou você pode aceitá-lo com reserva de fiscalização no documento de entrega.</li>
 </ul>
-<p>Por favor, informe dentro de 24 horas enviando um e-mail para info@kivopick.com com fotos do pacote danificado.</p>
+<p>Comunique-nos o mais rapidamente possível para <a href="mailto:info@kivopick.com">info@kivopick.com</a> com fotografias da embalagem danificada (isto não afeta os seus direitos legais).</p>
 <h2>8. Endereços inacessíveis</h2>
 <p>Caso o transportador não consiga concluir a entrega devido a endereço incorreto ou ausência do destinatário, você será contatado para reagendamento. Se a retirada não for agendada dentro de 7 dias, o pacote será devolvido ao remetente e o pedido será cancelado.</p>
-<h2>9. Envio internacional</h2>
-<p>Enviamos para 18 países europeus: Itália, Espanha, França, Alemanha, Portugal, Grécia, Bulgária, Roménia, República Checa, Polónia, Estónia, Letónia, Lituânia, Croácia, Hungria, Eslovénia, Eslováquia e Reino Unido. Os horários e condições podem variar ligeiramente de acordo com o país de destino.</p>
-<h2>10. Contato de suporte de remessa</h2>
+<h2>9. Contato de suporte de remessa</h2>
 <p>Para quaisquer questões relacionadas ao envio: info@kivopick.com</p>
 </div>
 </main>

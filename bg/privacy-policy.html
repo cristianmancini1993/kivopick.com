@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -25,11 +27,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'bg', COOKIE_TEXT: 'Използваме технически бисквитки и бисквитки на трети страни.', COOKIE_ACCEPT: 'Приемам', COOKIE_LEARN: 'Научете повече' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/bg/">Начало</a></nav>
+<nav class="site-header__nav"><a href="/">Начало</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -39,7 +42,7 @@
 <h2>1. Администратор на данни</h2>
 <p>CAPITALADV S.R.L. — Corso Buenos Aires 64, 20124 Milano, Italia. Email: <a href="mailto:info@kivopick.com">info@kivopick.com</a></p>
 <h2>2. Данни, които събираме</h2>
-<p>Ние събираме следните лични данни, когато правите поръчка: трите имена, телефонен номер, адрес за доставка. Също така автоматично събираме технически данни (IP адрес, тип браузър, посетени страници) за целите на сигурността и анализа.</p>
+<p>Когато правите поръчка, събираме име, телефон и адрес за доставка. Автоматично събираме и технически данни (IP адрес, вид браузър, посетени страници), както и идентификаторите на рекламната връзка, довела Ви до сайта (напр. gclid, utm).</p>
 <h2>3. Цел на обработката</h2>
 <p>Вашите данни се обработват изключително за:</p>
 <ul>
@@ -49,20 +52,22 @@
 <li>изпълнява данъчни и счетоводни задължения съгласно италианското законодателство и правото на ЕС</li>
 </ul>
 <h2>4. Правно основание</h2>
-<p>Обработването се основава на изпълнението на договор за продажба (чл. 6.1.b от GDPR) и на спазването на законови задължения (чл. 6.1.c от GDPR).</p>
+<p>Обработването се основава на изпълнението на договор за продажба (чл. 6, ал. 1, б. „б“ от GDPR), на законови задължения (б. „в“) и, за рекламните бисквитки, на Вашето съгласие (б. „а“).</p>
 <h2>5. Запазване на данни</h2>
 <p>Данните, свързани с поръчката, се съхраняват 10 години в съответствие с италианските данъчни задължения. Техническите данни за сърфиране се съхраняват за максимум 12 месеца.</p>
 <h2>6. Получатели на данни</h2>
 <p>Вашите данни може да бъдат споделени с:</p>
 <ul>
-<li>партньорски куриери за доставка (напр. BRT, GLS, DHL, DPD, Royal Mail)</li>
+<li>куриерски фирми, за доставка</li>
 <li>данъчни и административни органи, когато това се изисква от закона</li>
 <li>ИТ доставчици, управляващи инфраструктурата на сайта (съгласно конкретно споразумение за обработка на данни съгласно член 28 от GDPR)</li>
+<li>доставчици, които приемат поръчките и ги потвърждават по телефона</li>
+<li>Google (Google Ads), за измерване на нашата реклама; рекламни бисквитки се използват само с Ваше съгласие</li>
 </ul>
 <h2>7. Вашите права (GDPR)</h2>
 <p>At any time you can exercise your rights of <strong>access, rectification, erasure, restriction of processing, data portability and objection</strong> by writing to <a href="mailto:info@kivopick.com">info@kivopick.com</a>. You also have the right to lodge a complaint with the Italian Data Protection Authority (<a href="https://www.garanteprivacy.it" rel="noopener" target="_blank">www.garanteprivacy.it</a>) or your national supervisory authority.</p>
 <h2>8. Трансфери извън ЕС</h2>
-<p>Вашите данни се съхраняват на сървъри, разположени в Европейския съюз. Всички трансфери извън ЕС се извършват само в държави с решение за адекватност или съгласно стандартни договорни клаузи.</p>
+<p>Някои доставчици (като Google) може да обработват данни извън Европейския съюз; такова предаване се извършва само въз основа на решение за адекватност или стандартни договорни клаузи.</p>
 <h2>9. Промени в тази Политика за поверителност</h2>
 <p>CAPITALADV S.R.L. си запазва правото да променя тази Политика за поверителност по всяко време. Актуализациите ще бъдат публикувани на тази страница с датата на промяната.</p>
 <h2>10. Контакт</h2>

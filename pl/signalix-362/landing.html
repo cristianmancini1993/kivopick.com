@@ -6,14 +6,16 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Signalix™ — Wewnętrzna cyfrowa antena TV | Oglądaj bez abonamentu</title>
-<meta name="description" content="Signalix™: wewnętrzna cyfrowa antena TV. Łączy się z każdym telewizorem w 60 sekund, tysiące kanałów, bez abonamentu, bez dekodera, bez opłat miesięcznych. Płatność przy odbiorze, darmowa dostawa 24/48h.">
+<title>Signalix™ — Wewnętrzna cyfrowa antena TV | Bez abonamentu za antenę</title>
+<meta name="description" content="Signalix™: wewnętrzna cyfrowa antena TV. Odbiera bezpłatne kanały naziemnej telewizji cyfrowej dostępne w Twojej okolicy. Płatność przy odbiorze, darmowa dostawa 24/48h.">
 <meta name="contact" content="info@kivopick.com">
 <meta name="theme-color" content="#14181f">
 <link rel="canonical" href="https://kivopick.com/pl/signalix-362/landing.html">
@@ -50,6 +52,7 @@ window.SITE_CONFIG = {
 <script src="/assets/js/tracking.js" defer></script>
 <script src="/assets/js/main.js" defer></script>
 <script src="/assets/js/form-handler.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 
@@ -60,8 +63,8 @@ window.SITE_CONFIG = {
 <section class="hero wrap">
   <div class="hero-copy">
     <span class="gift-strip">🚚 Szybka dostawa w 24/48 godzin + Gwarancja satysfakcji</span>
-    <h1>Przestań wydawać na abonamenty: oglądaj TV <span class="hl">bez opłat miesięcznych</span> — Signalix™ jest gotowy w <span class="hl">60 sekund</span></h1>
-    <p class="lead"><strong>Signalix™</strong> automatycznie znajduje dostępny sygnał, łączy się z dowolnym telewizorem w mniej niż minutę i daje dostęp do <strong>tysięcy kanałów</strong> — bez abonamentu, bez dekodera, bez opłat miesięcznych. Płacisz dopiero przy odbiorze.</p>
+    <h1>Przestań wydawać na abonamenty: oglądaj TV <span class="hl">bez abonamentu za antenę</span> — Signalix™ jest gotowy w <span class="hl">60 sekund</span></h1>
+    <p class="lead"><strong>Signalix™</strong> podłącza się do telewizora i dzięki automatycznemu wyszukiwaniu znajduje bezpłatne kanały naziemnej telewizji cyfrowej dostępne w Twojej okolicy, bez abonamentu. Płacisz przy odbiorze.</p>
     <div class="hero-image hero-image-mobile-only">
       <img decoding="async" src="/assets/img/products/signalix/hero.png" alt="Zestaw wewnętrznej cyfrowej anteny TV Signalix™" width="560" height="560" loading="eager" fetchpriority="high">
     </div>
@@ -78,8 +81,8 @@ window.SITE_CONFIG = {
 
 <div class="wrap">
   <div class="feature-row">
-    <div class="feature-item"><div class="ico">📡</div><h4>Zero opłat miesięcznych</h4><p>Jeden zakup, bez abonamentów</p></div>
-    <div class="feature-item"><div class="ico">📺</div><h4>Działa z każdym TV</h4><p>Nawet ze starszymi modelami</p></div>
+    <div class="feature-item"><div class="ico">📡</div><h4>Bez abonamentu za antenę</h4><p>Jeden zakup, kanały niekodowane</p></div>
+    <div class="feature-item"><div class="ico">📺</div><h4>TV z DVB-T2</h4><p>Potrzebne wejście antenowe</p></div>
     <div class="feature-item"><div class="ico">⚡</div><h4>Gotowy w 60 sekund</h4><p>Podłącz i oglądaj</p></div>
     <div class="feature-item"><div class="ico">💳</div><h4>Płatność przy odbiorze</h4><p>Wygodnie, bezpiecznie, bez zaliczki</p></div>
   </div>
@@ -116,13 +119,11 @@ window.SITE_CONFIG = {
 
 <section class="why-block wrap">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-1.png" alt="Signalix™: jeden zakup, bez miesięcznych opłat TV" loading="lazy"></div>
     <div>
-      <div class="num-eyebrow">01 — Jeden zakup, bez opłat miesięcznych</div>
-      <h3>Oszczędzaj setki złotych rocznie</h3>
-      <div class="tag-row"><span class="tag">Bez abonamentów</span><span class="tag">Bez automatycznych odnowień</span><span class="tag">Płacisz raz</span></div>
-      <p>Co miesiąc płacisz za abonamenty TV, platformy streamingowe, dekodery i ukryte koszty, które obciążają budżet. Dzięki <strong>Signalix™</strong> eliminujesz to wszystko jednym zakupem.</p>
-      <p class="italic">Ciesz się sportem, filmami, serialami i wiadomościami bez opłat miesięcznych. Zapłać raz i od razu zacznij oszczędzać.</p>
+      <div class="num-eyebrow">01 — Jeden zakup, antena bez abonamentu</div>
+      <h3>Jedna antena do kanałów niekodowanych</h3>
+      <p>Bezpłatne kanały naziemnej telewizji cyfrowej można oglądać bez abonamentu. <strong>Signalix™</strong> to antena wewnętrzna, którą kupujesz raz.</p>
+      <p class="italic">Nie daje dostępu do płatnej telewizji ani platform streamingowych.</p>
     </div>
   </div>
 </section>
@@ -133,21 +134,19 @@ window.SITE_CONFIG = {
     <div>
       <div class="num-eyebrow">02 — Gotowy w 60 sekund</div>
       <h3>Podłącz, poczekaj 60 sekund, oglądaj</h3>
-      <div class="tag-row"><span class="tag">60 sekund</span><span class="tag">Dowolny TV</span><span class="tag">Automatyczne skanowanie</span></div>
-      <p>Zapomnij o skomplikowanej instalacji, technikach i drogim sprzęcie. <strong>Signalix™</strong> łączy się z niemal każdym telewizorem i automatycznie skanuje dostępne kanały.</p>
-      <p class="italic">Nawet starsze telewizory mogą znów odbierać sygnał w kilka chwil. Podłącz i pozwól mu zrobić resztę.</p>
+      <div class="tag-row"><span class="tag">60 sekund</span><span class="tag">Wejście antenowe</span><span class="tag">Automatyczne skanowanie</span></div>
+      <p><strong>Signalix™</strong>: Potrzebny jest telewizor z tunerem DVB-T2 i wejściem antenowym. Starsze telewizory wymagają dekodera DVB-T2 (brak w zestawie).</p>
     </div>
   </div>
 </section>
 
 <section class="why-block wrap" style="border-bottom:none;">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-3.png" alt="Signalix™ stabilny odbiór na wsi i w górach" loading="lazy"></div>
+    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-3.png" alt="Odbiór zależy od zasięgu w Twojej okolicy" loading="lazy"></div>
     <div>
-      <div class="num-eyebrow">03 — Silny sygnał nawet tam, gdzie zasięg jest słaby</div>
-      <h3>Mocny odbiór na wsi, na wybrzeżu i w górach</h3>
-      <div class="tag-row"><span class="tag">Słaby zasięg</span><span class="tag">Do 4K</span><span class="tag">Przenośny</span></div>
-      <p>Mieszkasz tam, gdzie sygnał często zanika lub się urywa? <strong>Signalix™</strong> jest zaprojektowany do stabilnego, niezawodnego odbioru nawet na wsi, na wybrzeżu, w górach lub daleko od dużych miast. Ciesz się wyraźnym obrazem, płynnym odtwarzaniem i jakością do <strong>4K</strong> — bez przerw podczas ulubionych programów, filmów i sportu.</p>
+      <div class="num-eyebrow">03 — Wewnętrzna</div>
+      <h3>Odbiór zależy od zasięgu w Twojej okolicy</h3>
+      <p>To antena wewnętrzna, więc liczba kanałów i jakość sygnału zależą od odległości od nadajnika, przeszkód i miejsca ustawienia w domu. Spróbuj postawić ją blisko okna.</p>
       <p class="italic">Lekki i przenośny: używaj w domu, w kamperze, na wakacjach lub wszędzie tam, gdzie masz telewizor.</p>
     </div>
   </div>
@@ -158,13 +157,12 @@ window.SITE_CONFIG = {
   <h2>Signalix™ vs miesięczne abonamenty TV</h2>
   <table>
     <tr><th></th><th>Kabel / satelita / streaming</th><th class="highlight">Signalix™</th></tr>
-    <tr><td>Koszt miesięczny</td><td>Cykliczne rachunki i automatyczne odnowienia</td><td class="win">Jeden zakup, zero opłat miesięcznych</td></tr>
+    <tr><td>Koszt miesięczny</td><td>Cykliczne rachunki i automatyczne odnowienia</td><td class="win">Jeden zakup, bez abonamentu za antenę</td></tr>
     <tr><td>Instalacja</td><td>Technik, dekoder, umowy</td><td class="win">Gotowy w 60 sekund</td></tr>
-    <tr><td>Kompatybilność</td><td>Często potrzebny nowy TV lub dekoder</td><td class="win">Działa z niemal każdym TV</td></tr>
-    <tr><td>Zasięg</td><td>Słaby na wsi / w górach</td><td class="win">Zaprojektowany na obszary ze słabym sygnałem</td></tr>
-    <tr><td>Kanały</td><td>Ograniczone Twoim pakietem</td><td class="win">Tysiące kanałów FTA</td></tr>
+    <tr><td>Kompatybilność</td><td>Często potrzebny nowy TV lub dekoder</td><td class="win">TV z DVB-T2 lub z dekoderem</td></tr>
+    <tr><td>Zasięg</td><td>Zależy od usługi</td><td class="win">Zależy od zasięgu telewizji naziemnej</td></tr>
+    <tr><td>Kanały</td><td>Ograniczone pakietem</td><td class="win">Bezpłatne kanały dostępne w okolicy</td></tr>
     <tr><td>Przenośność</td><td>Na stałe w domu</td><td class="win">Dom, kamper, wakacje</td></tr>
-    <tr><td>Cena</td><td>863,33 zł</td><td class="win">Tylko 259,00 zł</td></tr>
   </table>
 </section>
 
@@ -183,11 +181,12 @@ window.SITE_CONFIG = {
         </div>
       <ul>
         <li><strong>1× Signalix</strong> cyfrowa antena TV do natychmiastowego dostępu do kanałów</li>
-        <li>Działa z niemal każdym telewizorem, także ze starszymi modelami</li>
-        <li>Gotowy do użycia w 60 sekund — bez dekodera</li>
+        <li>Wzmacniacz sygnału z kablem zasilającym USB, kabel koncentryczny i adapter</li>
+        <li>Do telewizorów z tunerem DVB-T2 i wejściem antenowym</li>
+        <li>Gotowa do użycia w kilku krokach</li>
         <li>Lekki i przenośny: dom, kamper lub wakacje</li>
         <li>Instrukcja po polsku</li>
-        <li>Gwarancja 2 lata · 30 dni satysfakcji lub zwrotu · Dostawa 24/48h za pobraniem</li>
+        <li>Gwarancja 2 lata · 30 dni satysfakcji lub zwrotu · Dostawa 24/48h za pobraniem (koszt odesłania pokrywa klient)</li>
       </ul>
       <a href="#order-form" class="cta-btn">ZAMÓW TERAZ! →</a>
     </div>
@@ -199,15 +198,15 @@ window.SITE_CONFIG = {
     <h2>Najczęstsze pytania</h2>
   </div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Czy Signalix wymaga instalacji lub dekodera?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Nie. Podłączasz do telewizora, czekasz około 60 sekund i automatycznie skanuje dostępne kanały. Bez dekodera, bez technika, bez abonamentu. Zamówienia realizujemy w 24–48 godzin.</p></div></div>
+    <div class="faq-a"><p>Podłącz antenę do wejścia antenowego telewizora i uruchom automatyczne wyszukiwanie. Telewizor bez tunera DVB-T2 wymaga dekodera (brak w zestawie).</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Czy działa ze starszymi telewizorami?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Tak. Signalix™ łączy się z niemal każdym telewizorem — także ze starszymi modelami, które mają problem z nowoczesnym sygnałem cyfrowym.</p></div></div>
-  <div class="faq-item"><button class="faq-q" type="button"><span>Czy zadziała na wsi lub w górach?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Tak. Odbiornik jest zaprojektowany, by łapać sygnał nawet na wsi, na wybrzeżu, w górach lub na słabo pokrytych obszarach, z wyraźnym obrazem do 4K.</p></div></div>
+    <div class="faq-a"><p>Tylko jeśli mają tuner DVB-T2. Starsze telewizory wymagają dekodera DVB-T2, którego nie ma w zestawie. Abonament RTV obowiązuje zgodnie z przepisami.</p></div></div>
+  <div class="faq-item"><button class="faq-q" type="button"><span>Czy działa na wsi lub w górach?</span><span class="arrow">▾</span></button>
+    <div class="faq-a"><p>Zależy to od zasięgu naziemnej telewizji cyfrowej pod Twoim adresem. Tam, gdzie sygnał jest bardzo słaby lub go brak, antena wewnętrzna może nie wystarczyć.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Czy mogę zapłacić przy odbiorze?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Tak. Płacisz kurierowi, gdy produkt dotrze — bez płatności online. Przygotuj <strong>259,00 zł</strong>.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Co jeśli nie będę zadowolony?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Masz 30 dni satysfakcji lub zwrotu i 2 lata gwarancji na wady fabryczne. Obsługa klienta pomoże ze zwrotem. Potrzebujesz pomocy przed zamówieniem lub po nim? Skontaktuj się z nami w każdej chwili.</p></div></div>
+    <div class="faq-a"><p>Masz 30 dni satysfakcji lub zwrotu i 2 lata gwarancji na wady fabryczne. Obsługa klienta pomoże ze zwrotem. Potrzebujesz pomocy przed zamówieniem lub po nim? Skontaktuj się z nami w każdej chwili. Koszt odesłania pokrywa klient, z wyjątkiem produktu wadliwego lub błędnie wysłanego.</p></div></div>
 </section>
 
 <footer class="site-footer">

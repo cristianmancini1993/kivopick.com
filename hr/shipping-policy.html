@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'hr', COOKIE_TEXT: 'Koristimo tehničke kolačiće i kolačiće trećih strana.', COOKIE_ACCEPT: 'Prihvaćam', COOKIE_LEARN: 'Saznajte više' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/hr/">Početna</a></nav>
+<nav class="site-header__nav"><a href="/">Početna</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -38,9 +41,9 @@
 <h2>1. Rokovi isporuke</h2>
 <p>Isporuka se vrši unutar 24-48 radnih sati nakon telefonske potvrde narudžbe. Za manje otoke i udaljena područja dostava može potrajati 3-5 radnih dana.</p>
 <h2>2. Troškovi dostave</h2>
-<p>Dostava je potpuno besplatna za sve narudžbe, bilo gdje u naših 18 europskih zemalja, bez minimalne vrijednosti narudžbe.</p>
+<p>Dostava je potpuno besplatna za sve narudžbe, bez minimalne vrijednosti narudžbe.</p>
 <h2>3. Kuriri partneri</h2>
-<p>Radimo s najpouzdanijim europskim dostavljačima:</p>
+<p>Surađujemo sa sljedećim dostavnim službama:</p>
 <ul>
 <li>BRT (Bartolini)</li>
 <li>GLS</li>
@@ -62,12 +65,10 @@
 <li>možete odbiti dostavu i ne platiti ništa;</li>
 <li>ili ga možete prihvatiti uz rezervaciju pregleda na isporuci.</li>
 </ul>
-<p>Prijavite to u roku od 24 sata e-poštom na info@kivopick.com sa fotografijama oštećenog paketa.</p>
+<p>Javite nam što prije na <a href="mailto:info@kivopick.com">info@kivopick.com</a> s fotografijama oštećenog paketa (to ne utječe na vaša zakonska prava).</p>
 <h2>8. Nedostupne adrese</h2>
 <p>Ako kurir ne može dovršiti dostavu zbog netočne adrese ili odsutnosti primatelja, bit ćete kontaktirani radi promjene termina. Ako se preuzimanje ne dogovori u roku od 7 dana, paket se vraća pošiljatelju i narudžba se poništava.</p>
-<h2>9. Međunarodna otprema</h2>
-<p>Dostavljamo u 18 europskih zemalja: Italiju, Španjolsku, Francusku, Njemačku, Portugal, Grčku, Bugarsku, Rumunjsku, Češku, Poljsku, Estoniju, Latviju, Litvu, Hrvatsku, Mađarsku, Sloveniju, Slovačku i Ujedinjeno Kraljevstvo. Vremena i uvjeti mogu se malo razlikovati ovisno o zemlji odredišta.</p>
-<h2>10. Kontakt za podršku otpremi</h2>
+<h2>9. Kontakt za podršku otpremi</h2>
 <p>Za sva pitanja vezana uz otpremu: info@kivopick.com</p>
 </div>
 </main>

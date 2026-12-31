@@ -6,6 +6,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -13,7 +15,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>VANTERA™ — Desbrozadora a batería, kit completo</title>
-<meta name="description" content="VANTERA™: corta, recorta y da forma con 2 baterías, motor brushless y kit de cuchillas. 1,2 kg, pago contra reembolso, envío 24/48h.">
+<meta name="description" content="VANTERA™: corta, recorta y da forma con 2 baterías, motor brushless y kit de cuchillas, pago contra reembolso, envío 24/48h.">
 <meta name="contact" content="info@kivopick.com">
 <meta name="theme-color" content="#007e41">
 <link rel="canonical" href="https://kivopick.com/es/vantera/landing.html">
@@ -25,7 +27,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:type" content="product">
 <meta property="og:title" content="VANTERA™ — Kit completo por 74,00€">
-<meta property="og:description" content="300 m² de jardín con una sola carga. 2 baterías, motor brushless, pago contra reembolso.">
+<meta property="og:description" content="El jardín a punto sin gasolina. 2 baterías, motor brushless, pago contra reembolso.">
 <meta property="og:image" content="https://kivopick.com/assets/img/products/vantera/hero.webp">
 <meta property="og:url" content="https://kivopick.com/es/vantera/landing.html">
 <meta name="twitter:card" content="summary_large_image">
@@ -43,7 +45,7 @@
   "@type": "Product",
   "name": "VANTERA",
   "image": "https://kivopick.com/assets/img/products/vantera/hero.webp",
-  "description": "Desbrozadora a batería con motor brushless, 2 baterías y kit de cuchillas: hilo automático, disco de 40 dientes, disco de 3 dientes y cuchilla multifunción. Solo 1,2 kg.",
+  "description": "Desbrozadora a batería con motor brushless, 2 baterías y kit de cuchillas: hilo automático, disco de 40 dientes, disco de 3 dientes y cuchilla multifunción.",
   "brand": { "@type": "Brand", "name": "VANTERA" },
   "offers": {
     "@type": "Offer",
@@ -78,9 +80,9 @@ window.SITE_CONFIG = {
 </script>
 <script src="/assets/js/tracking.js" defer></script>
 <script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body class="vantera">
-<div class="announce-bar" role="status">HOY 50% DE DESCUENTO</div>
 
 <section class="trim-hero">
   <div class="trim-hero__wrap">
@@ -89,67 +91,49 @@ window.SITE_CONFIG = {
         ✅ Pago contra reembolso · Envío 24/48h
       </div>
       <h1>
-        300 m² de jardín con una sola carga.
+        El jardín a punto sin gasolina.
         <span class="trim-green-highlight">
           Adiós para siempre a la gasolina, la mezcla y los tirones.
         </span>
       </h1>
       <p class="trim-subtitle">
-        VANTERA™: Corta, recorta y da forma con precisión milimétrica. Olvida las molestias de las herramientas viejas: con solo <b>1,2 kg</b> y la potencia de <b>2 baterías de iones de litio de 48V</b>, cuidar el césped es rápido y ligero. Pura potencia, cero obstáculos.
+        VANTERA™: Corta, recorta y da forma. Olvida las molestias de las herramientas viejas: con la potencia de <b>2 baterías de iones de litio de 48V</b>, cuidar el césped es rápido y ligero. Pura potencia, cero obstáculos.
       </p>
       <div class="trim-hero__image mobile-only">
-        <img decoding="async" src="/assets/img/products/vantera/hero.webp" alt="VANTERA kit completo" width="1254" height="1254" fetchpriority="high">
+        <img decoding="async" src="/assets/img/products/vantera/hero.webp" alt="VANTERA trabajando en el jardín" width="1254" height="1254" fetchpriority="high">
       </div>
       <div class="c4x-price-box">
         <div class="c4x-price-top">
-          <div class="c4x-sale-badge">-50%</div>
           <div class="c4x-price-content">
             <div class="c4x-price-row">
               <span class="c4x-new-price">74,00€</span>
-              <span class="c4x-old-price">148,00€</span>
             </div>
           </div>
         </div>
-        <div class="c4x-stock-bar">
-          <div class="c4x-stock-bar-fill"></div>
-        </div>
-        <div class="c4x-stock-text">🔥 Solo quedan <strong>7 unidades</strong> a este precio</div>
       </div>
       <ul class="trim-benefits">
         <li>
           <span>🔋</span>
           <div>
-            <strong>2 baterías de regalo = trabajo continuo sin pausas.</strong>
-            Una en uso, la otra cargando. Nunca te quedas a mitad del jardín con la batería vacía.
-          </div>
+            <strong>2 baterías incluidas = trabajo continuo sin pausas.</strong> Mientras usas una batería, la otra puede cargarse.</div>
         </li>
         <li>
           <span>⚙️</span>
           <div>
-            <strong>Motor brushless 3500W — dura 3 veces más.</strong>
-            Ninguna pieza que se gaste, cero mantenimiento, cero mecánico. Enciende y funciona durante años.
-          </div>
+            <strong>Motor brushless.</strong> Sin escobillas que cambiar y sin mezcla que preparar.</div>
         </li>
         <li>
           <span>🪚</span>
           <div>
-            <strong>Cambio de cuchilla en 10 segundos, sin herramientas.</strong>
+            <strong>Cuchillas intercambiables.</strong>
             Hilo automático, disco 40 dientes, disco 3 dientes, cuchilla multifunción. Un kit para hierba, zarzas, arbustos y bordes.
-          </div>
-        </li>
-        <li>
-          <span>🔇</span>
-          <div>
-            <strong>Solo 70 dB de ruido.</strong>
-            La desbrozadora de gasolina hace 95–105 dB. Trabajas el sábado a las 8 sin despertar a los vecinos.
           </div>
         </li>
         <li>
           <span>💸</span>
           <div>
             <strong>Una recarga cuesta menos de 0,15€</strong>
-            Adiós a los bidones de gasolina mezclada con aceite. El ahorro del primer mes ya cubre parte del kit.
-          </div>
+            Adiós a los bidones de gasolina mezclada con aceite.</div>
         </li>
       </ul>
       <a href="#FORM" class="trim-cta">
@@ -162,14 +146,14 @@ window.SITE_CONFIG = {
       </div>
     </div>
     <div class="trim-hero__image desktop-only">
-      <img decoding="async" src="/assets/img/products/vantera/hero.webp" alt="VANTERA kit completo" width="1254" height="1254">
+      <img decoding="async" src="/assets/img/products/vantera/hero.webp" alt="VANTERA trabajando en el jardín" width="1254" height="1254">
     </div>
   </div>
 </section>
 
 <section class="c4x-trust-box">
   <div class="c4x-trust-header">
-    COMPRA SEGURA • ENVÍO EXPRESS • GARANTÍA COMPLETA
+    COMPRA SEGURA • ENVÍO EXPRESS • GARANTÍA 2 AÑOS
   </div>
   <div class="c4x-trust-list">
     <div class="c4x-trust-item">
@@ -189,45 +173,19 @@ window.SITE_CONFIG = {
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">🔒</div>
       <div class="c4x-trust-text">
-        <strong>Compra protegida</strong><br>
-        Tus datos personales están protegidos al 100%
+        <strong>Compra protegida</strong><br> Tus datos se tratan según la Política de privacidad
       </div>
     </div>
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">🛡️</div>
       <div class="c4x-trust-text">
         <strong>Garantía 2 años</strong><br>
-        Puedes devolverlo sin preocupaciones en 30 días
+        Puedes devolverlo en 30 días (envío de vuelta a cargo del cliente)
       </div>
     </div>
   </div>
 </section>
 
-<section class="c4x-order-stock-section">
-  <div class="c4x-stock-title">
-    Unidades aún disponibles
-  </div>
-  <div class="c4x-stock-wrap">
-    <div class="c4x-stock-bar-bg">
-      <div class="c4x-stock-bar-fill" style="width:40%;"></div>
-    </div>
-    <div class="c4x-stock-bar-label">
-        SOLO QUEDAN <span>7</span> UNIDADES
-      </div>
-  </div>
-  <div class="c4x-warning-box">
-    <div class="c4x-warning-title">¡Importante!</div>
-    <div class="c4x-warning-subtitle">
-      ¡El almacén se está vaciando rápido!
-    </div>
-    <div class="c4x-warning-text">
-      Ahora mismo muchos otros clientes tienen los ojos puestos en este producto: por eso las unidades disponibles bajan tan deprisa.
-    </div>
-    <div class="c4x-warning-text c4x-warning-text-last">
-      Compra ahora y asegúrate una de las últimas unidades al precio de hoy.
-    </div>
-  </div>
-</section>
 
 <section class="tx-form-section" id="FORM">
   <div class="tx-form-card">
@@ -268,10 +226,6 @@ window.SITE_CONFIG = {
       </h2>
     </div>
 
-    <div class="problem-image">
-      <img decoding="async" loading="lazy" src="/assets/img/products/vantera/problema.webp" alt="Herramientas de jardín baratas que no cumplen lo que prometen">
-    </div>
-
     <div class="problem-content">
       <p>
         Conoces la historia de memoria. Pides online una desbrozadora barata.
@@ -289,14 +243,6 @@ window.SITE_CONFIG = {
         te deja tirado justo cuando la necesitas, y cada arranque es una pelea
         con la cuerda.
       </p>
-
-      <div class="problem-truth">
-        <span>❌</span>
-        <p>
-          Aquí no tiene nada que ver la mala suerte.<br>
-          <strong>La verdad es que las herramientas de pocos euros nacen para volver a comprarse — no para durar años.</strong>
-        </p>
-      </div>
     </div>
 
     <div class="problem-cta"><a href="#FORM" class="t77bn-cta">Coge ya tu VANTERA ↓</a></div>
@@ -314,39 +260,29 @@ window.SITE_CONFIG = {
 
     <div class="t77bx-media">
       <div class="t77bx-frame">
-        <img decoding="async" loading="lazy" src="/assets/img/products/vantera/meccanismo.webp" alt="VANTERA y su motor sin escobillas">
+        <img decoding="async" loading="lazy" src="/assets/img/products/vantera/meccanismo.webp" alt="VANTERA: cabezal de corte">
         <span class="t77bx-chip">⚙️ Brushless</span>
       </div>
     </div>
 
     <div class="t77bx-body">
-      <p class="t77bx-lead">
-        Dentro de un motor tradicional hay escobillas de carbono, y ese material está hecho para desgastarse. Tras 18-24 meses de uso, la potencia baja. Sube la temperatura. Y tarde o temprano todo se para.
-      </p>
+      <p class="t77bx-lead">Dentro de un motor tradicional hay escobillas de carbono, que se desgastan con el uso.</p>
 
       <div class="t77bx-cards">
         <div class="t77bx-card t77bx-card--key">
           <div class="t77bx-ic">✅</div>
           <div class="t77bx-txt">
-            <strong>En el brushless las escobillas no existen.</strong>
-            Cero escobillas = cero fricción interna que se gasta = cero pérdida de potencia con el paso de las temporadas.
+            <strong>En el brushless las escobillas no existen.</strong> Sin escobillas no hay escobillas que revisar ni cambiar.
           </div>
         </div>
 
         <div class="t77bx-card">
           <div class="t77bx-ic">🔧</div>
           <div class="t77bx-txt">
-            <strong>Es exactamente el motor montado en VANTERA.</strong>
-            Por eso su vida útil va mucho más allá de la de los cortacéspedes baratos de siempre.
+            <strong>Es exactamente el motor montado en VANTERA.</strong> Se usa con un solo botón, sin mezcla y sin cuerda de arranque.
           </div>
         </div>
       </div>
-
-      <p class="t77bx-note">
-        Es el mismo razonamiento que separa un motor de gasolina de uno eléctrico de alto rendimiento: menos piezas que rozan, mejor rendimiento, más duración.
-      </p>
-
-      <div class="t77bx-final">Aquí no se trata de publicidad. <b>Habla la ingeniería.</b></div>
     </div>
 
     <div class="t77bx-cta"><a href="#FORM" class="t77bn-cta">Coge ya tu VANTERA ↓</a></div>
@@ -360,47 +296,37 @@ window.SITE_CONFIG = {
     <div class="t77bn-head">
       <div class="t77bn-label">✅ Las ventajas concretas</div>
       <h2>Esta es la desbrozadora que te aligera el fin de semana</h2>
-      <p>Paras menos, pones menos las manos, haces mucho menos ruido. Y el jardín vuelve a estar en orden en mucho menos tiempo.</p>
+      <p>Sin mezcla, sin tirones de cuerda y con menos ruido que un motor de gasolina.</p>
     </div>
 
     <div class="t77bn-rows">
 
       <div class="t77bn-row">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/vantera/benefit1.webp" alt="Césped listo en poco tiempo">
-        </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">⏱️</div>
           <h3>Se acabaron los fines de semana sacrificados en el jardín</h3>
           <p>Si la herramienta corre y no te obliga a parar sin cesar, cuidar el jardín deja de pesarte. Tienes 2 baterías y 4 cuchillas que se cambian al vuelo: pasas de un tipo de corte a otro sin parar a cargar ni a buscar otra herramienta.</p>
-          <div class="t77bn-hl">Un terreno de 300 m² listo en menos de una hora.</div>
           <p>Cómo usas las horas que te quedan, lo decides tú.</p>
         </div>
       </div>
 
       <div class="t77bn-row t77bn-row--rev">
         <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/vantera/benefit2.webp" alt="Desbrozadora que no pide mantenimiento">
+          <img decoding="async" loading="lazy" src="/assets/img/products/vantera/benefit2.webp" alt="Baterías y unidad motor VANTERA">
         </div>
         <div class="t77bn-c">
           <div class="t77bn-ic">🔧</div>
-          <h3>Tu última factura de reparación de una desbrozadora</h3>
-          <p>Dentro del brushless no hay nada que se desgaste. Y cada batería se cambia sola: no tienes que volver a comprar el kit entero.</p>
-          <div class="t77bn-hl">Piezas fáciles de encontrar. Gastos bajos. Menos quebraderos de cabeza.</div>
-          <p>Las cuchillas siguen la medida universal: las encuentras online o en la ferretería de debajo de casa. A los tres años de comprar este kit, el mantenimiento te habrá costado cero euros.</p>
+          <h3>Menos mantenimiento</h3>
+          <p>El motor brushless no tiene bujía, filtro de gasolina ni carburador. Cada batería se puede cambiar por separado.</p>
         </div>
       </div>
 
       <div class="t77bn-row">
-        <div class="t77bn-media">
-          <img decoding="async" loading="lazy" src="/assets/img/products/vantera/benefit3.webp" alt="Cortacésped de bajo ruido para el jardín">
-        </div>
         <div class="t77bn-c">
-          <div class="t77bn-ic">🔇</div>
-          <h3>Corta a la hora que quieras. Sin disculparte con los vecinos.</h3>
-          <p>Estamos en 70 dB, como dos personas discutiendo con ganas. Un modelo de gasolina en marcha va entre 95 y 105 dB: prácticamente un martillo neumático.</p>
-          <div class="t77bn-hl">Empiezas a las 8 del sábado y dejas dormir a todo el edificio.</div>
-          <p>VANTERA te deja perfilar junto a los parterres sin cascos antirruido y sin protestas de nadie. Cuidar el jardín vuelve a ser un placer.</p>
+          <div class="t77bn-ic">🔋</div>
+          <h3>Sin gasolina y sin humos</h3>
+<p>Funciona a batería: no hay mezcla que preparar, ni humo de escape, ni cuerda de arranque de la que tirar.</p>
+          <div class="t77bn-hl">Un botón y en marcha.</div>
         </div>
       </div>
 
@@ -424,7 +350,7 @@ window.SITE_CONFIG = {
   <div class="tx-cmp-header">
     <div class="tx-cmp-label">⚖️ La comparación</div>
     <h2>Gasolina o VANTERA: la diferencia se nota en el primer corte</h2>
-    <p>El mismo trabajo terminado. Mitad de esfuerzo, cero repostajes.</p>
+    <p>El mismo jardín, sin gasolina y sin repostajes.</p>
   </div>
   <div class="tx-cmp-table">
     <div class="tx-cmp-table-header">
@@ -440,13 +366,9 @@ window.SITE_CONFIG = {
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Peso</div>
       <div class="tx-cmp-no">Pesada al hombro, la espalda lo nota</div>
-      <div class="tx-cmp-yes">✅ 1,2 kg, con arnés incluido</div>
+      <div class="tx-cmp-yes">✅ Arnés incluido</div>
     </div>
-    <div class="tx-cmp-row">
-      <div class="tx-cmp-comp">Ruido</div>
-      <div class="tx-cmp-no">95–105 dB</div>
-      <div class="tx-cmp-yes">✅ 70 dB — trabajas el sábado a las 8</div>
-    </div>
+    
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Coste por uso</div>
       <div class="tx-cmp-no">Bidones de gasolina mezclada con aceite</div>
@@ -455,7 +377,7 @@ window.SITE_CONFIG = {
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Mantenimiento</div>
       <div class="tx-cmp-no">Bujía, filtro, carburador, mecánico</div>
-      <div class="tx-cmp-yes">✅ Motor brushless: ninguna pieza que se gaste</div>
+      <div class="tx-cmp-yes">✅ Motor brushless: sin bujía ni carburador</div>
     </div>
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Accesorios</div>
@@ -484,15 +406,15 @@ window.SITE_CONFIG = {
         <div>Componente</div>
         <div>Por qué importa</div>
       </div>
-      <div class="kit-row"><div class="kit-component">⚙️ Cuerpo principal motor brushless 48V</div><div class="kit-benefit">Motor sin mantenimiento que dura años — la pieza que lo cambia todo</div></div>
-      <div class="kit-row"><div class="kit-component">🔋 2 baterías 48V LiPo incluidas</div><div class="kit-benefit">Una trabaja, la otra carga — no paras nunca</div></div>
+      <div class="kit-row"><div class="kit-component">⚙️ Cuerpo principal motor brushless 48V</div><div class="kit-benefit">Motor brushless sin escobillas que cambiar</div></div>
+      <div class="kit-row"><div class="kit-component">🔋 2 baterías 48V incluidas</div><div class="kit-benefit">Una trabaja, la otra carga — no paras nunca</div></div>
       <div class="kit-row"><div class="kit-component">⚡ Cargador rápido 60–90 min</div><div class="kit-benefit">Cargas durante la comida y por la tarde ya estás listo</div></div>
       <div class="kit-row"><div class="kit-component">🌿 Cabezal de hilo automático</div><div class="kit-benefit">Para hierba alta y bordes precisos — hilo 1,6 mm recambio universal</div></div>
-      <div class="kit-row"><div class="kit-component">🪚 Disco metálico 40 dientes</div><div class="kit-benefit">Para arbustos, zarzas y vegetación dura — corta todo</div></div>
-      <div class="kit-row"><div class="kit-component">🔩 Disco 3 dientes de acero</div><div class="kit-benefit">Para tocones y raíces — la cuchilla de trabajo pesado</div></div>
+      <div class="kit-row"><div class="kit-component">🪚 Disco metálico 40 dientes</div><div class="kit-benefit">Para arbustos finos y maleza</div></div>
+      <div class="kit-row"><div class="kit-component">🔩 Disco 3 dientes de acero</div><div class="kit-benefit">Para hierbas densas y zarzas</div></div>
       <div class="kit-row"><div class="kit-component">✂️ Cuchilla multifunción</div><div class="kit-benefit">Para acabados precisos en céspedes compactos</div></div>
-      <div class="kit-row"><div class="kit-component">🎽 Arnés regulable + ruedas de apoyo</div><div class="kit-benefit">Reparte el peso — trabajas horas sin notar los brazos</div></div>
-      <div class="kit-row"><div class="kit-component">🧵 Hilo de recambio 5 colores</div><div class="kit-benefit">Compatible estándar universal — nunca te quedas sin él</div></div>
+      <div class="kit-row"><div class="kit-component">🎽 Arnés regulable + ruedas de apoyo</div><div class="kit-benefit">Ayuda a repartir el peso sobre los hombros</div></div>
+      <div class="kit-row"><div class="kit-component">🧵 Hilo de recambio</div><div class="kit-benefit">Compatible estándar universal — nunca te quedas sin él</div></div>
     </div>
   </div>
 </section>
@@ -508,15 +430,15 @@ window.SITE_CONFIG = {
     <div class="faq-list">
       <details class="faq-item" open>
         <summary><span>Ya he comprado desbrozadoras inalámbricas que me han decepcionado.</span><strong>+</strong></summary>
-        <div class="faq-answer">Lo sabemos. La mayoría usa motores con escobillas que se gastan a los 18 meses. VANTERA usa motor brushless sin escobillas: la vida útil es hasta 3 veces mayor. Es la diferencia entre un producto de usar y tirar y una herramienta hecha para durar.</div>
+        <div class="faq-answer">VANTERA lleva un motor brushless, sin escobillas de carbono que cambiar. Tienes 30 días para probarlo según las condiciones de devolución.</div>
       </details>
       <details class="faq-item">
         <summary><span>¿Será lo bastante potente para zarzas y vegetación dura?</span><strong>+</strong></summary>
-        <div class="faq-answer">El disco de 3 dientes de acero está pensado para trabajos más pesados como tocones, raíces y vegetación dura. A 48V con motor brushless, VANTERA ofrece un par adecuado para trabajos domésticos intensivos. No es un juguete.</div>
+        <div class="faq-answer">El disco de acero de 3 dientes está pensado para hierbas densas y zarzas. No lo uses en tocones, raíces ni madera.</div>
       </details>
       <details class="faq-item">
         <summary><span>¿Y si la batería se rompe a los 2 años?</span><strong>+</strong></summary>
-        <div class="faq-answer">Puedes sustituir solo la batería 48V, sin volver a comprar todo el kit. La unidad principal está diseñada para durar años: cambias solo lo que hace falta, cuando hace falta.</div>
+        <div class="faq-answer">Puedes cambiar solo la batería, sin volver a comprar todo el kit.</div>
       </details>
       <details class="faq-item">
         <summary><span>No me fío de pagar antes de ver el producto.</span><strong>+</strong></summary>
@@ -524,7 +446,7 @@ window.SITE_CONFIG = {
       </details>
       <details class="faq-item">
         <summary><span>¿Y si no estoy satisfecho?</span><strong>+</strong></summary>
-        <div class="faq-answer">Tienes 30 días para probarlo. Si por cualquier motivo no estás satisfecho, puedes pedir el reembolso según las condiciones de devolución. Cero riesgos por tu parte.</div>
+        <div class="faq-answer">Tienes 30 días para probarlo. Si por cualquier motivo no estás satisfecho, puedes pedir el reembolso según las condiciones de devolución. El envío de vuelta corre a cargo del cliente, salvo producto defectuoso o erróneo.</div>
       </details>
     </div>
     <div class="faq-trust-box">

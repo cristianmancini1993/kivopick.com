@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -54,6 +56,7 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 </script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
@@ -63,18 +66,17 @@ document.addEventListener('DOMContentLoaded', function () {
 <main class="policy-page">
 <div class="container policy-page__inner">
 <h1>Skontaktuj się z nami</h1>
-<p class="policy-page__updated">Potrzebujesz pomocy w związku z zamówieniem, wysyłką lub zwrotem pieniędzy? Napisz do nas – w dni powszednie odpowiadamy zazwyczaj w ciągu 1 godziny.</p>
+<p class="policy-page__updated">Potrzebujesz pomocy w sprawie zamówienia, wysyłki lub zwrotu pieniędzy? Napisz do nas e-mail.</p>
 <div class="contact-grid">
 <div class="contact-card">
 <div class="contact-card__icon">📧</div>
 <h3>E-mail</h3>
 <p>W razie jakichkolwiek pytań pisz na adres:</p>
 <p><a href="mailto:info@kivopick.com" style="font-size:1.125rem;font-weight:700;color:var(--color-primary)">info@kivopick.com</a></p>
-<p style="font-size:0.875rem">Odpowiadamy w ciągu 1 godziny w dni powszednie, w ciągu 24 godzin w weekendy.</p>
 </div>
 <div class="contact-card">
 <div class="contact-card__icon">🕒</div>
-<h3>Godziny otwarcia call center</h3>
+<h3>Godziny obsługi klienta</h3>
 <p style="margin-bottom:0.25rem">Poniedziałek – piątek: 09:00 – 19:00 CET</p>
 <p style="margin-bottom:0.25rem">Sobota: 09:00 – 13:00 CET</p>
 <p>Niedziela: nieczynne</p>
@@ -84,12 +86,6 @@ document.addEventListener('DOMContentLoaded', function () {
 <h3>Siedziba</h3>
 <p>CAPITALADV S.R.L.</p>
 <p>Corso Buenos Aires 64, 20124 Milano, Italia</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">💬</div>
-<h3>Często zadawane pytania</h3>
-<p>Zanim się skontaktujesz, przejrzyj często zadawane pytania – być może znajdziesz natychmiastową odpowiedź:</p>
-<p><a href="/pl/hypertrimmer/landing.html#faq" style="color:var(--color-primary);text-decoration:underline">Go to FAQ →</a></p>
 </div>
 </div>
 <form class="contact-form" id="contact-form" novalidate="">
@@ -116,7 +112,7 @@ document.addEventListener('DOMContentLoaded', function () {
 <textarea id="c-message" name="message" required=""></textarea>
 </div>
 <button class="cta-button" type="submit">Wyślij wiadomość</button>
-<p style="text-align:center;margin-top:1rem;font-size:0.875rem;color:var(--color-text-muted)">🔒 We handle your data according to our <a href="/pl/privacy-policy.html" style="color:var(--color-primary)">Privacy Policy</a></p>
+<p style="text-align:center;margin-top:1rem;font-size:0.875rem;color:var(--color-text-muted)">🔒 Przetwarzamy Twoje dane zgodnie z naszą <a href="/pl/privacy-policy.html" style="color:var(--color-primary)">Privacy Policy</a></p>
 </form>
 </div>
 </main>

@@ -6,6 +6,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -216,6 +218,7 @@ window.addEventListener('load', function () {
   if (window.trackPurchase) window.trackPurchase(69.99, 'EUR');
 });
 </script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 
@@ -235,7 +238,6 @@ window.addEventListener('load', function () {
   <p class="ty-subhead">Odlično — vaša narudžba se obrađuje. Ostaje još samo <strong>zadnji korak</strong> za dovršetak i slanje pošiljke.</p>
 
   <figure class="ty-hero">
-    <img src="/assets/img/site/thank_you_draftin.png" alt="Tim kivopick na poslu: call centar i logistika pouzećem" width="2848" height="1331" loading="lazy" decoding="async">
   </figure>
 
   <section class="ty-action">

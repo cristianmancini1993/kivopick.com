@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'es', COOKIE_TEXT: 'Usamos cookies técnicas y de terceros.', COOKIE_ACCEPT: 'Aceptar', COOKIE_LEARN: 'Más información' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/es/">Inicio</a></nav>
+<nav class="site-header__nav"><a href="/">Inicio</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -43,17 +46,10 @@
 <li>Número de pedido (lo encontrarás en la confirmación)</li>
 <li>Producto a devolver</li>
 <li>Motivo de la devolución (opcional pero útil para mejorar nuestro servicio)</li>
-<li>IBAN para el reembolso</li>
 </ul>
 <p>Le enviaremos las instrucciones detalladas de devolución dentro de las 24 horas.</p>
 <h2>3. Estado del producto</h2>
-<p>El producto deberá ser devuelto:</p>
-<ul>
-<li>en su embalaje original</li>
-<li>completo con todos los accesorios (baterías, cargador, manual, etc.)</li>
-<li>en condiciones intactas</li>
-</ul>
-<p>Se aceptan las señales normales de inspección: el derecho de desistimiento le permite "examinar" el artículo como lo haría en una tienda física.</p>
+<p>Puedes examinar y probar el producto como lo harías en una tienda. Solo respondes de la disminución de valor causada por una manipulación distinta de la necesaria para comprobar su naturaleza, características y funcionamiento. Si es posible, devuélvelo con todos los accesorios y en su embalaje original: no es una condición para desistir.</p>
 <h2>4. Gastos de envío de devolución</h2>
 <p>El costo de envío de devolución corre a cargo del cliente, excepto en los siguientes casos donde CAPITALADV S.R.L. también cubre los costos de envío de devolución:</p>
 <ul>
@@ -62,7 +58,7 @@
 <li>Producto dañado durante el transporte.</li>
 </ul>
 <h2>5. Cronograma de reembolso</h2>
-<p>El reembolso se realiza dentro de los 14 días siguientes a la recepción del producto devuelto, mediante transferencia bancaria al IBAN facilitado por el cliente. El reembolso cubre el importe total pagado, excluyendo los gastos de envío de devolución a cargo del cliente.</p>
+<p>Reembolsamos todos los importes pagados en un plazo de 14 días desde que se nos informa del desistimiento; podemos retener el reembolso hasta recibir el producto o la prueba de su envío, lo que ocurra antes. Devuelve el producto en un plazo de 14 días desde tu comunicación. Como el pago se hace en efectivo contra reembolso, el importe se devuelve por transferencia bancaria: te pediremos el IBAN para efectuarla (no es necesario para iniciar la devolución). Los gastos de devolución a tu cargo no se reembolsan.</p>
 <h2>6. Producto defectuoso</h2>
 <p>En caso de un producto defectuoso o no conforme, usted tiene derecho, a su elección, a:</p>
 <ul>
@@ -70,17 +66,15 @@
 <li>Reembolso total del importe pagado</li>
 </ul>
 <p>La garantía legal de conformidad cubre los productos durante 24 meses desde la entrega, según lo establecido en los artículos 128-135 del Código del Consumo italiano.</p>
-<h2>7. Artículos no elegibles para devolución</h2>
-<p>Por ley, ciertos productos no están cubiertos por el derecho de desistimiento (por ejemplo, artículos personalizados, sellados por razones de higiene una vez abiertos, software/contenido digital sin sellar). Estos casos no se aplican a la mayoría de nuestros productos, pero se marcarán explícitamente en la página del producto, si corresponde.</p>
-<h2>8. Procedimiento simplificado</h2>
+<h2>7. Procedimiento simplificado</h2>
 <ol style="list-style:decimal;padding-left:1.25rem">
 <li>Envíe un correo electrónico a info@kivopick.com dentro de los 30 días</li>
 <li>Recibir instrucciones de devolución</li>
 <li>Enviar el producto a nuestro almacén.</li>
-<li>Recibimos el paquete y verificamos su estado.</li>
-<li>Procesamos el reembolso en un plazo de 14 días.</li>
+<li>Recibimos el paquete</li>
+<li>Te reembolsamos en los plazos indicados en el apartado 5</li>
 </ol>
-<h2>9. Contacto para reembolsos y devoluciones</h2>
+<h2>8. Contacto para reembolsos y devoluciones</h2>
 <p>Para cualquier información sobre reembolsos y devoluciones: info@kivopick.com</p>
 </div>
 </main>

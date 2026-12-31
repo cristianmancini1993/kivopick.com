@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -14,7 +16,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>O nás | kivopick.com</title>
-<meta content="kivopick.com je značka CAPITALADV S.R.L.: ručně vybíráme užitečné produkty pro každodenní život, odesíláme 24–48 hodin s dobírkou do 18 evropských zemí." name="description"/>
+<meta content="kivopick.com je značka CAPITALADV S.R.L.: ručně vybíráme užitečné produkty pro každodenní život, odesíláme 24–48 hodin s dobírkou." name="description"/>
 <meta content="info@kivopick.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -24,6 +26,7 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'cz', COOKIE_TEXT: 'Používáme technické soubory cookie a soubory cookie třetích stran.', COOKIE_ACCEPT: 'Přijmout', COOKIE_LEARN: 'Více informací' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
@@ -35,28 +38,20 @@
 <h1>O nás</h1>
 <p class="policy-page__updated">kivopick.com je značka CAPITALADV S.R.L. — společnosti se sídlem v Milano (Itálie), která přináší pečlivě vybrané užitečné produkty až k vám domů.</p>
 <h2>Náš příběh</h2>
-<p>CAPITALADV S.R.L. sídlí v Corso Buenos Aires 64, 20124 Milano, Italia, s jednou jednoduchou myšlenkou: zpřístupnit praktické, vysoce kvalitní produkty pro dům, zahradu a každodenní život každému – bez procházení masivních tržišť a bez nucení zákazníků platit dříve, než uvidí, co kupují.</p>
-<p>Tak se zrodil <a href="/">kivopick.com</a>: kurátorská ukázka položek, které sami testujeme, než je zařadíme. Žádné zbytečné vychytávky, žádné produkty vybrané pouze pro marži – každá položka na kivopick.com řeší skutečný problém.</p>
+<p><strong>CAPITALADV S.R.L.</strong> sídlí v Miláně v Itálii (Corso Buenos Aires 64) a má jednoduchou myšlenku: nabízet praktické výrobky pro domácnost, zahradu a každodenní život s platbou na dobírku.</p>
 <h2>Co děláme</h2>
 <ul>
-<li>Vyrábíme praktické produkty pro dům a zahradu, které pocházejí přímo od certifikovaných evropských dodavatelů.</li>
-<li>Každou položku před uvedením na trh testujeme: pokud nás nepřesvědčí, neprodáme ji.</li>
-<li>Zasíláme do 24-48 hodin do 18 evropských zemí těmi nejspolehlivějšími kurýry.</li>
+<li><strong>Odesíláme</strong> do 24-48 hodin.</li>
 <li>Garantujeme dobírku: kurýrovi zaplatíte pouze v hotovosti, jakmile je balíček ve vašich rukou.</li>
-<li>Našim zákazníkům poskytujeme podporu prostřednictvím call centra v rodném jazyce, 6 dní v týdnu.</li>
+<li><strong>Pomáháme</strong> zákazníkům e-mailem a každou objednávku potvrzujeme telefonicky.</li>
 </ul>
 <h2>Naše hodnoty</h2>
 <ul>
 <li>Naprostá transparentnost — Žádné skryté náklady, žádná překvapení. Cena, kterou vidíte, je cena, kterou zaplatíte, včetně dopravy vždy.</li>
-<li>Na prvním místě zákazník – Pokud nejste spokojeni, máte 30 dní na vrácení produktu a vrácení peněz. Žádné otázky, žádné čekání.</li>
-<li>Kvalita před cenou — Spolupracujeme s certifikovanými evropskými dodavateli. Naše výrobky splňují bezpečnostní a ekologické předpisy EU.</li>
-<li>Místní servis — Naše týmy zákaznických služeb mluví vaším jazykem a ve všední dny reagují do 1 hodiny.</li>
+<li>Na prvním místě zákazník – Pokud nejste spokojeni, máte 30 dní na vrácení produktu a vrácení peněz. Náklady na vrácení hradí zákazník, s výjimkou vadného, poškozeného nebo chybně zaslaného zboží.</li>
 </ul>
 <h2>Podle čísel</h2>
 <ul>
-<li>Více než 3 842 ověřených zákaznických recenzí</li>
-<li>Průměrné hodnocení 4,8 / 5</li>
-<li>18 evropských zemí obsluhovalo s doručením 24–48 hodin</li>
 <li>Garance vrácení peněz do 30 dnů (nad 14 dnů vyžadovaných právem EU)</li>
 <li>Zákonná záruka 24 měsíců na každý produkt</li>
 </ul>

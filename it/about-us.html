@@ -6,6 +6,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -13,7 +15,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chi siamo | kivopick.com</title>
-<meta name="description" content="kivopick.com è il marchio di CAPITALADV S.R.L.: selezioniamo prodotti pratici per la vita quotidiana, spediti in 24/48h con pagamento alla consegna in tutta Europa.">
+<meta name="description" content="kivopick.com è il marchio di CAPITALADV S.R.L.: prodotti pratici per la vita quotidiana, spediti in 24/48h con pagamento alla consegna.">
 <meta name="contact" content="info@kivopick.com">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap">
@@ -23,6 +25,7 @@
 <link rel="stylesheet" href="/assets/css/home.css">
 <script>window.SITE_CONFIG = { GEO: 'it', COOKIE_TEXT: 'Usiamo cookie tecnici e di terze parti.', COOKIE_ACCEPT: 'Accetta', COOKIE_LEARN: 'Scopri di più' };</script>
 <script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 
@@ -38,31 +41,23 @@
     <p class="policy-page__updated">kivopick.com è il marchio di CAPITALADV S.R.L. — un'azienda con sede a Milano (Italia) che porta in casa tua prodotti utili e di qualità.</p>
 
     <h2>La nostra storia</h2>
-    <p><strong>CAPITALADV S.R.L.</strong> ha sede a Corso Buenos Aires 64, 20124 Milano, Italia, con un'idea semplice: rendere accessibili a tutti prodotti pratici e di qualità per la casa, il giardino e la vita quotidiana, senza passare attraverso i grandi marketplace e senza obbligare i clienti a pagare in anticipo prima di vedere il prodotto.</p>
-    <p>Da qui è nato <strong><a href="/">kivopick.com</a></strong>: una vetrina selezionata di articoli che testiamo personalmente prima di metterli in catalogo. Niente gadget inutili, niente prodotti scelti solo per il margine: ogni articolo che trovi su kivopick.com risolve un problema concreto.</p>
+    <p><strong>CAPITALADV S.R.L.</strong> ha sede a Corso Buenos Aires 64, 20124 Milano, Italia, con un'idea semplice: offrire prodotti pratici per la casa, il giardino e la vita quotidiana, con pagamento alla consegna.</p>
 
     <h2>Cosa facciamo</h2>
     <ul>
-      <li><strong>Selezioniamo</strong> prodotti pratici per casa e giardino direttamente da fornitori certificati europei.</li>
-      <li><strong>Testiamo</strong> ogni articolo prima di pubblicarlo: se non ci convince, non lo vendiamo.</li>
-      <li><strong>Spediamo</strong> in 24-48 ore in tutta Italia (e nei principali paesi UE) con i corrieri più affidabili.</li>
+      <li><strong>Spediamo</strong> in 24-48 ore.</li>
       <li><strong>Garantiamo</strong> il pagamento alla consegna: paghi in contanti al corriere solo dopo aver ricevuto il pacco.</li>
-      <li><strong>Assistiamo</strong> i clienti con un call center italiano, 6 giorni su 7.</li>
+      <li><strong>Assistiamo</strong> i clienti per email e confermiamo ogni ordine per telefono.</li>
     </ul>
 
     <h2>I nostri valori</h2>
     <ul>
       <li><strong>Trasparenza totale</strong> — Niente costi nascosti, niente sorprese. Il prezzo che vedi è il prezzo che paghi, senza spese di spedizione.</li>
-      <li><strong>Cliente al centro</strong> — Se non sei soddisfatto, hai 30 giorni per restituire il prodotto e ricevere il rimborso completo. Senza domande, senza attese.</li>
-      <li><strong>Qualità prima del prezzo</strong> — Lavoriamo con fornitori europei certificati. I nostri prodotti rispettano le normative UE su sicurezza e ambiente.</li>
-      <li><strong>Servizio italiano</strong> — Gli operatori parlano italiano e rispondono entro 1 ora nei giorni feriali.</li>
+      <li><strong>Cliente al centro</strong> — Se non sei soddisfatto, hai 30 giorni per restituire il prodotto e ricevere il rimborso completo. Il costo della spedizione di ritorno è a carico del cliente, salvo prodotto difettoso, danneggiato o errato.</li>
     </ul>
 
     <h2>Numeri e fiducia</h2>
     <ul>
-      <li><strong>Oltre 3.842</strong> recensioni verificate</li>
-      <li><strong>4,8 / 5</strong> di valutazione media</li>
-      <li><strong>18 paesi europei</strong> serviti con consegna 24-48h</li>
       <li><strong>30 giorni</strong> di rimborso garantito (oltre i 14 giorni richiesti dalla legge)</li>
       <li><strong>24 mesi</strong> di garanzia legale di conformità su ogni prodotto</li>
     </ul>

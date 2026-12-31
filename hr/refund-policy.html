@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'hr', COOKIE_TEXT: 'Koristimo tehničke kolačiće i kolačiće trećih strana.', COOKIE_ACCEPT: 'Prihvaćam', COOKIE_LEARN: 'Saznajte više' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/hr/">Početna</a></nav>
+<nav class="site-header__nav"><a href="/">Početna</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -43,17 +46,10 @@
 <li>Broj narudžbe (naći ćete ga u potvrdi)</li>
 <li>Proizvod za povrat</li>
 <li>Razlog povrata (neobavezno, ali korisno za poboljšanje naše usluge)</li>
-<li>IBAN za povrat novca</li>
 </ul>
 <p>Poslat ćemo vam detaljne upute za povrat u roku od 24 sata.</p>
 <h2>3. Stanje proizvoda</h2>
-<p>Proizvod je potrebno vratiti:</p>
-<ul>
-<li>u originalnom pakiranju</li>
-<li>komplet sa svom dodatnom opremom (baterije, punjač, ​​priručnik itd.)</li>
-<li>u neoštećenom stanju</li>
-</ul>
-<p>Prihvaćaju se normalni znakovi inspekcije: pravo na povlačenje omogućuje vam da "pregledate" artikl kao što biste to učinili u fizičkoj trgovini.</p>
+<p>Proizvod možete pregledati i isprobati kao u trgovini. Odgovarate samo za umanjenje vrijednosti nastalo rukovanjem koje nadilazi ono potrebno za utvrđivanje prirode, obilježja i funkcionalnosti. Ako je moguće, vratite ga sa svim dodacima i u originalnoj ambalaži: to nije uvjet za raskid.</p>
 <h2>4. Troškovi povratne dostave</h2>
 <p>Troškove povratne dostave snosi kupac, osim u sljedećim slučajevima gdje CAPITALADV S.R.L. također pokriva troškove povratne dostave:</p>
 <ul>
@@ -62,7 +58,7 @@
 <li>Proizvod oštećen tijekom transporta</li>
 </ul>
 <h2>5. Vremenski okvir povrata</h2>
-<p>Povrat novca se vrši u roku od 14 dana od primitka vraćenog proizvoda, bankovnom doznakom na IBAN koji je dostavio kupac. Povrat novca pokriva puni plaćeni iznos, isključujući sve troškove povratne dostave koje snosi kupac.</p>
+<p>Sve primljene uplate vraćamo u roku od 14 dana od dana kada smo obaviješteni o raskidu; povrat možemo zadržati dok ne primimo proizvod ili dokaz da ste ga poslali, ovisno o tome što nastupi ranije. Proizvod pošaljite u roku od 14 dana od obavijesti. Budući da se plaća gotovinom pri preuzimanju, povrat se vrši bankovnim prijenosom: zatražit ćemo IBAN kako bismo ga izvršili (nije potreban za pokretanje povrata). Troškovi povrata koje snosite ne nadoknađuju se.</p>
 <h2>6. Neispravan proizvod</h2>
 <p>U slučaju neispravnog ili nesukladnog proizvoda, imate pravo — po vlastitom izboru — na:</p>
 <ul>
@@ -70,17 +66,15 @@
 <li>Potpuni povrat uplaćenog iznosa</li>
 </ul>
 <p>Zakonsko jamstvo sukladnosti pokriva proizvode 24 mjeseca od isporuke, kako je navedeno u člancima 128-135 Talijanskog zakona o potrošačima.</p>
-<h2>7. Artikli koji nisu podobni za povrat</h2>
-<p>Prema zakonu, određeni proizvodi nisu obuhvaćeni pravom na povlačenje (npr. personalizirani predmeti, zapečaćeni iz higijenskih razloga nakon otvaranja, softver/digitalni sadržaj bez pečata). Ovi se slučajevi ne odnose na većinu naših proizvoda, ali bit će izričito označeni na stranici proizvoda ako su relevantni.</p>
-<h2>8. Pojednostavljeni postupak</h2>
+<h2>7. Pojednostavljeni postupak</h2>
 <ol style="list-style:decimal;padding-left:1.25rem">
 <li>Pošaljite e-poruku na info@kivopick.com u roku od 30 dana</li>
 <li>Primite upute za povrat</li>
 <li>Pošaljite proizvod u naše skladište</li>
-<li>Primamo paket i provjeravamo njegovo stanje</li>
-<li>Povrat novca obrađujemo u roku od 14 dana</li>
+<li>Primamo paket</li>
+<li>Novac vraćamo u rokovima iz točke 5</li>
 </ol>
-<h2>9. Kontakt za povrat novca i povrat</h2>
+<h2>8. Kontakt za povrat novca i povrat</h2>
 <p>Za sve informacije o povratu novca i povratu: info@kivopick.com</p>
 </div>
 </main>

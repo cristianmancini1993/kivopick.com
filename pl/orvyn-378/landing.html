@@ -6,14 +6,16 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Orvyn™ — Kompletny smartwatch, 35 dni baterii, 100+ sportów</title>
-<meta name="description" content="Orvyn™: kompletny smartwatch z baterią do 35 dni, ponad 100 trybami sportowymi, monitoringiem zdrowia i powiadomieniami. Pełny zestaw w cenie, płatność przy odbiorze.">
+<title>Orvyn™ — Kompletny smartwatch, 100+ sportów</title>
+<meta name="description" content="Orvyn™: kompletny smartwatch z ponad 100 trybami sportowymi, monitoringiem zdrowia i powiadomieniami. Pełny zestaw w cenie, płatność przy odbiorze.">
 <meta name="contact" content="info@kivopick.com">
 <meta name="theme-color" content="#14181f">
 <link rel="canonical" href="https://kivopick.com/pl/orvyn-378/landing.html">
@@ -31,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/glacierair-landing.css">
-<link as="image" fetchpriority="high" href="/assets/img/products/orvyn/hero.png?v=2" rel="preload">
+<link as="image" fetchpriority="high" href="/assets/img/products/orvyn/desc-3.png" rel="preload">
 <script>
 window.SITE_CONFIG = {
   GEO: 'pl',
@@ -49,6 +51,7 @@ window.SITE_CONFIG = {
 </script>
 <script src="/assets/js/tracking.js" defer></script>
 <script src="/assets/js/form-handler.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 
@@ -58,11 +61,10 @@ window.SITE_CONFIG = {
 
 <section class="hero wrap">
   <div class="hero-copy">
-    <span class="gift-strip">🎁 GRATIS: DODATKOWY PASEK + ŁADOWARKA MAGNETYCZNA</span>
     <h1>Nie kupuj opaski, pulsometru i zegarka sportowego.<br>Wystarczy jeden: <span class="hl">Orvyn™</span></h1>
-    <p class="lead">Do <strong>35 dni baterii</strong>, <strong>ponad 100 trybów sportowych</strong>, połączenia, powiadomienia i monitoring zdrowia 24/7 — wszystko na nadgarstku. Kompatybilny z Apple, Samsung, Xiaomi i innymi. Elegancki, wodoszczelny i gotowy do użycia, z pełnym zestawem w cenie.</p>
+    <p class="lead"><strong>Ponad 100 trybów sportowych</strong>, połączenia, powiadomienia i monitoring zdrowia 24/7 — wszystko na nadgarstku. Kompatybilny ze smartfonami z systemami Android i iOS. Elegancki, wodoszczelny i gotowy do użycia, z pełnym zestawem w cenie.</p>
     <div class="hero-image hero-image-mobile-only">
-      <img decoding="async" src="/assets/img/products/orvyn/hero.png?v=2" alt="Orvyn kompletny smartwatch" width="560" height="560" loading="eager" fetchpriority="high">
+      <img decoding="async" src="/assets/img/products/orvyn/desc-3.png" alt="Orvyn kompletny smartwatch" width="560" height="560" loading="eager" fetchpriority="high">
     </div>
     <div class="price-block">
       <span class="now">279,00 zł</span>
@@ -71,7 +73,7 @@ window.SITE_CONFIG = {
     <p class="form-note">🔒 Zero zaliczki · Bez karty · Płacisz dopiero przy odbiorze</p>
   </div>
   <div class="hero-image hero-image-desktop-only">
-    <img decoding="async" src="/assets/img/products/orvyn/hero.png?v=2" alt="Orvyn kompletny smartwatch" width="560" height="560" loading="eager" fetchpriority="high">
+    <img decoding="async" src="/assets/img/products/orvyn/desc-3.png" alt="Orvyn kompletny smartwatch" width="560" height="560" loading="eager" fetchpriority="high">
   </div>
 </section>
 
@@ -122,12 +124,11 @@ window.SITE_CONFIG = {
 
 <section class="why-block wrap">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/orvyn/desc-1.png?v=2" alt="Orvyn zawsze połączony na nadgarstku" loading="lazy"></div>
     <div>
       <div class="num-eyebrow">01 — Zawsze połączony</div>
       <h3>Połączenia, wiadomości i powiadomienia — wszystko z nadgarstka</h3>
       <div class="tag-row"><span class="tag">Połączenia</span><span class="tag">Wiadomości</span><span class="tag">Powiadomienia</span><span class="tag">Bluetooth 5.2</span></div>
-      <p>Odbieraj połączenia, odpowiadaj na wiadomości i alerty z ulubionych aplikacji — bez wyciągania telefonu. Kompatybilny z <strong>iOS i Android</strong> (Apple, Samsung, Xiaomi i inne). <strong>Nie potrzebujesz niczego więcej na nadgarstku.</strong></p>
+      <p>Odbieraj połączenia i czytaj wiadomości oraz powiadomienia z ulubionych aplikacji na nadgarstku. Kompatybilny z <strong>iOS i Android</strong>; funkcje mogą zależeć od telefonu.</p>
       <p class="italic">Zostań w kontakcie z biura na siłownię — jeden zegarek, zawsze włączony.</p>
     </div>
   </div>
@@ -140,7 +141,7 @@ window.SITE_CONFIG = {
       <div class="num-eyebrow">02 — Zdrowie pod kontrolą od pierwszego dnia</div>
       <h3>Serce, sen, tlen i stres — monitorowane 24/7</h3>
       <div class="tag-row"><span class="tag">Tętno</span><span class="tag">SpO₂</span><span class="tag">Sen</span><span class="tag">Stres</span></div>
-      <p>Mierz tętno, ciśnienie, saturację i jakość snu przez całą dobę, z inteligentnymi alertami, gdy coś wygląda niepokojąco. <strong>Orvyn™ pilnuje Twojego zdrowia — nawet gdy odpoczywasz.</strong></p>
+      <p>Rejestruj tętno, saturację i sen w dzień i w nocy. <strong>Orvyn™ nie jest wyrobem medycznym: odczyty mają charakter orientacyjny.</strong></p>
       <p class="italic">Koniec z zgadywaniem, jak spałeś lub trenowałeś — jasne dane od pierwszego dnia.</p>
     </div>
   </div>
@@ -151,9 +152,9 @@ window.SITE_CONFIG = {
     <div class="why-img"><img decoding="async" src="/assets/img/products/orvyn/desc-3.png?v=2" alt="Orvyn wodoszczelny smartwatch pod bieżącą wodą" loading="lazy"></div>
     <div>
       <div class="num-eyebrow">03 — Elegancki, sportowy, prawdziwa bateria</div>
-      <h3>Do 35 dni pracy — z biura na basen</h3>
-      <div class="tag-row"><span class="tag">35 dni</span><span class="tag">5ATM</span><span class="tag">44 g</span></div>
-      <p>Obudowa ze stali nierdzewnej, szkło odporne na zarysowania i wodoszczelność do <strong>50 metrów</strong>. Wbudowane GPS i <strong>ponad 100 trybów sportowych</strong> do biegania, kolarstwa, pływania, jogi i więcej. <strong>Do 35 dni na jednym ładowaniu.</strong></p>
+      <h3>Z biura na basen</h3>
+      <div class="tag-row"><span class="tag">5ATM</span><span class="tag">44 g</span></div>
+      <p>Obudowa ze stali nierdzewnej, szkło odporne na zarysowania i wodoszczelność do <strong>50 metrów</strong>. Wbudowane GPS i <strong>ponad 100 trybów sportowych</strong> do biegania, kolarstwa, pływania, jogi i więcej.</p>
       <p class="italic">Waży tylko 44 g — zapominasz, że go nosisz, aż go potrzebujesz.</p>
     </div>
   </div>
@@ -164,12 +165,10 @@ window.SITE_CONFIG = {
   <h2>Osobne gadżety vs Orvyn™</h2>
   <table>
     <tr><th></th><th>3 osobne urządzenia</th><th class="highlight">Orvyn™</th></tr>
-    <tr><td>Koszt</td><td>≈ 930,00 zł</td><td class="win">279,00 zł jednorazowo</td></tr>
     <tr><td>Połączenia + zdrowie + sport</td><td>Tak, ale 3 urządzenia</td><td class="win">Wszystko w jednym</td></tr>
-    <tr><td>Bateria</td><td>Ładowanie codziennie</td><td class="win">Do 35 dni</td></tr>
     <tr><td>Wodoszczelność</td><td>Różna</td><td class="win">50 metrów (5ATM)</td></tr>
     <tr><td>Zestaw akcesoriów</td><td>Często osobno</td><td class="win">Pasek + ładowarka w zestawie</td></tr>
-    <tr><td>Gwarancja</td><td>Różna</td><td class="win">2 lata + zwrot 30 dni</td></tr>
+    <tr><td>Gwarancja</td><td>Różna</td><td class="win">2 lata + zwrot 30 dni (koszt odesłania pokrywa klient)</td></tr>
   </table>
 </section>
 
@@ -181,7 +180,6 @@ window.SITE_CONFIG = {
     <h2>📦 Kompletny zestaw Orvyn™</h2>
   </div>
   <div class="kit-box">
-    <img decoding="async" src="/assets/img/products/orvyn/kit.png?v=2" alt="Kompletny zestaw Orvyn smartwatch" loading="lazy">
     <div class="kit-content">
       <div class="price-block" style="margin-bottom:16px;">
         <span class="now">279,00 zł</span>
@@ -193,7 +191,7 @@ window.SITE_CONFIG = {
         <li>1× Instrukcja + szybki przewodnik</li>
         <li>Gwarancja 2 lata + wsparcie po polsku</li>
         <li>Darmowa dostawa 24/48 h w całej Polsce</li>
-        <li>Zwrot 30 dni, pełny zwrot pieniędzy</li>
+        <li>Zwrot 30 dni, pełny zwrot pieniędzy (koszt odesłania pokrywa klient)</li>
         <li>Płatność przy odbiorze — płacisz, gdy przyjdzie</li>
       </ul>
       <a href="#order-form" class="cta-btn">TAK, CHCĘ Orvyn™ →</a>
@@ -206,15 +204,15 @@ window.SITE_CONFIG = {
     <h2>Najczęstsze pytania</h2>
   </div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Czy mogę zapłacić przy odbiorze paczki?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Tak. Płacisz gotówką kurierowi przy dostawie, bez danych karty. Tracking SMS i e-mail w ciągu 24–48 godzin.</p></div></div>
+    <div class="faq-a"><p>Tak. Płacisz gotówką kurierowi przy dostawie, bez danych karty. Tracking SMS w ciągu 24–48 godzin.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Czy potrzebuję technika do konfiguracji?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Nie: otwierasz pudełko, ładujesz zegarek i parujesz go z telefonem przez Bluetooth. Jesteś gotowy w około 60 sekund. Pełny zestaw w cenie.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Czy jest kompatybilny z moim smartfonem?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Tak. Orvyn™ działa z iOS i Android (Bluetooth 5.2) — Apple, Samsung, Xiaomi i inne. Funkcje połączeń i powiadomień mogą zależeć od modelu i kraju.</p></div></div>
+    <div class="faq-a"><p>Tak. Orvyn™ działa z iOS i Android (Bluetooth 5.2). Funkcje połączeń i powiadomień mogą zależeć od modelu i kraju.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Czy nadaje się dla początkujących?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Tak. Menu jest proste, tryby sportowe uruchamiasz jednym tapnięciem, a monitoring zdrowia działa automatycznie w tle.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Czy mogę zwrócić, jeśli nie spełni oczekiwań?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Masz 30 dni na zwrot z pełnym zwrotem pieniędzy, plus 2 lata gwarancji i wsparcie klienta.</p></div></div>
+    <div class="faq-a"><p>Masz 30 dni na zwrot z pełnym zwrotem pieniędzy, plus 2 lata gwarancji i wsparcie klienta. Koszt odesłania pokrywa klient, z wyjątkiem produktu wadliwego lub błędnie wysłanego.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Ile kosztuje dostawa i ile trwa?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Dostawa jest <strong>darmowa</strong> w Polsce. Zamówienie realizujemy w 24 godziny; kurier przyjeżdża w 24/48 godzin roboczych.</p></div></div>
 </section>

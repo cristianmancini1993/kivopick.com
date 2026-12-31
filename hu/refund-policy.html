@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'hu', COOKIE_TEXT: 'Technikai és harmadik féltől származó sütiket használunk.', COOKIE_ACCEPT: 'Elfogadom', COOKIE_LEARN: 'További információk' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/hu/">Kezdőlap</a></nav>
+<nav class="site-header__nav"><a href="/">Kezdőlap</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -43,17 +46,10 @@
 <li>Rendelési szám (a visszaigazolásban találja)</li>
 <li>Visszaküldendő termék</li>
 <li>A visszaküldés oka (nem kötelező, de hasznos a szolgáltatásunk fejlesztéséhez)</li>
-<li>IBAN a visszatérítéshez</li>
 </ul>
 <p>24 órán belül elküldjük Önnek a részletes visszaküldési útmutatót.</p>
 <h2>3. A termék állapota</h2>
-<p>A terméket vissza kell küldeni:</p>
-<ul>
-<li>eredeti csomagolásában</li>
-<li>minden tartozékkal (akkumulátor, töltő, kézikönyv, stb.)</li>
-<li>sértetlen állapotban</li>
-</ul>
-<p>Normál ellenőrzési jeleket elfogadunk: az elállási jog lehetővé teszi, hogy a terméket úgy „megvizsgálja”, mint egy fizikai üzletben.</p>
+<p>A terméket ugyanúgy megvizsgálhatja és kipróbálhatja, mint egy üzletben. Csak a termék jellegének, tulajdonságainak és működésének megállapításához szükségesen túlmenő használatból eredő értékcsökkenésért felel. Lehetőség szerint minden tartozékkal és eredeti csomagolásban küldje vissza: ez nem feltétele az elállásnak.</p>
 <h2>4. Visszaküldés szállítási költségei</h2>
 <p>A visszaküldés szállítási költsége a vevőt terheli, kivéve az alábbi eseteket, amikor a CAPITALADV S.R.L. a visszaküldés költségeit is fedezi:</p>
 <ul>
@@ -62,7 +58,7 @@
 <li>A termék szállítás közben sérült</li>
 </ul>
 <h2>5. Visszatérítési idővonal</h2>
-<p>A visszatérítés a visszaküldött termék kézhezvételétől számított 14 napon belül, banki átutalással történik a vásárló által megadott IBAN számra. A visszatérítés a teljes kifizetett összeget fedezi, kivéve a vevőt terhelő szállítási költségeket.</p>
+<p>Minden befizetett összeget visszatérítünk attól a naptól számított 14 napon belül, hogy az elállásról értesülünk; a visszatérítést visszatarthatjuk, amíg a terméket vagy a visszaküldés igazolását meg nem kapjuk, amelyik előbb történik. A terméket az értesítéstől számított 14 napon belül küldje vissza. Mivel a fizetés készpénzes utánvéttel történik, a visszatérítés banki átutalással történik: ehhez elkérjük az IBAN-számát (a visszaküldés megkezdéséhez nem szükséges). A vásárlót terhelő visszaküldési költséget nem térítjük meg.</p>
 <h2>6. Hibás termék</h2>
 <p>Hibás vagy nem megfelelő termék esetén Önnek joga van – választása szerint – az alábbiakra:</p>
 <ul>
@@ -70,17 +66,15 @@
 <li>A befizetett összeg teljes visszatérítése</li>
 </ul>
 <p>A törvényes megfelelőségi garancia a termékekre a kiszállítástól számított 24 hónapig terjed ki, az Olasz Fogyasztói Kódex 128-135. cikkei szerint.</p>
-<h2>7. A visszaküldésre nem jogosult elemek</h2>
-<p>A törvény szerint bizonyos termékekre nem vonatkozik az elállási jog (pl. személyre szabott árucikkek, felnyitás után higiéniai okokból lepecsételve, szoftver/digitális tartalom felbontva). Ezek az esetek a legtöbb termékünkre nem vonatkoznak, de adott esetben kifejezetten megjelöljük őket a termékoldalon.</p>
-<h2>8. Egyszerűsített eljárás</h2>
+<h2>7. Egyszerűsített eljárás</h2>
 <ol style="list-style:decimal;padding-left:1.25rem">
 <li>E-mail küldése: info@kivopick.com 30 napon belül</li>
 <li>Kapjon visszaküldési utasításokat</li>
 <li>Küldje el a terméket raktárunkba</li>
-<li>Megkapjuk a csomagot és ellenőrizzük az állapotát</li>
-<li>A visszatérítést 14 napon belül feldolgozzuk</li>
+<li>Megkapjuk a csomagot</li>
+<li>A pénzt az 5. pontban megadott határidőn belül térítjük vissza</li>
 </ol>
-<h2>9. Kapcsolatfelvétel a visszatérítéssel és visszaküldéssel kapcsolatban</h2>
+<h2>8. Kapcsolatfelvétel a visszatérítéssel és visszaküldéssel kapcsolatban</h2>
 <p>A visszatérítéssel és visszaküldéssel kapcsolatos további információkért: info@kivopick.com</p>
 </div>
 </main>

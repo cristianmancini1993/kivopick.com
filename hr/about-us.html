@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -14,7 +16,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>O nama | kivopick.com</title>
-<meta content="kivopick.com je robna marka CAPITALADV S.R.L.: ručno biramo korisne proizvode za svakodnevni život, isporučujemo 24-48h uz plaćanje pouzećem u 18 europskih zemalja." name="description"/>
+<meta content="kivopick.com je robna marka CAPITALADV S.R.L.: ručno biramo korisne proizvode za svakodnevni život, isporučujemo 24-48h uz plaćanje pouzećem." name="description"/>
 <meta content="info@kivopick.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -24,6 +26,7 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'hr', COOKIE_TEXT: 'Koristimo tehničke kolačiće i kolačiće trećih strana.', COOKIE_ACCEPT: 'Prihvaćam', COOKIE_LEARN: 'Saznajte više' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
@@ -35,28 +38,20 @@
 <h1>O nama</h1>
 <p class="policy-page__updated">kivopick.com je robna marka CAPITALADV S.R.L. — talijanske tvrtke koja u vaš dom donosi pažljivo odabrane, korisne proizvode.</p>
 <h2>Naša priča</h2>
-<p>CAPITALADV S.R.L. ima sjedište u Corso Buenos Aires 64, 20124 Milano, Italia, s jednom jednostavnom idejom: učiniti praktične, visokokvalitetne proizvode za dom, vrt i svakodnevni život dostupnima svima — bez prolaska kroz velika tržišta i bez prisiljavanja kupaca da plate prije nego što vide što kupuju.</p>
-<p>Tako je rođen <a href="/">kivopick.com</a>: odabrani izlog stavki koje sami testiramo prije nego što ih stavimo na popis. Nema beskorisnih naprava, nema proizvoda odabranih samo radi marže — svaki artikl na kivopick.com rješava pravi problem.</p>
+<p><strong>CAPITALADV S.R.L.</strong> ima sjedište u Milanu u Italiji (Corso Buenos Aires 64) i jednostavnu ideju: nuditi praktične proizvode za dom, vrt i svakodnevni život, uz plaćanje pri preuzimanju.</p>
 <h2>Što radimo</h2>
 <ul>
-<li>Nudimo praktične proizvode za dom i vrt, koje nabavljamo izravno od certificiranih europskih dobavljača.</li>
-<li>Testiramo svaki artikl prije nego što ga stavimo na popis: ako nas ne uvjeri, ne prodajemo ga.</li>
-<li>Dostavljamo unutar 24-48 sati u 18 europskih zemalja s najpouzdanijim kuririma.</li>
+<li><strong>Šaljemo</strong> u roku od 24-48 sati.</li>
 <li>Jamčimo plaćanje pouzećem: kuriru plaćate — u gotovini — tek kada paket bude u vašim rukama.</li>
-<li>Podržavamo naše klijente s pozivnim centrom na materinjem jeziku, 6 dana u tjednu.</li>
+<li><strong>Pomažemo</strong> kupcima e-poštom i svaku narudžbu potvrđujemo telefonom.</li>
 </ul>
 <h2>Naše vrijednosti</h2>
 <ul>
 <li>Potpuna transparentnost — Bez skrivenih troškova, bez iznenađenja. Cijena koju vidite je cijena koju plaćate, s dostavom koja je uvijek uključena.</li>
-<li>Kupci na prvom mjestu — Ako niste zadovoljni, imate 30 dana da vratite proizvod uz puni povrat novca. Nema pitanja, nema čekanja.</li>
-<li>Kvaliteta prije cijene — Radimo s certificiranim europskim dobavljačima. Naši proizvodi su u skladu sa sigurnosnim i ekološkim propisima EU.</li>
-<li>Lokalna usluga — Naši timovi korisničke službe govore vaš jezik i odgovaraju u roku od 1 sata radnim danima.</li>
+<li>Kupci na prvom mjestu — Ako niste zadovoljni, imate 30 dana da vratite proizvod uz puni povrat novca. Trošak povrata snosi kupac, osim za neispravan, oštećen ili pogrešno isporučen proizvod.</li>
 </ul>
 <h2>Po brojkama</h2>
 <ul>
-<li>Preko 3.842 provjerene recenzije kupaca</li>
-<li>4,8 / 5 prosječna ocjena</li>
-<li>18 europskih zemalja s dostavom od 24 do 48 sati</li>
 <li>Zajamčen povrat novca u roku od 30 dana (iznad 14 dana koliko zahtijeva zakon EU)</li>
 <li>24-mjesečno zakonsko jamstvo na svaki proizvod</li>
 </ul>

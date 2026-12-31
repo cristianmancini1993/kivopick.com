@@ -7,13 +7,15 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Politika piškotkov | __FOLIJA OSNUTEV__</title>
+<title>Politika piškotkov | kivopick.com</title>
 <meta content="Politika piškotkov kivopick.com: tehnični, analitični in marketinški piškotki. Kako upravljati svoje nastavitve." name="description"/>
 <meta content="info@kivopick.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'si', COOKIE_TEXT: 'Uporabljamo tehnične piškotke in piškotke tretjih oseb.', COOKIE_ACCEPT: 'Sprejemam', COOKIE_LEARN: 'Več informacij' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/si/">Domov</a></nav>
+<nav class="site-header__nav"><a href="/">Domov</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -40,17 +43,15 @@
 <h2>2. Tehnični piškotki (vedno aktivni)</h2>
 <p>Uporabljamo tehnične piškotke, ki so nujni za delovanje spletne strani (upravljanje soglasja, varnost, seja). Ti piškotki ne zahtevajo soglasja uporabnika v skladu z veljavnimi predpisi.</p>
 <ul>
-<li>df_cookie_consent — shrani vaše soglasje za piškotke (trajanje: 12 mesecev)</li>
-<li>df_countdown_end — časovnik promocijske ponudbe (trajanje: 24 ur)</li>
+<li><strong>df_cookie_consent</strong> — v brskalniku shrani vašo izbiro glede piškotkov (do izbrisa podatkov spletnega mesta)</li>
+<li><strong>df_gclid, df_utm_source in podobni</strong> — identifikatorji iz oglasne povezave, shranjeni v lokalni shrambi brskalnika za povezavo naročila z oglasom (do izbrisa podatkov spletnega mesta)</li>
 </ul>
 <h2>3. Piškotki za analitiko in trženje (potrebno soglasje)</h2>
-<p>Samo z vašim izrecnim soglasjem uporabljamo piškotke tretjih oseb za analitiko, trženje in ponovno trženje prek:</p>
+<p>Oglaševalske piškotke uporabljamo le, če jih sprejmete v pasici:</p>
 <ul>
-<li>Meta (Facebook) Pixel — za merjenje učinkovitosti naših oglaševalskih kampanj in ustvarjanje občinstva za ponovno trženje. Meta politika zasebnosti: facebook.com/policy.php</li>
-<li>Google Analytics — za anonimno analizo prometa. Politika zasebnosti: policy.google.com/privacy</li>
-<li>Google Ads — za sledenje konverzijam in ponovno trženje</li>
+<li><strong>Google Ads</strong> — merjenje konverzij in ponovno trženje. Pravilnik o zasebnosti: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
 </ul>
-<p>Ti piškotki se namestijo samo po izrecnem soglasju uporabnika prek pasice za piškotke, ki se prikaže ob vašem prvem obisku.</p>
+<p>Dokler jih ne sprejmete, se oglaševalski piškotki ne nameščajo: Googlova oznaka deluje v načinu soglasja in pošilja le signale brez piškotkov.</p>
 <h2>4. Kako upravljati s piškotki</h2>
 <p>Piškotke lahko sprejmete ali zavrnete prek pasice, prikazane ob vašem prvem obisku. Prav tako lahko kadar koli spremenite svoje nastavitve v nastavitvah brskalnika:</p>
 <ul>

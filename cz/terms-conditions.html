@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'cz', COOKIE_TEXT: 'Používáme technické soubory cookie a soubory cookie třetích stran.', COOKIE_ACCEPT: 'Přijmout', COOKIE_LEARN: 'Více informací' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/cz/">Domů</a></nav>
+<nav class="site-header__nav"><a href="/">Domů</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -38,7 +41,7 @@
 <h2>1. Totožnost prodávajícího</h2>
 <p>CAPITALADV S.R.L. — Sídlo: Corso Buenos Aires 64, 20124 Milano, Italia</p>
 <h2>2. Produkty a ceny</h2>
-<p>Ceny na webu jsou v eurech a zahrnují DPH. Ceny jsou platné v době zadání objednávky. Prodávající si vyhrazuje právo kdykoli změnit ceny bez předchozího upozornění; použitá cena je však cena zobrazená v okamžiku odeslání objednávky.</p>
+<p>Ceny jsou uvedeny v měně zobrazené na stránce každého produktu a zahrnují DPH. Platí cena zobrazená v okamžiku odeslání objednávky.</p>
 <h2>3. Proces objednávky</h2>
 <p>Kupující provede objednávku vyplněním formuláře na webové stránce. Objednávku potvrzuje telefonicky do 24 pracovních hodin některý z našich operátorů. Telefonické potvrzení je nedílnou součástí nákupního procesu.</p>
 <h2>4. Platba — na dobírku</h2>
@@ -50,12 +53,10 @@
 <h2>7. Zákonná záruka shody</h2>
 <p>Na produkty se vztahuje 24měsíční zákonná záruka na shodu podle článku 128 a následujících italského spotřebitelského zákoníku. Záruka se vztahuje na vady shody existující v době dodání.</p>
 <h2>8. Omezení odpovědnosti</h2>
-<p>CAPITALADV S.R.L. neručí za škody vzniklé nesprávným použitím produktů, úpravami provedenými kupujícím nebo nedodržením návodu k použití. Odpovědnost prodávajícího je v každém případě omezena na částku objednávky.</p>
+<p>CAPITALADV S.R.L. neodpovídá za škody způsobené nesprávným používáním, úpravami provedenými Kupujícím nebo nedodržením návodu k použití. Nic v těchto podmínkách neomezuje odpovědnost Prodávajícího tam, kde to zákon nedovoluje, ani zákonná práva spotřebitele.</p>
 <h2>9. Rozhodné právo a jurisdikce</h2>
-<p>Tyto podmínky se řídí italským právem. Pro spotřebitele je příslušným soudem soud místa bydliště nebo bydliště spotřebitele. Pro všechny ostatní spory je výlučnou jurisdikcí Soud v Trentu.</p>
-<h2>10. Online řešení sporů (ODR)</h2>
-<p>V souladu s nařízením (EU) 524/2013 vás informujeme, že máte přístup k evropské platformě pro řešení sporů online (ODR) na adrese: ec.europa.eu/consumers/odr.</p>
-<h2>11. Kontakt</h2>
+<p>Tyto podmínky se řídí italským právem; spotřebiteli zůstává také ochrana kogentních předpisů země jeho bydliště. Pro spotřebitele je příslušný soud podle jeho bydliště. Pro ostatní spory je výlučně příslušný soud v Miláně.</p>
+<h2>10. Kontakt</h2>
 <p>Pro jakýkoli dotaz: info@kivopick.com</p>
 </div>
 </main>

@@ -6,23 +6,24 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>kivopick.com — Curated products. Useful design. Prodotti utili per la vita quotidiana.</title>
-<meta name="description" content="Hand-picked items for home, garden, and everyday life. 24-48h delivery, cash on delivery across 18 European countries. 30-day refund, 24-month warranty.">
+<title>kivopick.com — Products for home, garden and everyday life</title>
+<meta name="description" content="Products for home, garden and everyday life. Cash on delivery, free shipping, 30-day returns, 24-month legal warranty.">
 <meta name="contact" content="info@kivopick.com">
 <meta name="theme-color" content="#16a34a">
 
-<link rel="canonical" href="/">
+<link rel="canonical" href="https://kivopick.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="kivopick.com — Curated products. Useful design. Prodotti utili per la vita quotidiana.">
-<meta property="og:description" content="Hand-picked items for home, garden, and everyday life. Cash on delivery across Europe.">
+<meta property="og:title" content="kivopick.com — Products for home, garden and everyday life">
+<meta property="og:description" content="Products for home, garden and everyday life. Cash on delivery, free shipping, 30-day returns, 24-month legal warranty.">
 <meta property="og:url" content="https://kivopick.com/">
-<meta property="og:image" content="https://kivopick.com/assets/img/products/joltiva/hero.webp">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -51,30 +52,16 @@
   "contactPoint": {
     "@type": "ContactPoint",
     "email": "info@kivopick.com",
-    "contactType": "customer service",
-    "availableLanguage": ["English","Italian","Spanish","French","German","Portuguese","Greek","Bulgarian","Romanian","Czech","Polish","Estonian","Latvian","Lithuanian","Croatian","Hungarian","Slovenian","Slovak"]
+    "contactType": "customer service"
   }
 }
 </script>
 
 <style>
-/* ===== HOME PAGE — root, English only ===== */
 .hero {
   padding: 4rem 1rem 3rem;
   text-align: center;
   background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
-}
-.hero__eyebrow {
-  display: inline-block;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--color-primary);
-  margin-bottom: 1rem;
-  padding: 0.35rem 0.9rem;
-  background: var(--color-success-bg);
-  border-radius: 9999px;
 }
 .hero__title {
   font-size: 2.25rem;
@@ -86,7 +73,6 @@
   margin-left: auto;
   margin-right: auto;
 }
-.hero__title em { color: var(--color-urgency); font-style: normal; }
 .hero__subtitle {
   font-size: 1.125rem;
   color: var(--color-text-muted);
@@ -141,225 +127,20 @@
 .trust-row__label { font-size: 0.875rem; font-weight: 600; }
 .trust-row__sub { font-size: 0.75rem; color: var(--color-text-light); }
 
-.featured {
-  padding: 4rem 1rem;
-  background: var(--color-bg);
-}
-.featured__container { max-width: 1100px; margin: 0 auto; }
-.featured__eyebrow {
-  text-align: center;
-  font-size: 0.75rem;
-  font-weight: 800;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--color-warning);
-  margin-bottom: 0.5rem;
-}
-.featured__title {
-  text-align: center;
-  font-size: 2rem;
-  margin-bottom: 2.5rem;
-  letter-spacing: -0.02em;
-}
-.featured__card {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0;
-  background: white;
-  border: 1px solid var(--color-border);
-  border-radius: 1rem;
-  overflow: hidden;
-  box-shadow: 0 10px 40px -10px rgba(0,0,0,0.1);
-}
-@media (min-width: 768px) {
-  .featured__card { grid-template-columns: 1fr 1fr; }
-  .featured__title { font-size: 2.5rem; }
-}
-.featured__photo {
-  background: var(--color-bg-alt);
-  display: block;
-  position: relative;
-  overflow: hidden;
-  /* La foto in vetrina e' quadrata o verticale: il riquadro la ritaglia con cover */
-  aspect-ratio: 1 / 1;
-  min-height: 220px;
-}
-.featured__photo picture {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-.featured__photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  display: block;
-}
-.featured__discount-badge {
-  position: absolute;
-  top: 1.25rem;
-  left: 1.25rem;
-  background: var(--color-urgency);
-  color: white;
-  padding: 0.5rem 1rem;
-  font-weight: 800;
-  font-size: 1rem;
-  border-radius: 9999px;
-  box-shadow: 0 4px 12px rgba(220,38,38,0.4);
-}
-.featured__body {
-  padding: 2rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-.featured__category {
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--color-primary);
-  margin-bottom: 0.5rem;
-}
-.featured__name {
-  font-size: 1.875rem;
-  margin-bottom: 0.75rem;
-  letter-spacing: -0.01em;
-}
-.featured__desc {
-  color: var(--color-text-muted);
-  margin-bottom: 1.25rem;
-  line-height: 1.6;
-}
-.featured__rating {
-  font-size: 0.875rem;
-  margin-bottom: 1.25rem;
-}
-.featured__rating .stars { color: var(--color-warning); margin-right: 0.5rem; }
-.featured__cta {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  background: var(--color-primary);
-  color: white;
-  padding: 1rem 1.5rem;
-  font-weight: 800;
-  text-decoration: none;
-  border-radius: 0.5rem;
-  transition: all 0.2s;
-  box-shadow: 0 4px 12px rgba(22,163,74,0.3);
-}
-.featured__cta:hover { background: var(--color-primary-dark); transform: translateY(-2px); }
-
-.categories {
-  padding: 4rem 1rem;
-  background: var(--color-bg-alt);
-}
-.categories__container { max-width: 1100px; margin: 0 auto; }
-.categories__title {
-  text-align: center;
-  font-size: 2rem;
-  letter-spacing: -0.02em;
-  margin-bottom: 0.5rem;
-}
-.categories__subtitle {
-  text-align: center;
-  color: var(--color-text-muted);
-  margin-bottom: 2.5rem;
-}
-.cat-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1rem;
-}
-@media (min-width: 768px) { .cat-grid { grid-template-columns: repeat(3, 1fr); } }
-.cat-tile {
-  background: white;
-  border: 1px solid var(--color-border);
-  border-radius: 0.75rem;
-  padding: 1.5rem 1rem;
-  text-align: center;
-  text-decoration: none;
-  color: var(--color-text);
-  transition: all 0.2s;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.5rem;
-  min-height: 140px;
-  justify-content: center;
-}
-.cat-tile__icon { font-size: 2.5rem; }
-.cat-tile__name { font-weight: 700; font-size: 1rem; }
-.cat-tile__status {
-  font-size: 0.75rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--color-text-light);
-}
-.cat-tile--available {
-  border-color: var(--color-primary);
-  border-width: 2px;
-}
-.cat-tile--available:hover {
-  background: var(--color-success-bg);
-  transform: translateY(-2px);
-  box-shadow: 0 8px 20px -8px rgba(22,163,74,0.3);
-}
-.cat-tile--available .cat-tile__status {
-  color: var(--color-primary);
-  background: var(--color-success-bg);
-  padding: 0.2rem 0.6rem;
-  border-radius: 9999px;
-}
-
-.why { padding: 4rem 1rem; background: white; }
-.why__container { max-width: 1100px; margin: 0 auto; }
-.why__title {
-  text-align: center;
-  font-size: 2rem;
-  letter-spacing: -0.02em;
-  margin-bottom: 2.5rem;
-}
-.why__grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.5rem;
-}
-@media (min-width: 768px) { .why__grid { grid-template-columns: repeat(3, 1fr); } }
-.why__item { text-align: center; padding: 1rem; }
-.why__icon { font-size: 2.5rem; margin-bottom: 1rem; display: block; }
-.why__heading { font-size: 1.125rem; margin-bottom: 0.5rem; }
-.why__text { color: var(--color-text-muted); line-height: 1.6; font-size: 0.95rem; }
-
-.reviews-summary {
-  padding: 3rem 1rem;
-  background: var(--color-bg-alt);
-  text-align: center;
-}
-.reviews-summary__score {
-  font-size: 4rem;
-  font-weight: 900;
-  color: var(--color-warning);
-  line-height: 1;
-  margin-bottom: 0.25rem;
-}
-.reviews-summary__stars {
-  font-size: 1.5rem;
-  color: var(--color-warning);
-  letter-spacing: 0.1em;
-}
-.reviews-summary__count {
-  color: var(--color-text-muted);
-  margin-top: 0.5rem;
-  font-size: 0.95rem;
-}
+.catalogue { padding: 3rem 1rem; background: var(--color-bg-alt); }
+.catalogue__container { max-width: 1100px; margin: 0 auto; }
+.catalogue__note { text-align: center; color: var(--color-text-muted); }
+.catalogue__title { font-size: 1.75rem; margin: 2.5rem 0 1rem; }
+.catalogue__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; }
+.product { background: white; border: 1px solid var(--color-border); border-radius: 0.75rem; padding: 1rem; }
+.product img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
+.product__name { font-size: 1.125rem; margin-top: 0.75rem; }
+.product__type { color: var(--color-text-muted); font-size: 0.875rem; margin-bottom: 0.5rem; }
+.product__links a { display: inline-block; margin: 0 0.5rem 0.35rem 0; text-decoration: underline; font-size: 0.875rem; }
 </style>
 
 <script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 
@@ -369,8 +150,8 @@
       <span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span>
     </a>
     <nav class="site-header__nav" aria-label="primary">
-      <a href="#deal">Shop</a>
-      <a href="#why">Why us</a>
+      <a href="#products">Products</a>
+      <a href="/en/contact-us.html">Contact us</a>
       <a href="/en/about-us.html">About</a>
     </nav>
   </div>
@@ -378,15 +159,12 @@
 
 <main>
 
-  <!-- HERO -->
   <section class="hero">
-    <span class="hero__eyebrow">⭐ Hand-picked weekly</span>
-    <h1 class="hero__title">Curated products. Useful design.<br><em>Prodotti utili per la vita quotidiana.</em></h1>
-    <p class="hero__subtitle">Hand-picked items for home, garden, and everyday life. Delivered in 24-48h with cash on delivery across 18 European countries.</p>
-    <a href="#deal" class="hero__cta">See this week's deal →</a>
+    <h1 class="hero__title">Products for home, garden and everyday life</h1>
+    <p class="hero__subtitle">Delivery in 24-48 working hours after phone confirmation, free shipping and cash on delivery.</p>
+    <a href="#products" class="hero__cta">See the products →</a>
   </section>
 
-  <!-- TRUST ROW -->
   <section class="trust-row">
     <div class="trust-row__inner">
       <div class="trust-row__item">
@@ -401,107 +179,184 @@
       </div>
       <div class="trust-row__item">
         <span class="trust-row__icon">↩️</span>
-        <div class="trust-row__label">30-day refund</div>
-        <div class="trust-row__sub">no questions asked</div>
+        <div class="trust-row__label">30-day returns</div>
+        <div class="trust-row__sub">return shipping at your expense unless faulty, damaged or wrong</div>
       </div>
       <div class="trust-row__item">
         <span class="trust-row__icon">🛡️</span>
-        <div class="trust-row__label">24-month warranty</div>
-        <div class="trust-row__sub">manufacturer defects</div>
+        <div class="trust-row__label">24-month legal warranty</div>
+        <div class="trust-row__sub">conformity defects</div>
       </div>
     </div>
   </section>
 
-  <!-- FEATURED DEAL -->
-  <section class="featured" id="deal">
-    <div class="featured__container">
-      <div class="featured__eyebrow">⭐ This week's curated deal</div>
-      <h2 class="featured__title">Spedizione gratuita · pagamento alla consegna</h2>
-      <article class="featured__card">
-        <a href="/it/startercar/landing.html" class="featured__photo">
-          <span class="featured__discount-badge">-70%</span>
-          <picture>
-            <source type="image/webp" srcset="/assets/img/products/joltiva/hero.webp">
-            <img src="/assets/img/products/joltiva/hero.webp" alt="StarterCAR 4250A portable jump starter with clamps and cables" loading="lazy" decoding="async" width="1024" height="1024" onerror="this.src='/assets/img/placeholder.svg'">
-          </picture>
-        </a>
-        <div class="featured__body">
-          <div class="featured__category">Tech &amp; Smart · Car</div>
-          <h3 class="featured__name">StarterCAR™ 4250A</h3>
-          <p class="featured__desc">4250A jump starter that brings a flat battery back to life in under a minute — no tow truck and no second car. Doubles as a power bank and as an LED work light.</p>
-          
-          <a href="/it/startercar/landing.html" class="featured__cta">Get the deal →</a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- CATEGORIES -->
-  <section class="categories">
-    <div class="categories__container">
-      <h2 class="categories__title">Explore our collections</h2>
-      <p class="categories__subtitle">Six categories of carefully curated products. New items added every week.</p>
-      <div class="cat-grid">
-        <div class="cat-tile">
-          <span class="cat-tile__icon">🏠</span>
-          <span class="cat-tile__name">Home &amp; Kitchen</span>
-          <span class="cat-tile__status">Coming soon</span>
-        </div>
-        <div class="cat-tile">
-          <span class="cat-tile__icon">🌱</span>
-          <span class="cat-tile__name">Garden</span>
-          <span class="cat-tile__status">Coming soon</span>
-        </div>
-        <a href="/it/startercar/landing.html" class="cat-tile cat-tile--available">
-          <span class="cat-tile__icon">⚡</span>
-          <span class="cat-tile__name">Tech &amp; Smart</span>
-          <span class="cat-tile__status">StarterCAR™ — View page</span>
-        </a>
-        <div class="cat-tile">
-          <span class="cat-tile__icon">🌿</span>
-          <span class="cat-tile__name">Wellness</span>
-          <span class="cat-tile__status">Coming soon</span>
-        </div>
-        <div class="cat-tile">
-          <span class="cat-tile__icon">🎯</span>
-          <span class="cat-tile__name">Leisure</span>
-          <span class="cat-tile__status">Coming soon</span>
-        </div>
-        <div class="cat-tile">
-          <span class="cat-tile__icon">🎁</span>
-          <span class="cat-tile__name">Gift Ideas</span>
-          <span class="cat-tile__status">Coming soon</span>
-        </div>
+  <section class="catalogue" id="products">
+    <div class="catalogue__container">
+      <p class="catalogue__note">Each product page is available in the languages listed under the product.</p>
+      <h2 class="catalogue__title">Brush cutters</h2>
+      <div class="catalogue__grid">
+        <article class="product">
+          <img src="/assets/img/products/trimmer-x9-pro/benefit-1.webp" alt="Trimmer X9 PRO™ cordless brush cutter" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">Trimmer X9 PRO™</h3>
+          <p class="product__type">Cordless brush cutter</p>
+          <p class="product__links"><a href="/cz/trimmer-x9-pro/landing.html" hreflang="cs">Čeština</a> <a href="/es/trimmer-x9-pro/landing.html" hreflang="es">Español</a> <a href="/hu/trimmer-x9-pro/landing.html" hreflang="hu">Magyar</a> <a href="/it/trimmer-x9-pro/landing.html" hreflang="it">Italiano</a> <a href="/pl/trimmer-x9-pro/landing.html" hreflang="pl">Polski</a> <a href="/pt/trimmer-x9-pro/landing.html" hreflang="pt">Português</a> <a href="/ro/trimmer-x9-pro/landing.html" hreflang="ro">Română</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/vantera/hero.webp" alt="VANTERA™ cordless brush cutter" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">VANTERA™</h3>
+          <p class="product__type">Cordless brush cutter</p>
+          <p class="product__links"><a href="/es/vantera/landing.html" hreflang="es">Español</a> <a href="/hu/vantera/landing.html" hreflang="hu">Magyar</a> <a href="/pl/vantera/landing.html" hreflang="pl">Polski</a> <a href="/ro/vantera/landing.html" hreflang="ro">Română</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/zentrox/hero.webp" alt="ZENTROX™ cordless brush cutter" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">ZENTROX™</h3>
+          <p class="product__type">Cordless brush cutter</p>
+          <p class="product__links"><a href="/es/zentrox/landing.html" hreflang="es">Español</a> <a href="/hu/zentrox/landing.html" hreflang="hu">Magyar</a> <a href="/it/zentrox/landing.html" hreflang="it">Italiano</a> <a href="/pl/zentrox/landing.html" hreflang="pl">Polski</a> <a href="/ro/zentrox/landing.html" hreflang="ro">Română</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/ravex/hero.webp" alt="RAVEX™ cordless brush cutter" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">RAVEX™</h3>
+          <p class="product__type">Cordless brush cutter</p>
+          <p class="product__links"><a href="/hu/ravex/landing.html" hreflang="hu">Magyar</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/silvex/hero.webp" alt="SILVEX™ cordless brush cutter" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">SILVEX™</h3>
+          <p class="product__type">Cordless brush cutter</p>
+          <p class="product__links"><a href="/hu/silvex/landing.html" hreflang="hu">Magyar</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/torvex/hero.webp" alt="TORVEX™ cordless brush cutter" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">TORVEX™</h3>
+          <p class="product__type">Cordless brush cutter</p>
+          <p class="product__links"><a href="/hu/torvex/landing.html" hreflang="hu">Magyar</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/korvex-99pro/hero.webp" alt="KORVEX 99PRO™ cordless brush cutter" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">KORVEX 99PRO™</h3>
+          <p class="product__type">Cordless brush cutter</p>
+          <p class="product__links"><a href="/pl/korvex-99pro/landing.html" hreflang="pl">Polski</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/korvex-pro/hero.webp" alt="KORVEX PRO™ cordless brush cutter" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">KORVEX PRO™</h3>
+          <p class="product__type">Cordless brush cutter</p>
+          <p class="product__links"><a href="/pl/korvex-pro/landing.html" hreflang="pl">Polski</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/r7pro/hero.webp" alt="R7PRO™ cordless brush cutter" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">R7PRO™</h3>
+          <p class="product__type">Cordless brush cutter</p>
+          <p class="product__links"><a href="/pl/r7pro/landing.html" hreflang="pl">Polski</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/saluvex-pro/hero.webp" alt="SALUVEX PRO™ cordless brush cutter" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">SALUVEX PRO™</h3>
+          <p class="product__type">Cordless brush cutter</p>
+          <p class="product__links"><a href="/pl/saluvex-pro/landing.html" hreflang="pl">Polski</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/t5x-pro/hero.webp" alt="T5X PRO™ cordless brush cutter" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">T5X PRO™</h3>
+          <p class="product__type">Cordless brush cutter</p>
+          <p class="product__links"><a href="/pl/t5x-pro/landing.html" hreflang="pl">Polski</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/tarvex-700x/hero.webp" alt="TARVEX 700X™ cordless brush cutter" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">TARVEX 700X™</h3>
+          <p class="product__type">Cordless brush cutter</p>
+          <p class="product__links"><a href="/pl/tarvex-700x/landing.html" hreflang="pl">Polski</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/trimmer-700x/hero.webp" alt="TRIMMER 700X™ cordless brush cutter" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">TRIMMER 700X™</h3>
+          <p class="product__type">Cordless brush cutter</p>
+          <p class="product__links"><a href="/pl/trimmer-700x/landing.html" hreflang="pl">Polski</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/vorzan/hero.webp" alt="VORZAN™ cordless brush cutter" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">VORZAN™</h3>
+          <p class="product__type">Cordless brush cutter</p>
+          <p class="product__links"><a href="/pl/vorzan/landing.html" hreflang="pl">Polski</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/zorvex-700x/hero.webp" alt="ZORVEX 700X™ cordless brush cutter" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">ZORVEX 700X™</h3>
+          <p class="product__type">Cordless brush cutter</p>
+          <p class="product__links"><a href="/pl/zorvex-700x/landing.html" hreflang="pl">Polski</a></p>
+        </article>
+      </div>
+      <h2 class="catalogue__title">Chainsaws and pole saws</h2>
+      <div class="catalogue__grid">
+        <article class="product">
+          <img src="/assets/img/products/fornax/hero-v2.webp" alt="Fornax™ cordless chainsaw" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">Fornax™</h3>
+          <p class="product__type">Cordless chainsaw</p>
+          <p class="product__links"><a href="/cz/fornax/landing.html" hreflang="cs">Čeština</a> <a href="/es/fornax/landing.html" hreflang="es">Español</a> <a href="/lt/fornax/landing.html" hreflang="lt">Lietuvių</a> <a href="/pl/fornax/landing.html" hreflang="pl">Polski</a> <a href="/pt/fornax/landing.html" hreflang="pt">Português</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/nexora/hero-v2.webp" alt="Nexora™ cordless chainsaw" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">Nexora™</h3>
+          <p class="product__type">Cordless chainsaw</p>
+          <p class="product__links"><a href="/cz/nexora/landing.html" hreflang="cs">Čeština</a> <a href="/es/nexora/landing.html" hreflang="es">Español</a> <a href="/lt/nexora/landing.html" hreflang="lt">Lietuvių</a> <a href="/pl/nexora/landing.html" hreflang="pl">Polski</a> <a href="/pt/nexora/landing.html" hreflang="pt">Português</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/saw-700-pro/hero-v2.webp" alt="Saw 700 PRO™ cordless chainsaw" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">Saw 700 PRO™</h3>
+          <p class="product__type">Cordless chainsaw</p>
+          <p class="product__links"><a href="/cz/saw-700-pro/landing.html" hreflang="cs">Čeština</a> <a href="/es/saw-700-pro/landing.html" hreflang="es">Español</a> <a href="/lt/saw-700-pro/landing.html" hreflang="lt">Lietuvių</a> <a href="/pl/saw-700-pro/landing.html" hreflang="pl">Polski</a> <a href="/pt/saw-700-pro/landing.html" hreflang="pt">Português</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/saw-900-pro/hero-v2.webp" alt="Saw 900 PRO™ cordless chainsaw" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">Saw 900 PRO™</h3>
+          <p class="product__type">Cordless chainsaw</p>
+          <p class="product__links"><a href="/cz/saw-900-pro/landing.html" hreflang="cs">Čeština</a> <a href="/es/saw-900-pro/landing.html" hreflang="es">Español</a> <a href="/lt/saw-900-pro/landing.html" hreflang="lt">Lietuvių</a> <a href="/pl/saw-900-pro/landing.html" hreflang="pl">Polski</a> <a href="/pt/saw-900-pro/landing.html" hreflang="pt">Português</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/taurax/hero-v2.webp" alt="Taurax™ cordless chainsaw" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">Taurax™</h3>
+          <p class="product__type">Cordless chainsaw</p>
+          <p class="product__links"><a href="/cz/taurax/landing.html" hreflang="cs">Čeština</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/voltrex/hero-v2.webp" alt="Voltrex™ cordless chainsaw" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">Voltrex™</h3>
+          <p class="product__type">Cordless chainsaw</p>
+          <p class="product__links"><a href="/cz/voltrex/landing.html" hreflang="cs">Čeština</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/korvex/hero-v2.webp" alt="KORVEX™ cordless pole saw" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">KORVEX™</h3>
+          <p class="product__type">Cordless pole saw</p>
+          <p class="product__links"><a href="/cz/korvex/landing.html" hreflang="cs">Čeština</a></p>
+        </article>
+      </div>
+      <h2 class="catalogue__title">Electronics</h2>
+      <div class="catalogue__grid">
+        <article class="product">
+          <img src="/assets/img/products/orvyn/desc-3.png" alt="Orvyn™ smartwatch" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">Orvyn™</h3>
+          <p class="product__type">Smartwatch</p>
+          <p class="product__links"><a href="/cz/orvyn-365/landing.html" hreflang="cs">Čeština</a> <a href="/cz/orvyn-371/landing.html" hreflang="cs">Čeština 2</a> <a href="/cz/orvyn-377/landing.html" hreflang="cs">Čeština 3</a> <a href="/cz/orvyn-384/landing.html" hreflang="cs">Čeština 4</a> <a href="/en/orvyn/landing.html" hreflang="en">English</a> <a href="/hr/orvyn-369/landing.html" hreflang="hr">Hrvatski</a> <a href="/hr/orvyn-373/landing.html" hreflang="hr">Hrvatski 2</a> <a href="/hr/orvyn-380/landing.html" hreflang="hr">Hrvatski 3</a> <a href="/hu/orvyn-367/landing.html" hreflang="hu">Magyar</a> <a href="/hu/orvyn-375/landing.html" hreflang="hu">Magyar 2</a> <a href="/hu/orvyn-382/landing.html" hreflang="hu">Magyar 3</a> <a href="/it/orvyn/landing.html" hreflang="it">Italiano</a> <a href="/pl/orvyn-364/landing.html" hreflang="pl">Polski</a> <a href="/pl/orvyn-378/landing.html" hreflang="pl">Polski 2</a> <a href="/pl/orvyn-385/landing.html" hreflang="pl">Polski 3</a> <a href="/ro/orvyn-368/landing.html" hreflang="ro">Română</a> <a href="/ro/orvyn-374/landing.html" hreflang="ro">Română 2</a> <a href="/ro/orvyn-381/landing.html" hreflang="ro">Română 3</a> <a href="/si/orvyn-370/landing.html" hreflang="sl">Slovenščina</a> <a href="/si/orvyn-372/landing.html" hreflang="sl">Slovenščina 2</a> <a href="/si/orvyn-379/landing.html" hreflang="sl">Slovenščina 3</a> <a href="/si/orvyn-386/landing.html" hreflang="sl">Slovenščina 4</a> <a href="/sk/orvyn-366/landing.html" hreflang="sk">Slovenčina</a> <a href="/sk/orvyn-376/landing.html" hreflang="sk">Slovenčina 2</a> <a href="/sk/orvyn-383/landing.html" hreflang="sk">Slovenčina 3</a></p>
+        </article>
+        <article class="product">
+          <img src="/assets/img/products/signalix/hero.png" alt="Signalix™ indoor digital TV antenna" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">Signalix™</h3>
+          <p class="product__type">Indoor digital TV antenna</p>
+          <p class="product__links"><a href="/cz/signalix-359/landing.html" hreflang="cs">Čeština</a> <a href="/en/signalix/landing.html" hreflang="en">English</a> <a href="/hr/signalix-357/landing.html" hreflang="hr">Hrvatski</a> <a href="/hu/signalix-360/landing.html" hreflang="hu">Magyar</a> <a href="/it/signalix/landing.html" hreflang="it">Italiano</a> <a href="/pl/signalix-362/landing.html" hreflang="pl">Polski</a> <a href="/ro/signalix-356/landing.html" hreflang="ro">Română</a> <a href="/si/signalix-358/landing.html" hreflang="sl">Slovenščina</a> <a href="/sk/signalix-361/landing.html" hreflang="sk">Slovenčina</a></p>
+        </article>
+      </div>
+      <h2 class="catalogue__title">Kitchen</h2>
+      <div class="catalogue__grid">
+        <article class="product">
+          <img src="/assets/img/products/aurelia/hero.webp" alt="AURELIA™ cookware set" loading="lazy" decoding="async" width="400" height="400">
+          <h3 class="product__name">AURELIA™</h3>
+          <p class="product__type">Cookware set</p>
+          <p class="product__links"><a href="/it/aurelia/landing.html" hreflang="it">Italiano</a></p>
+        </article>
       </div>
     </div>
   </section>
-
-  <!-- WHY US -->
-  <section class="why" id="why">
-    <div class="why__container">
-      <h2 class="why__title">Why kivopick.com</h2>
-      <div class="why__grid">
-        <div class="why__item">
-          <span class="why__icon">🎯</span>
-          <h3 class="why__heading">Hand-picked products</h3>
-          <p class="why__text">We test every item before adding it to our catalog. No filler, no gadgets — only products that solve real problems.</p>
-        </div>
-        <div class="why__item">
-          <span class="why__icon">💵</span>
-          <h3 class="why__heading">No prepayment, ever</h3>
-          <p class="why__text">Pay cash to the courier when you receive the package. If you're not happy, refuse the delivery. Zero risk, zero surprises.</p>
-        </div>
-        <div class="why__item">
-          <span class="why__icon">🤝</span>
-          <h3 class="why__heading">Local customer service</h3>
-          <p class="why__text">Native-language support across 18 European countries. We respond within 1 hour on weekdays. You're never alone.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- REVIEWS SUMMARY -->
-  
 
 </main>
 
@@ -512,7 +367,7 @@
         <a href="/" class="site-logo">
       <span class="site-logo__text" style="display:inline"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span>
         </a>
-        <p style="margin-top:1rem;max-width:340px">Curated products for home, garden, and everyday life. Cash on delivery across 18 European countries.</p>
+        <p style="margin-top:1rem;max-width:340px">Products for home, garden and everyday life. Cash on delivery.</p>
       </div>
       <div>
         <h4 class="site-footer__heading">Information</h4>

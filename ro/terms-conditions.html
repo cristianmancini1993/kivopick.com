@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'ro', COOKIE_TEXT: 'Folosim cookie-uri tehnice și cookie-uri de la terți.', COOKIE_ACCEPT: 'Accept', COOKIE_LEARN: 'Află mai mult' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/ro/">Pagina principală</a></nav>
+<nav class="site-header__nav"><a href="/">Pagina principală</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -38,7 +41,7 @@
 <h2>1. Identitatea Vânzătorului</h2>
 <p>CAPITALADV S.R.L. — Sediul social: Corso Buenos Aires 64, 20124 Milano, Italia</p>
 <h2>2. Produse și prețuri</h2>
-<p>Prețurile de pe site sunt exprimate în euro și includ TVA. Preturile sunt valabile in momentul plasarii comenzii. Vânzătorul își rezervă dreptul de a modifica prețurile în orice moment, fără notificare prealabilă; cu toate acestea, pretul aplicat este cel afisat in momentul trimiterii comenzii.</p>
+<p>Prețurile sunt afișate în moneda indicată pe fiecare pagină de produs și includ TVA. Se aplică prețul afișat la momentul trimiterii comenzii.</p>
 <h2>3. Procesul de comandă</h2>
 <p>Cumpărătorul plasează o comandă completând formularul de pe site. Comanda este confirmată telefonic în 24 de ore lucrătoare de către unul dintre operatorii noștri. Confirmarea telefonică este o parte integrantă a procesului de cumpărare.</p>
 <h2>4. Plată — Ramburs la livrare</h2>
@@ -50,12 +53,10 @@
 <h2>7. Garanția legală de conformitate</h2>
 <p>Produsele sunt acoperite de garanția legală de conformitate de 24 de luni prevăzută de articolele 128 și următoarele din Codul Consumatorului italian. Garantia acopera defectele de conformitate existente la momentul livrarii.</p>
 <h2>8. Limitarea răspunderii</h2>
-<p>CAPITALADV S.R.L. nu este răspunzătoare pentru daunele rezultate din utilizarea necorespunzătoare a produselor, modificările efectuate de Cumpărător sau nerespectarea instrucțiunilor de utilizare. Răspunderea Vânzătorului este în orice caz limitată la valoarea comenzii.</p>
+<p>CAPITALADV S.R.L. nu răspunde pentru daunele cauzate de utilizarea necorespunzătoare, de modificările făcute de Cumpărător sau de nerespectarea instrucțiunilor de utilizare. Nimic din acești termeni nu limitează răspunderea Vânzătorului atunci când legea nu permite, nici drepturile legale ale consumatorului.</p>
 <h2>9. Legea aplicabilă și jurisdicția</h2>
-<p>Acești termeni sunt guvernați de legea italiană. Pentru consumatori, instanța competentă este cea de la locul de reședință sau domiciliu al consumatorului. Pentru toate celelalte litigii, jurisdicția exclusivă este Tribunalul din Trento.</p>
-<h2>10. Soluționarea online a litigiilor (ODR)</h2>
-<p>În conformitate cu Regulamentul (UE) 524/2013, vă informăm că puteți accesa platforma europeană de soluționare online a litigiilor (ODR) la: ec.europa.eu/consumers/odr .</p>
-<h2>11. Contact</h2>
+<p>Acești termeni sunt guvernați de legea italiană; consumatorul păstrează și protecția normelor imperative din țara sa de reședință. Pentru consumatori, competentă este instanța de la domiciliul sau reședința acestora. Pentru celelalte litigii, competența exclusivă aparține instanței din Milano.</p>
+<h2>10. Contact</h2>
 <p>Pentru orice întrebare: info@kivopick.com</p>
 </div>
 </main>

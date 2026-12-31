@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -24,11 +26,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'bg', COOKIE_TEXT: 'Използваме технически бисквитки и бисквитки на трети страни.', COOKIE_ACCEPT: 'Приемам', COOKIE_LEARN: 'Научете повече' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/bg/">Начало</a></nav>
+<nav class="site-header__nav"><a href="/">Начало</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -40,17 +43,15 @@
 <h2>2. Технически бисквитки (винаги активни)</h2>
 <p>Използваме технически бисквитки, които са от съществено значение за работата на уебсайта (управление на съгласие, сигурност, сесия). Тези бисквитки не изискват съгласие на потребителя съгласно приложимите разпоредби.</p>
 <ul>
-<li>df_cookie_consent — съхранява вашето съгласие за бисквитки (продължителност: 12 месеца)</li>
-<li>df_countdown_end — таймер за промоционална оферта (продължителност: 24 часа)</li>
+<li><strong>df_cookie_consent</strong> — съхранява в браузъра избора Ви за бисквитките (докато изтриете данните за сайта)</li>
+<li><strong>df_gclid, df_utm_source и подобни</strong> — идентификатори от рекламната връзка, пазени в локалната памет на браузъра, за да се свърже поръчката с рекламата (докато изтриете данните за сайта)</li>
 </ul>
 <h2>3. Аналитични и маркетингови бисквитки (изисква се съгласие)</h2>
-<p>Само с вашето изрично съгласие използваме бисквитки на трети страни за анализ, маркетинг и ремаркетинг чрез:</p>
+<p>Само ако приемете в банера, използваме рекламни бисквитки на:</p>
 <ul>
-<li>Meta (Facebook) Pixel — за измерване на ефективността на нашите рекламни кампании и създаване на аудитории за ремаркетинг. Мета политика за поверителност: facebook.com/policy.php</li>
-<li>Google Analytics — за анонимен анализ на трафика. Декларация за поверителност: policies.google.com/privacy</li>
-<li>Google Ads — за проследяване на реализациите и ремаркетинг</li>
+<li><strong>Google Ads</strong> — измерване на реализациите и ремаркетинг. Политика за поверителност: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
 </ul>
-<p>Тези бисквитки се инсталират само след изрично съгласие на потребителя чрез банера за бисквитки, който се появява при първото ви посещение.</p>
+<p>Докато не приемете, не се поставят рекламни бисквитки: тагът на Google работи в режим на съгласие и изпраща само сигнали без бисквитки.</p>
 <h2>4. Как да управляваме бисквитките</h2>
 <p>Можете да приемете или отхвърлите бисквитките чрез банера, показан при първото ви посещение. Можете също да промените предпочитанията си по всяко време чрез настройките на браузъра си:</p>
 <ul>

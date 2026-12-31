@@ -6,6 +6,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -23,12 +25,13 @@
 <link rel="stylesheet" href="/assets/css/home.css">
 <script>window.SITE_CONFIG = { GEO: 'en', COOKIE_TEXT: 'We use technical and third-party cookies.', COOKIE_ACCEPT: 'Accept', COOKIE_LEARN: 'Learn more' };</script>
 <script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 
 <header class="site-header"><div class="site-header__inner">
   <a href="/" class="site-logo"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-  <nav class="site-header__nav"><a href="/en/">Home</a></nav>
+  <nav class="site-header__nav"><a href="/">Home</a></nav>
 </div></header>
 
 <main class="policy-page">
@@ -41,7 +44,7 @@
     <p>CAPITALADV S.R.L. — Registered office: Corso Buenos Aires 64, 20124 Milano, Italia. Email: <a href="mailto:info@kivopick.com">info@kivopick.com</a>.</p>
 
     <h2>2. Products and prices</h2>
-    <p>Prices on the website are in Euro and include VAT. Prices are valid at the time the order is placed. The Seller reserves the right to change prices at any time without prior notice; however, the price applied is the one displayed at the moment the order is submitted.</p>
+    <p>Prices are shown in the currency indicated on each product page and include VAT. The price applied is the one displayed when the order is submitted.</p>
 
     <h2>3. Order process</h2>
     <p>The Buyer places an order by completing the form on the website. The order is confirmed by phone within 24 working hours by one of our operators. Phone confirmation is an integral part of the purchase process.</p>
@@ -59,15 +62,13 @@
     <p>Products are covered by the <strong>24-month legal warranty of conformity</strong> provided by Articles 128 and following of the Italian Consumer Code. The warranty covers conformity defects existing at the time of delivery.</p>
 
     <h2>8. Limitation of liability</h2>
-    <p>CAPITALADV S.R.L. is not liable for damages arising from improper use of products, modifications made by the Buyer, or failure to follow the instructions for use. The Seller's liability is in any case limited to the order amount.</p>
+    <p>CAPITALADV S.R.L. is not liable for damage caused by improper use, by modifications made by the Buyer or by failure to follow the instructions for use. Nothing in these terms limits the Seller's liability where it cannot be limited by law, or the consumer's statutory rights.</p>
 
     <h2>9. Governing law and jurisdiction</h2>
-    <p>These terms are governed by Italian law. For consumers, the competent court is that of the consumer's place of residence or domicile. For all other disputes, the exclusive jurisdiction is the <strong>Court of Trento</strong>.</p>
+    <p>These terms are governed by Italian law; consumers also keep the protection of the mandatory rules of their country of residence. For consumers, the competent court is that of their place of residence or domicile. For all other disputes, the Court of Milan has exclusive jurisdiction.</p>
 
-    <h2>10. Online Dispute Resolution (ODR)</h2>
-    <p>In compliance with Regulation (EU) 524/2013, we inform you that you may access the European Online Dispute Resolution (ODR) platform at: <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">ec.europa.eu/consumers/odr</a>.</p>
 
-    <h2>11. Contact</h2>
+    <h2>10. Contact</h2>
     <p>For any inquiry: <a href="mailto:info@kivopick.com">info@kivopick.com</a></p>
   </div>
 </main>

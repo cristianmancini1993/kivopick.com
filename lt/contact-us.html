@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -54,6 +56,7 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 </script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
@@ -63,18 +66,17 @@ document.addEventListener('DOMContentLoaded', function () {
 <main class="policy-page">
 <div class="container policy-page__inner">
 <h1>Susisiekite su mumis</h1>
-<p class="policy-page__updated">Reikia pagalbos dėl užsakymo, pristatymo ar pinigų grąžinimo? Parašykite mums – darbo dienomis paprastai atsakome per 1 valandą.</p>
+<p class="policy-page__updated">Reikia pagalbos dėl užsakymo, pristatymo ar pinigų grąžinimo? Parašykite mums el. paštu.</p>
 <div class="contact-grid">
 <div class="contact-card">
 <div class="contact-card__icon">📧</div>
 <h3>El. paštas</h3>
 <p>Kilus klausimams rašykite adresu:</p>
 <p>info@kivopick.com</p>
-<p style="font-size:0.875rem">Darbo dienomis atsakome per 1 val., savaitgaliais – per 24 val.</p>
 </div>
 <div class="contact-card">
 <div class="contact-card__icon">🕒</div>
-<h3>Skambučių centro darbo valandos</h3>
+<h3>Klientų aptarnavimo laikas</h3>
 <p style="margin-bottom:0.25rem">Pirmadienis–penktadienis: 09:00–19:00 CET</p>
 <p style="margin-bottom:0.25rem">Šeštadienis: 09:00 – 13:00 CET</p>
 <p>Sekmadienis: uždaryta</p>
@@ -84,12 +86,6 @@ document.addEventListener('DOMContentLoaded', function () {
 <h3>Būstinė</h3>
 <p>CAPITALADV S.R.L.</p>
 <p>Corso Buenos Aires 64, 20124 Milano, Italia</p>
-</div>
-<div class="contact-card">
-<div class="contact-card__icon">💬</div>
-<h3>Dažnai užduodami klausimai</h3>
-<p>Prieš kreipdamiesi, peržiūrėkite DUK – galite iš karto rasti atsakymą:</p>
-<p>Eikite į DUK →</p>
 </div>
 </div>
 <form class="contact-form" id="contact-form" novalidate="">

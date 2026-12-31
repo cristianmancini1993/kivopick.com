@@ -6,14 +6,16 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Signalix™ — Vnitřní digitální TV anténa | Sledujte bez měsíčních poplatků</title>
-<meta name="description" content="Signalix™: vnitřní digitální TV anténa. Připojí se k jakékoli televizi za 60 sekund, tisíce kanálů, bez předplatného, bez dekodéru, bez měsíčních poplatků. Dobírka, doprava zdarma 24/48 h.">
+<title>Signalix™ — Vnitřní digitální TV anténa | Bez předplatného</title>
+<meta name="description" content="Signalix™: vnitřní digitální TV anténa. Přijímá volně dostupné pozemní digitální kanály ve vaší oblasti. Dobírka, doprava zdarma 24/48 h.">
 <meta name="contact" content="info@kivopick.com">
 <meta name="theme-color" content="#14181f">
 <link rel="canonical" href="https://kivopick.com/cz/signalix-359/landing.html">
@@ -50,6 +52,7 @@ window.SITE_CONFIG = {
 <script src="/assets/js/tracking.js" defer></script>
 <script src="/assets/js/main.js" defer></script>
 <script src="/assets/js/form-handler.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 
@@ -60,8 +63,8 @@ window.SITE_CONFIG = {
 <section class="hero wrap">
   <div class="hero-copy">
     <span class="gift-strip">🚚 Rychlé doručení do 24/48 hodin + Záruka spokojenosti</span>
-    <h1>Přestaňte utrácet za předplatné: sledujte TV <span class="hl">bez měsíčních poplatků</span> — Signalix™ je připraven za <span class="hl">60 sekund</span></h1>
-    <p class="lead"><strong>Signalix™</strong> automaticky najde dostupný signál, připojí se k jakékoli televizi za méně než minutu a dá vám přístup k <strong>tisícům kanálů</strong> — bez předplatného, bez dekodéru, bez měsíčních poplatků. Platíte až při doručení.</p>
+    <h1>Přestaňte utrácet za předplatné: sledujte TV <span class="hl">bez předplatného</span> — Signalix™ je připraven za <span class="hl">60 sekund</span></h1>
+    <p class="lead"><strong>Signalix™</strong> se připojí k televizi a automatickým laděním najde volně dostupné pozemní digitální kanály ve vaší oblasti, bez předplatného. Platíte až při doručení.</p>
     <div class="hero-image hero-image-mobile-only">
       <img decoding="async" src="/assets/img/products/signalix/hero.png" alt="Kompletní sada vnitřní digitální TV antény Signalix™" width="560" height="560" loading="eager" fetchpriority="high">
     </div>
@@ -78,8 +81,8 @@ window.SITE_CONFIG = {
 
 <div class="wrap">
   <div class="feature-row">
-    <div class="feature-item"><div class="ico">📡</div><h4>Žádné měsíční poplatky</h4><p>Jeden nákup, žádná předplatná</p></div>
-    <div class="feature-item"><div class="ico">📺</div><h4>Funguje s každou TV</h4><p>I se staršími modely</p></div>
+    <div class="feature-item"><div class="ico">📡</div><h4>Žádné předplatné</h4><p>Jeden nákup pro volně šířené kanály</p></div>
+    <div class="feature-item"><div class="ico">📺</div><h4>TV s DVB-T2</h4><p>Potřebný je anténní vstup</p></div>
     <div class="feature-item"><div class="ico">⚡</div><h4>Připraveno za 60 sekund</h4><p>Zapojte a sledujte</p></div>
     <div class="feature-item"><div class="ico">💳</div><h4>Platba na dobírku</h4><p>Pohodlně, bezpečně, bez zálohy</p></div>
   </div>
@@ -116,13 +119,11 @@ window.SITE_CONFIG = {
 
 <section class="why-block wrap">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-1.png" alt="Signalix™: jeden nákup, žádné měsíční TV poplatky" loading="lazy"></div>
     <div>
-      <div class="num-eyebrow">01 — Jeden nákup, žádné měsíční poplatky</div>
-      <h3>Ušetřete tisíce korun každý rok</h3>
-      <div class="tag-row"><span class="tag">Bez předplatného</span><span class="tag">Bez automatického obnovení</span><span class="tag">Zaplatíte jednou</span></div>
-      <p>Každý měsíc platíte za TV předplatné, streamovací platformy, dekodéry a skryté náklady, které zatěžují rozpočet. S <strong>Signalix™</strong> to vše odstraníte jediným nákupem.</p>
-      <p class="italic">Užívejte si sport, filmy, seriály a zprávy bez měsíčních poplatků. Zaplaťte jednou a začněte ihned šetřit.</p>
+      <div class="num-eyebrow">01 — Jeden nákup, žádné předplatné</div>
+      <h3>Jedna anténa na volně šířené kanály</h3>
+      <p>Volně dostupné pozemní digitální kanály lze sledovat bez předplatného. <strong>Signalix™</strong> je vnitřní anténa, kterou koupíte jednou.</p>
+      <p class="italic">Neumožňuje přístup k placené televizi ani streamovacím službám.</p>
     </div>
   </div>
 </section>
@@ -133,21 +134,19 @@ window.SITE_CONFIG = {
     <div>
       <div class="num-eyebrow">02 — Připraveno za 60 sekund</div>
       <h3>Zapojte, počkejte 60 sekund, sledujte</h3>
-      <div class="tag-row"><span class="tag">60 sekund</span><span class="tag">Jakákoli TV</span><span class="tag">Automatické ladění</span></div>
-      <p>Zapomeňte na složité instalace, techniky a drahé vybavení. <strong>Signalix™</strong> se připojí k téměř každé televizi a automaticky vyhledá dostupné kanály.</p>
-      <p class="italic">I starší televize mohou znovu přijímat signál během několika okamžiků. Zapojte ho a nechte ho udělat zbytek.</p>
+      <div class="tag-row"><span class="tag">60 sekund</span><span class="tag">Anténní vstup</span><span class="tag">Automatické ladění</span></div>
+      <p><strong>Signalix™</strong>: Potřebujete televizor s tunerem DVB-T2 a anténním vstupem. Starší televizory potřebují DVB-T2 set-top box (není součástí).</p>
     </div>
   </div>
 </section>
 
 <section class="why-block wrap" style="border-bottom:none;">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-3.png" alt="Signalix™ stabilní příjem ve venkovských a horských oblastech" loading="lazy"></div>
+    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-3.png" alt="Příjem závisí na pokrytí ve vaší oblasti" loading="lazy"></div>
     <div>
-      <div class="num-eyebrow">03 — Silný signál i tam, kde je pokrytí slabé</div>
-      <h3>Výkonný příjem na venkově, na pobřeží i v horách</h3>
-      <div class="tag-row"><span class="tag">Slabé pokrytí</span><span class="tag">Až 4K</span><span class="tag">Přenosné</span></div>
-      <p>Žijete tam, kde signál často mizí nebo výpadává? <strong>Signalix™</strong> je navržen pro stabilní a spolehlivý příjem i ve venkovských oblastech, na pobřeží, v horách nebo daleko od velkých měst. Užívejte si ostrý obraz, plynulé přehrávání a kvalitu až <strong>4K</strong> — bez přerušení oblíbených pořadů, filmů a sportu.</p>
+      <div class="num-eyebrow">03 — Vnitřní</div>
+      <h3>Příjem závisí na pokrytí ve vaší oblasti</h3>
+      <p>Jde o vnitřní anténu, takže počet kanálů a kvalita signálu závisí na vzdálenosti od vysílače, překážkách a umístění v bytě. Zkuste ji dát blízko okna.</p>
       <p class="italic">Lehké a přenosné: používejte ho doma, v karavanu, na dovolené nebo kdekoli máte televizi.</p>
     </div>
   </div>
@@ -158,13 +157,12 @@ window.SITE_CONFIG = {
   <h2>Signalix™ vs měsíční TV předplatné</h2>
   <table>
     <tr><th></th><th>Kabel / satelit / streaming</th><th class="highlight">Signalix™</th></tr>
-    <tr><td>Měsíční náklady</td><td>Opakované platby a automatické obnovení</td><td class="win">Jeden nákup, žádné měsíční poplatky</td></tr>
+    <tr><td>Měsíční náklady</td><td>Opakované platby a automatické obnovení</td><td class="win">Jeden nákup, žádné předplatné</td></tr>
     <tr><td>Instalace</td><td>Technik, dekodér, smlouvy</td><td class="win">Připraveno za 60 sekund</td></tr>
-    <tr><td>Kompatibilita</td><td>Často potřebujete novou TV nebo dekodér</td><td class="win">Funguje s téměř každou TV</td></tr>
-    <tr><td>Pokrytí</td><td>Slabé na venkově / v horách</td><td class="win">Navrženo pro oblasti se slabým signálem</td></tr>
-    <tr><td>Kanály</td><td>Omezené vaším tarifem</td><td class="win">Tisíce volně vysílaných kanálů</td></tr>
+    <tr><td>Kompatibilita</td><td>Často potřebujete novou TV nebo dekodér</td><td class="win">TV s DVB-T2 nebo se set-top boxem</td></tr>
+    <tr><td>Pokrytí</td><td>Závisí na službě</td><td class="win">Závisí na pokrytí pozemního vysílání</td></tr>
+    <tr><td>Kanály</td><td>Omezené tarifem</td><td class="win">Volné kanály dostupné ve vaší oblasti</td></tr>
     <tr><td>Přenosnost</td><td>Pevně doma</td><td class="win">Domov, karavan, dovolená</td></tr>
-    <tr><td>Cena</td><td>4.863,33 Kč</td><td class="win">Pouze 1.459,00 Kč</td></tr>
   </table>
 </section>
 
@@ -183,11 +181,12 @@ window.SITE_CONFIG = {
         </div>
       <ul>
         <li><strong>1× Signalix</strong> digitální TV anténa pro okamžitý přístup ke kanálům</li>
-        <li>Funguje s téměř každou televizí včetně starších modelů</li>
-        <li>Připraveno k použití za 60 sekund — bez dekodéru</li>
+        <li>Zesilovač signálu s napájecím kabelem USB, koaxiální kabel a adaptér</li>
+        <li>Pro televizory s tunerem DVB-T2 a anténním vstupem</li>
+        <li>Připravena v několika krocích</li>
         <li>Lehké a přenosné: domov, karavan nebo dovolená</li>
         <li>Návod v češtině</li>
-        <li>Záruka 2 roky · 30 dní spokojenosti nebo vrácení · Doprava 24/48 h na dobírku</li>
+        <li>Záruka 2 roky · 30 dní spokojenosti nebo vrácení · Doprava 24/48 h na dobírku (vrácení hradí zákazník)</li>
       </ul>
       <a href="#order-form" class="cta-btn">OBJEDNAT NYNÍ! →</a>
     </div>
@@ -199,15 +198,15 @@ window.SITE_CONFIG = {
     <h2>Často kladené otázky</h2>
   </div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Potřebuje Signalix instalaci nebo dekodér?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Ne. Zapojíte ho do televize, počkáte asi 60 sekund a automaticky vyhledá dostupné kanály. Bez dekodéru, bez technika, bez předplatného. Objednávky zpracováváme do 24–48 hodin.</p></div></div>
+    <div class="faq-a"><p>Zapojte ji do anténního vstupu televizoru a spusťte automatické ladění. Televizor bez tuneru DVB-T2 potřebuje set-top box (není součástí).</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Funguje i se staršími televizemi?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Ano. Signalix™ se připojí k téměř každé televizi — včetně starších modelů, které mají problém s moderním digitálním signálem.</p></div></div>
-  <div class="faq-item"><button class="faq-q" type="button"><span>Bude fungovat na venkově nebo v horách?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Ano. Přijímač je navržen tak, aby zachytil signál i ve venkovských, pobřežních, horských nebo slabě pokrytých oblastech, s ostrým obrazem až do 4K.</p></div></div>
+    <div class="faq-a"><p>Jen pokud mají tuner DVB-T2. Starší televizory potřebují DVB-T2 set-top box, který není součástí balení.</p></div></div>
+  <div class="faq-item"><button class="faq-q" type="button"><span>Funguje na venkově nebo v horách?</span><span class="arrow">▾</span></button>
+    <div class="faq-a"><p>Záleží na pokrytí pozemního digitálního vysílání na vaší adrese. Kde je signál velmi slabý nebo chybí, vnitřní anténa nemusí stačit.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Mohu platit na dobírku?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Ano. Platíte kurýrovi, až produkt dorazí — bez online platby. Připravte si <strong>1.459,00 Kč</strong>.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Co když nebudu spokojen?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Máte 30 dní spokojenosti nebo vrácení a 2 roky záruky na výrobní vady. Zákaznická podpora pomůže s vrácením. Potřebujete pomoc před objednávkou nebo po ní? Kontaktujte nás kdykoli.</p></div></div>
+    <div class="faq-a"><p>Máte 30 dní spokojenosti nebo vrácení a 2 roky záruky na výrobní vady. Zákaznická podpora pomůže s vrácením. Potřebujete pomoc před objednávkou nebo po ní? Kontaktujte nás kdykoli. Náklady na vrácení hradí zákazník, s výjimkou vadného nebo chybně zaslaného zboží.</p></div></div>
 </section>
 
 <footer class="site-footer">

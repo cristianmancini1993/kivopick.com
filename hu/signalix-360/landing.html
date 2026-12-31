@@ -6,14 +6,16 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Signalix™ — Beltéri digitális TV-antenna | Nézzen havidíj nélkül</title>
-<meta name="description" content="Signalix™: beltéri digitális TV-antenna. Bármely tévéhez csatlakozik 60 másodperc alatt, több ezer csatorna, előfizetés, dekóder és havidíj nélkül. Utánvét, ingyenes 24/48 órás szállítás.">
+<title>Signalix™ — Beltéri digitális TV-antenna | Előfizetés nélkül</title>
+<meta name="description" content="Signalix™: beltéri digitális TV antenna. A környékén elérhető, ingyenesen fogható földfelszíni digitális csatornákat veszi. Utánvét, ingyenes szállítás 24/48 óra.">
 <meta name="contact" content="info@kivopick.com">
 <meta name="theme-color" content="#14181f">
 <link rel="canonical" href="https://kivopick.com/hu/signalix-360/landing.html">
@@ -50,6 +52,7 @@ window.SITE_CONFIG = {
 <script src="/assets/js/tracking.js" defer></script>
 <script src="/assets/js/main.js" defer></script>
 <script src="/assets/js/form-handler.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 
@@ -60,8 +63,8 @@ window.SITE_CONFIG = {
 <section class="hero wrap">
   <div class="hero-copy">
     <span class="gift-strip">🚚 Gyors szállítás 24/48 órán belül + Elégedettségi garancia</span>
-    <h1>Ne költsön feleslegesen előfizetésekre: nézze a TV-t <span class="hl">havidíj nélkül</span> — a Signalix™ <span class="hl">60 másodperc</span> alatt készen áll</h1>
-    <p class="lead">A <strong>Signalix™</strong> automatikusan megtalálja az elérhető jelet, kevesebb mint egy perc alatt csatlakozik bármely tévéhez, és <strong>több ezer csatornához</strong> ad hozzáférést — előfizetés, dekóder és havidíj nélkül. Csak átvételkor fizet.</p>
+    <h1>Ne költsön feleslegesen előfizetésekre: nézze a TV-t <span class="hl">előfizetés nélkül</span> — a Signalix™ <span class="hl">60 másodperc</span> alatt készen áll</h1>
+    <p class="lead">A <strong>Signalix™</strong> a televízióhoz csatlakozik, és automatikus kereséssel megtalálja a környékén ingyenesen fogható földfelszíni digitális csatornákat, előfizetés nélkül. Csak átvételkor fizet.</p>
     <div class="hero-image hero-image-mobile-only">
       <img decoding="async" src="/assets/img/products/signalix/hero.png" alt="Signalix™ beltéri digitális TV-antenna készlet" width="560" height="560" loading="eager" fetchpriority="high">
     </div>
@@ -78,8 +81,8 @@ window.SITE_CONFIG = {
 
 <div class="wrap">
   <div class="feature-row">
-    <div class="feature-item"><div class="ico">📡</div><h4>Nincs havidíj</h4><p>Egy vásárlás, semmi előfizetés</p></div>
-    <div class="feature-item"><div class="ico">📺</div><h4>Bármely tévével működik</h4><p>Még a régebbi modellekkel is</p></div>
+    <div class="feature-item"><div class="ico">📡</div><h4>Nincs előfizetés</h4><p>Egyszeri vásárlás a szabad csatornákhoz</p></div>
+    <div class="feature-item"><div class="ico">📺</div><h4>DVB-T2 tévékhez</h4><p>Antennabemenet szükséges</p></div>
     <div class="feature-item"><div class="ico">⚡</div><h4>60 másodperc alatt kész</h4><p>Csatlakoztassa és nézze</p></div>
     <div class="feature-item"><div class="ico">💳</div><h4>Utánvét</h4><p>Kényelmes, biztonságos, előleg nélkül</p></div>
   </div>
@@ -116,13 +119,11 @@ window.SITE_CONFIG = {
 
 <section class="why-block wrap">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-1.png" alt="Signalix™: egy vásárlás, havidíj nélkül" loading="lazy"></div>
     <div>
-      <div class="num-eyebrow">01 — Egy vásárlás, nincs havidíj</div>
-      <h3>Spóroljon évente több ezer forintot</h3>
-      <div class="tag-row"><span class="tag">Nincs előfizetés</span><span class="tag">Nincs automatikus megújítás</span><span class="tag">Egyszer fizet</span></div>
-      <p>Minden hónapban TV-előfizetéseket, streaming platformokat, dekódereket és rejtett költségeket fizet, amelyek felemésztik a keretet. A <strong>Signalix™</strong> mindezt egyetlen vásárlással kiváltja.</p>
-      <p class="italic">Élvezze a sportot, filmeket, sorozatokat és híreket havidíj nélkül. Fizessen egyszer, és azonnal spórolni kezd.</p>
+      <div class="num-eyebrow">01 — Egyszeri vásárlás, előfizetés nélkül</div>
+      <h3>Egy antenna a szabadon fogható csatornákhoz</h3>
+      <p>A szabadon fogható földfelszíni digitális csatornák előfizetés nélkül nézhetők. A <strong>Signalix™</strong> beltéri antenna, amelyet egyszer kell megvenni.</p>
+      <p class="italic">Nem ad hozzáférést fizetős tévéhez vagy streaming szolgáltatásokhoz.</p>
     </div>
   </div>
 </section>
@@ -133,21 +134,19 @@ window.SITE_CONFIG = {
     <div>
       <div class="num-eyebrow">02 — 60 másodperc alatt kész</div>
       <h3>Csatlakoztassa, várjon 60 másodpercet, nézze</h3>
-      <div class="tag-row"><span class="tag">60 másodperc</span><span class="tag">Bármely TV</span><span class="tag">Automatikus keresés</span></div>
-      <p>Felejtse el a bonyolult telepítést, a szerelőt és a drága eszközöket. A <strong>Signalix™</strong> szinte bármely tévéhez csatlakozik, és automatikusan megkeresi az elérhető csatornákat.</p>
-      <p class="italic">Még a régebbi tévék is néhány perc alatt újra jelet kaphatnak. Csatlakoztassa, a többit hagyja rá.</p>
+      <div class="tag-row"><span class="tag">60 másodperc</span><span class="tag">Antennabemenet</span><span class="tag">Automatikus keresés</span></div>
+      <p><strong>Signalix™</strong>: DVB-T2 tunerrel és antennabemenettel rendelkező tévé szükséges. A régebbi tévékhez DVB-T2 beltéri egység kell (nem tartozék).</p>
     </div>
   </div>
 </section>
 
 <section class="why-block wrap" style="border-bottom:none;">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-3.png" alt="Signalix™ stabil vétel vidéken és hegyvidéken" loading="lazy"></div>
+    <div class="why-img"><img decoding="async" src="/assets/img/products/signalix/desc-3.png" alt="A vétel a környék lefedettségétől függ" loading="lazy"></div>
     <div>
-      <div class="num-eyebrow">03 — Erős jel ott is, ahol gyenge a lefedettség</div>
-      <h3>Erős vétel vidéken, a parton és a hegyekben</h3>
-      <div class="tag-row"><span class="tag">Gyenge lefedettség</span><span class="tag">Akár 4K</span><span class="tag">Hordozható</span></div>
-      <p>Olyan helyen él, ahol a jel gyakran eltűnik vagy megszakad? A <strong>Signalix™</strong> stabil, megbízható vételre készült vidéken, a tengerparton, a hegyekben vagy a nagyvárosoktól távol is. Élvezze a tiszta képet, a folyamatos lejátszást és akár <strong>4K</strong> minőséget — megszakítás nélkül a kedvenc műsorok, filmek és sportesemények alatt.</p>
+      <div class="num-eyebrow">03 — Beltéri</div>
+      <h3>A vétel a környék lefedettségétől függ</h3>
+      <p>Mivel beltéri antennáról van szó, a fogható csatornák száma és a jel minősége az adótoronytól mért távolságtól, az akadályoktól és a lakáson belüli helyzettől függ. Próbálja ablak közelébe tenni.</p>
       <p class="italic">Könnyű és hordozható: használja otthon, lakókocsiban, nyaraláskor vagy bárhol, ahol van tévé.</p>
     </div>
   </div>
@@ -158,13 +157,12 @@ window.SITE_CONFIG = {
   <h2>Signalix™ vs havi TV-előfizetések</h2>
   <table>
     <tr><th></th><th>Kábel / műhold / streaming</th><th class="highlight">Signalix™</th></tr>
-    <tr><td>Havi költség</td><td>Ismétlődő számlák és automatikus megújítás</td><td class="win">Egy vásárlás, nincs havidíj</td></tr>
+    <tr><td>Havi költség</td><td>Ismétlődő számlák és automatikus megújítás</td><td class="win">Egyszeri vásárlás, előfizetés nélkül</td></tr>
     <tr><td>Telepítés</td><td>Szerelő, dekóder, szerződések</td><td class="win">60 másodperc alatt kész</td></tr>
-    <tr><td>Kompatibilitás</td><td>Gyakran új tévé vagy dekóder kell</td><td class="win">Szinte bármely tévével működik</td></tr>
-    <tr><td>Lefedettség</td><td>Gyenge vidéken / hegyvidéken</td><td class="win">Gyenge jelű területekre tervezve</td></tr>
-    <tr><td>Csatornák</td><td>A csomagja korlátozza</td><td class="win">Több ezer ingyenes csatorna</td></tr>
+    <tr><td>Kompatibilitás</td><td>Gyakran új tévé vagy dekóder kell</td><td class="win">DVB-T2 tévé vagy beltéri egység</td></tr>
+    <tr><td>Lefedettség</td><td>A szolgáltatástól függ</td><td class="win">A földfelszíni lefedettségtől függ</td></tr>
+    <tr><td>Csatornák</td><td>A csomag korlátozza</td><td class="win">A környéken szabadon fogható csatornák</td></tr>
     <tr><td>Hordozhatóság</td><td>Otthon rögzített</td><td class="win">Otthon, lakókocsi, nyaralás</td></tr>
-    <tr><td>Ár</td><td>73.330 Ft</td><td class="win">Csak 21.999 Ft</td></tr>
   </table>
 </section>
 
@@ -183,11 +181,12 @@ window.SITE_CONFIG = {
         </div>
       <ul>
         <li><strong>1× Signalix</strong> digitális TV-antenna azonnali csatornaeléréshez</li>
-        <li>Szinte minden tévével működik, a régebbi modellekkel is</li>
-        <li>60 másodperc alatt használható — dekóder nélkül</li>
+        <li>Jelerősítő USB-tápkábellel, koaxiális kábel és adapter</li>
+        <li>DVB-T2 tuneres, antennabemenetes tévékhez</li>
+        <li>Néhány lépésben üzembe helyezhető</li>
         <li>Könnyű és hordozható: otthon, lakókocsi vagy nyaralás</li>
         <li>Magyar nyelvű útmutató</li>
-        <li>2 év garancia · 30 napos elégedettségi garancia · 24/48 órás utánvétes szállítás</li>
+        <li>2 év garancia · 30 napos elégedettségi garancia · 24/48 órás utánvétes szállítás (a visszaküldés a vásárlót terheli)</li>
       </ul>
       <a href="#order-form" class="cta-btn">RENDELJE MEG MOST! →</a>
     </div>
@@ -199,15 +198,15 @@ window.SITE_CONFIG = {
     <h2>Gyakori kérdések</h2>
   </div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Szükséges a Signalixhez telepítés vagy dekóder?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Nem. Csatlakoztassa a tévéhez, várjon körülbelül 60 másodpercet, és automatikusan megkeresi az elérhető csatornákat. Nincs dekóder, nincs szerelő, nincs előfizetés. A rendeléseket 24–48 órán belül feldolgozzuk.</p></div></div>
+    <div class="faq-a"><p>Csatlakoztassa a tévé antennabemenetéhez, és indítsa el az automatikus keresést. DVB-T2 tuner nélküli tévéhez beltéri egység kell (nem tartozék).</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Működik régebbi tévékkel is?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Igen. A Signalix™ szinte bármely tévéhez csatlakozik — a régebbi modellekhez is, amelyeknek gondot okoz a modern digitális jel.</p></div></div>
+    <div class="faq-a"><p>Csak ha van bennük DVB-T2 tuner. A régebbi tévékhez DVB-T2 beltéri egység kell, amely nem tartozék.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Működik vidéken vagy hegyvidéken?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>Igen. A vevőegység úgy készült, hogy a jelet vidéken, a parton, a hegyekben vagy gyengén lefedett területeken is fogja, tiszta, akár 4K képpel.</p></div></div>
+    <div class="faq-a"><p>A címén elérhető földfelszíni digitális lefedettségtől függ. Ahol a jel nagyon gyenge vagy nincs, a beltéri antenna nem biztos, hogy elegendő.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Fizethetek utánvéttel?</span><span class="arrow">▾</span></button>
     <div class="faq-a"><p>Igen. A futárnak fizet, amikor a termék megérkezik — nincs online fizetés. Tartson készen <strong>21.999 Ft</strong>-t.</p></div></div>
   <div class="faq-item"><button class="faq-q" type="button"><span>Mi van, ha nem vagyok elégedett?</span><span class="arrow">▾</span></button>
-    <div class="faq-a"><p>30 napos elégedettségi garancia és 2 év gyártási hibára vonatkozó jótállás. Az ügyfélszolgálat segít a visszaküldésben. Segítség kell rendelés előtt vagy után? Keressen minket bármikor.</p></div></div>
+    <div class="faq-a"><p>30 napos elégedettségi garancia és 2 év gyártási hibára vonatkozó jótállás. Az ügyfélszolgálat segít a visszaküldésben. Segítség kell rendelés előtt vagy után? Keressen minket bármikor. A visszaküldés költsége a vásárlót terheli, kivéve hibás vagy tévesen küldött termék esetén.</p></div></div>
 </section>
 
 <footer class="site-footer">

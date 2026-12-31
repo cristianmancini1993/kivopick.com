@@ -6,13 +6,15 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
   gtag('config', 'AW-18412106936');
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Trimmer X9 PRO™ — Akumulátorový křovinořez dnes</title>
-<meta name="description" content="Trimmer X9 PRO™: 300 m² zahrady na jedno nabití. Bezkartáčový motor, 2 baterie, 4 čepele. Platba na dobírku, doprava 24/48h. Dnes za 1 899 Kč.">
+<title>Trimmer X9 PRO™ — Akumulátorový křovinořez</title>
+<meta name="description" content="Trimmer X9 PRO™: Upravená zahrada bez benzínu. Bezkartáčový motor, 2 baterie, 4 čepele. Platba na dobírku, doprava 24/48h.">
 <meta name="contact" content="info@kivopick.com">
 <meta name="theme-color" content="#007e41">
 <link rel="canonical" href="https://kivopick.com/cz/trimmer-x9-pro/landing.html">
@@ -26,12 +28,12 @@
 <link rel="alternate" hreflang="x-default" href="https://kivopick.com/cz/trimmer-x9-pro/landing.html">
 <meta property="og:type" content="product">
 <meta property="og:title" content="Trimmer X9 PRO™">
-<meta property="og:description" content="300 m² zahrady na jedno nabití. Kompletní sada za 1 899 Kč, platba na dobírku.">
-<meta property="og:image" content="https://kivopick.com/assets/img/products/trimmer-x9-pro/hero.webp">
+<meta property="og:description" content="Upravená zahrada bez benzínu. Kompletní sada za 1 899 Kč, platba na dobírku.">
+<meta property="og:image" content="https://kivopick.com/assets/img/products/trimmer-x9-pro/benefit-1.webp">
 <meta property="og:url" content="https://kivopick.com/cz/trimmer-x9-pro/landing.html">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="preload" as="image" type="image/webp" href="/assets/img/products/trimmer-x9-pro/hero.webp" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="/assets/img/products/trimmer-x9-pro/benefit-1.webp" fetchpriority="high">
 <link rel="stylesheet" href="/assets/css/variables.css">
 <link rel="stylesheet" href="/assets/css/reset.css">
 <link rel="stylesheet" href="/assets/css/components.css">
@@ -41,8 +43,8 @@
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Trimmer X9 PRO",
-  "image": "https://kivopick.com/assets/img/products/trimmer-x9-pro/hero.webp",
-  "description": "Akumulátorový křovinořez s bezkartáčovým motorem, dvěma bateriemi, 4 vyměnitelnými čepelemi, 1,2 kg. Platba na dobírku.",
+  "image": "https://kivopick.com/assets/img/products/trimmer-x9-pro/benefit-1.webp",
+  "description": "Akumulátorový křovinořez s bezkartáčovým motorem, dvěma bateriemi, 4 vyměnitelnými čepelemi. Platba na dobírku.",
   "brand": { "@type": "Brand", "name": "Trimmer X9 PRO" },
   "offers": {
     "@type": "Offer",
@@ -77,12 +79,12 @@ window.SITE_CONFIG = {
 <script src="/assets/js/tracking.js" defer></script>
 <script src="/assets/js/main.js" defer></script>
 <script src="/assets/js/form-handler.js" defer></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body class="x9-page">
 
 
 <main>
-<div class="gsx-annbar">DNES SLEVĚNO O 50 %</div>
 
 <section class="trim-hero">
   <div class="trim-hero__wrap">
@@ -93,77 +95,59 @@ window.SITE_CONFIG = {
       </div>
 
       <h1>
-        300 m² zahrady na jedno nabití.
+        Upravená zahrada bez benzínu.
         <span class="trim-green-highlight">
           Sbohem benzínu, směsi a tahání startovací šňůry.
         </span>
       </h1>
 
       <p class="trim-subtitle">
-        Trimmer X9 PRO™: Seká, zastřihuje a tvaruje s milimetrovou přesností. Zapomeňte na starosti se starým nářadím: při pouhých <b>1,2 kg</b> a síle <b>2 lithium-iontových baterií 60 V</b> je péče o trávník rychlá a lehká. Čistá síla, žádné překážky.
+        Trimmer X9 PRO™: Seká, zastřihuje a tvaruje. Zapomeňte na starosti se starým nářadím: díky síle <b>2 lithium-iontových baterií 21 V</b> je péče o trávník rychlá a lehká. Čistá síla, žádné překážky.
       </p>
 
       <div class="trim-hero__image mobile-only">
-        <img fetchpriority="high" src="/assets/img/products/trimmer-x9-pro/hero.webp" alt="Trimmer X9 PRO kompletní sada" decoding="async" loading="eager" fetchpriority="high" width="900" height="900">
+        <img fetchpriority="high" src="/assets/img/products/trimmer-x9-pro/benefit-1.webp" alt="Trimmer X9 PRO při práci na zahradě" decoding="async" loading="eager" fetchpriority="high" width="900" height="900">
       </div>
 
       <div class="c4x-price-box">
         <div class="c4x-price-top">
-          <div class="c4x-sale-badge">-50%</div>
 
           <div class="c4x-price-content">
             <div class="c4x-price-row">
               <span class="c4x-new-price">1 899 Kč</span>
-              <span class="c4x-old-price">3 798 Kč</span>
             </div>
           </div>
         </div>
 
-        <div class="c4x-stock-bar">
-          <div class="c4x-stock-bar-fill"></div>
-        </div>
-        <div class="c4x-stock-text">🔥 Pouze <strong>7 kusů</strong> zbývá za tuto cenu</div>
       </div>
 
       <ul class="trim-benefits">
         <li>
           <span>🔋</span>
           <div>
-            <strong>2 baterie zdarma = práce bez přestávek.</strong>
-            Jedna v provozu, druhá se nabíjí. Nikdy se nezastavíte uprostřed zahrady s vybitou baterií.
-          </div>
+            <strong>2 baterie v sadě = práce bez přestávek.</strong> Zatímco jedna baterie pracuje, druhá se může nabíjet.</div>
         </li>
 
         <li>
           <span>⚙️</span>
           <div>
-            <strong>Bezkartáčový motor 3500 W — vydrží 3× déle.</strong>
-            Žádné díly, které se opotřebují, žádná údržba, žádný mechanik. Zapnete a funguje roky.
-          </div>
+            <strong>Bezkartáčový motor.</strong> Žádné kartáče k výměně a žádná směs k přípravě.</div>
         </li>
 
         <li>
           <span>🪚</span>
           <div>
-            <strong>Výměna čepele za 10 sekund, bez nářadí.</strong>
+            <strong>Vyměnitelné kotouče.</strong>
             Automatická struna, kotouč 40 zubů, kotouč 3 zuby, multifunkční nůž. Sada na trávu, bodláky, keře i okraje.
           </div>
         </li>
 
-        <li>
-          <span>🔇</span>
-          <div>
-            <strong>Pouze 70 dB hluku.</strong>
-            Benzínový křovinořez má 95–105 dB. Pracujete v sobotu v 8 ráno, aniž byste budili sousedy.
-          </div>
-        </li>
 
         <li>
           <span>💸</span>
           <div>
             <strong>Jedno nabití stojí méně než 4 Kč</strong>
-            Sbohem kanystrům benzínu míchaného s olejem. Úspora za první měsíc pokryje část sady.
-          </div>
+            Sbohem kanystrům benzínu míchaného s olejem.</div>
         </li>
       </ul>
 
@@ -179,7 +163,7 @@ window.SITE_CONFIG = {
     </div>
 
     <div class="trim-hero__image desktop-only">
-      <img fetchpriority="high" src="/assets/img/products/trimmer-x9-pro/hero.webp" alt="Trimmer X9 PRO kompletní sada" decoding="async" loading="eager" fetchpriority="high" width="900" height="900">
+      <img fetchpriority="high" src="/assets/img/products/trimmer-x9-pro/benefit-1.webp" alt="Trimmer X9 PRO při práci na zahradě" decoding="async" loading="eager" fetchpriority="high" width="900" height="900">
     </div>
 
   </div>
@@ -187,7 +171,7 @@ window.SITE_CONFIG = {
 
 <section class="c4x-trust-box">
   <div class="c4x-trust-header">
-    BEZPEČNÝ NÁKUP • EXPRESNÍ DOPRAVA • PLNÁ ZÁRUKA
+    BEZPEČNÝ NÁKUP • EXPRESNÍ DOPRAVA • ZÁRUKA 2 ROKY
   </div>
   <div class="c4x-trust-list">
     <div class="c4x-trust-item">
@@ -207,8 +191,7 @@ window.SITE_CONFIG = {
     <div class="c4x-trust-item">
       <div class="c4x-trust-icon">🔒</div>
       <div class="c4x-trust-text">
-        <strong>Nákup pod ochranou</strong><br>
-        Vaše osobní údaje jsou chráněny na 100 %
+        <strong>Nákup pod ochranou</strong><br> Vaše údaje zpracováváme podle Zásad ochrany osobních údajů
       </div>
     </div>
     <div class="c4x-trust-item">
@@ -221,31 +204,6 @@ window.SITE_CONFIG = {
   </div>
 </section>
 
-<section class="c4x-order-stock-section">
-  <div class="c4x-stock-title">
-    Kusy ještě skladem
-  </div>
-  <div class="c4x-stock-wrap">
-    <div class="c4x-stock-bar-bg">
-      <div class="c4x-stock-bar-fill" style="width:40%;"></div>
-      <div class="c4x-stock-bar-label">
-        POUZE <span>7</span> KUSŮ ZBÝVÁ
-      </div>
-    </div>
-  </div>
-  <div class="c4x-warning-box">
-    <div class="c4x-warning-title">Důležité!</div>
-    <div class="c4x-warning-subtitle">
-      Sklad se rychle vyprazdňuje!
-    </div>
-    <div class="c4x-warning-text">
-      Právě teď má o tento produkt zájem spousta dalších zákazníků: proto dostupné kusy mizí tak rychle.
-    </div>
-    <div class="c4x-warning-text c4x-warning-text-last">
-      Objednejte hned a zajistěte si jeden z posledních kusů za dnešní slevovou cenu.
-    </div>
-  </div>
-</section>
 
 
 <section class="x9-form-section" id="FORM">
@@ -293,16 +251,14 @@ window.SITE_CONFIG = {
         Konečně křovinořez, který vám zjednoduší víkend
       </h2>
 
-      <p>
-        Méně pauz, méně údržby, méně hluku. Jen rychleji posečená zahrada.
-      </p>
+      <p>Žádná směs, žádné tahání za šňůru a méně hluku než u benzínového motoru.</p>
     </div>
 
     <div class="benefits-grid">
 
       <div class="benefit-card">
         <div class="benefit-image">
-          <img loading="lazy" src="/assets/img/products/trimmer-x9-pro/benefit-1.webp" alt="Upravená zahrada rychleji" decoding="async" loading="lazy" width="760" height="760">
+          <img loading="lazy" src="/assets/img/products/trimmer-x9-pro/benefit-1.webp" alt="Trimmer X9 PRO při práci na zahradě" decoding="async" loading="lazy" width="760" height="760">
         </div>
 
         <div class="benefit-content">
@@ -316,9 +272,6 @@ window.SITE_CONFIG = {
             Když nářadí pracuje rychle a bez přerušení, zahrada přestane být břemenem. Se 2 bateriemi a 4 vyměnitelnými čepelemi přecházíte z práce na práci, aniž byste se zastavovali kvůli nabíjení nebo výměně nářadí.
           </p>
 
-          <div class="benefit-highlight">
-            300 m² zahrady za méně než hodinu.
-          </div>
 
           <p>
             Co s ušetřeným časem uděláte, je jen na vás.
@@ -328,53 +281,29 @@ window.SITE_CONFIG = {
 
       <div class="benefit-card">
         <div class="benefit-image">
-          <img loading="lazy" src="/assets/img/products/trimmer-x9-pro/benefit-2.webp" alt="Nulová údržba křovinořezu" decoding="async" loading="lazy" width="760" height="760">
+          <img loading="lazy" src="/assets/img/products/trimmer-x9-pro/benefit-2.webp" alt="Baterie a motorová jednotka Trimmer X9 PRO" decoding="async" loading="lazy" width="760" height="760">
         </div>
 
         <div class="benefit-content">
           <div class="benefit-icon">🔧</div>
 
-          <h3>
-            Naposledy platíte opravu křovinořezu
-          </h3>
+          <h3>Méně údržby</h3>
 
-          <p>
-            Bezkartáčový motor nemá díly, které se opotřebují. Baterie jdou vyměnit jednotlivě — nemusíte kupovat celou sadu.
-          </p>
-
-          <div class="benefit-highlight">
-            Jednoduché náhradní díly. Nižší náklady. Méně problémů.
-          </div>
-
-          <p>
-            Čepele jsou univerzální standard — seženete je online nebo v každém železářství. Tři roky po koupi této sady jste na údržbu neutratili ani korunu.
-          </p>
+          <p>Bezuhlíkový motor nemá svíčku, palivový filtr ani karburátor. Každou baterii lze vyměnit samostatně.</p>
         </div>
       </div>
 
       <div class="benefit-card">
-        <div class="benefit-image">
-          <img loading="lazy" src="/assets/img/products/trimmer-x9-pro/benefit-3.webp" alt="Tichý křovinořez na zahradu" decoding="async" loading="lazy" width="760" height="760">
-        </div>
 
         <div class="benefit-content">
-          <div class="benefit-icon">🔇</div>
+          <div class="benefit-icon">🔋</div>
 
-          <h3>
-            Pracujete, kdy chcete. Bez omluv sousedům.
-          </h3>
+          <h3>Bez benzínu a bez kouře</h3>
 
-          <p>
-            70 dB je úroveň živé konverzace. 95–105 dB je benzínový křovinořez v chodu — jako sbíječka.
-          </p>
+<p>Běží na baterii: žádná směs k přípravě, žádné výfukové plyny a žádná startovací šňůra.</p>
 
-          <div class="benefit-highlight">
-            Sekáte v sobotu v 8 ráno, aniž byste budili dům.
-          </div>
+          <div class="benefit-highlight">Stisknete tlačítko a pracujete.</div>
 
-          <p>
-            S Trimmer X9 PRO můžete pracovat u rostlin, bez ochrany sluchu a bez stížností. Péče o zahradu začne bavit.
-          </p>
         </div>
       </div>
 
@@ -401,7 +330,7 @@ window.SITE_CONFIG = {
   <div class="tx-cmp-header">
     <div class="tx-cmp-label">⚖️ Srovnání</div>
     <h2>Benzín, nebo Trimmer X9 PRO: rozdíl poznáte od prvního sečení</h2>
-    <p>Stejná práce hotová. Polovina námahy, žádné tankování.</p>
+    <p>Stejná zahrada, bez benzínu a bez tankování.</p>
   </div>
 
   <div class="tx-cmp-table">
@@ -420,14 +349,10 @@ window.SITE_CONFIG = {
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Hmotnost</div>
       <div class="tx-cmp-no">Těžký na rameni, záda to pocítí</div>
-      <div class="tx-cmp-yes">✅ 1,2 kg, popruh v sadě</div>
+      <div class="tx-cmp-yes">✅ Popruh v balení</div>
     </div>
 
-    <div class="tx-cmp-row">
-      <div class="tx-cmp-comp">Hluk</div>
-      <div class="tx-cmp-no">95–105 dB</div>
-      <div class="tx-cmp-yes">✅ 70 dB — práce v sobotu v 8 ráno</div>
-    </div>
+    
 
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Cena za použití</div>
@@ -438,7 +363,7 @@ window.SITE_CONFIG = {
     <div class="tx-cmp-row">
       <div class="tx-cmp-comp">Údržba</div>
       <div class="tx-cmp-no">Svíčka, filtr, karburátor, mechanik</div>
-      <div class="tx-cmp-yes">✅ Bezkartáčový motor: žádné opotřebitelné díly</div>
+      <div class="tx-cmp-yes">✅ Bezuhlíkový motor: bez svíčky a karburátoru</div>
     </div>
 
     <div class="tx-cmp-row">
@@ -485,14 +410,12 @@ window.SITE_CONFIG = {
         <div class="kit-component">
           ⚙️ Hlavní tělo s bezkartáčovým motorem 21V
         </div>
-        <div class="kit-benefit">
-          Motor bez údržby, který vydrží roky — díl, který mění všechno
-        </div>
+        <div class="kit-benefit">Bezuhlíkový motor bez kartáčů k výměně</div>
       </div>
 
       <div class="kit-row">
         <div class="kit-component">
-          🔋 2 baterie 21V LiPo v sadě
+          🔋 2 baterie 21V v sadě
         </div>
         <div class="kit-benefit">
           Jedna pracuje, druhá se nabíjí — nikdy se nezastavíte
@@ -521,18 +444,14 @@ window.SITE_CONFIG = {
         <div class="kit-component">
           🪚 Kovový kotouč 40 zubů
         </div>
-        <div class="kit-benefit">
-          Na keře, bodláky a tvrdou vegetaci — poseká všechno
-        </div>
+        <div class="kit-benefit">Na tenké keře a křoviny</div>
       </div>
 
       <div class="kit-row">
         <div class="kit-component">
           🔩 Ocelový kotouč 3 zuby
         </div>
-        <div class="kit-benefit">
-          Na pařezy a kořeny — nůž na těžkou práci
-        </div>
+        <div class="kit-benefit">Na hustý plevel a ostružiní</div>
       </div>
 
       <div class="kit-row">
@@ -548,15 +467,12 @@ window.SITE_CONFIG = {
         <div class="kit-component">
           🎽 Nastavitelný popruh + opěrná kolečka
         </div>
-        <div class="kit-benefit">
-          Rozloží váhu — pracujete hodiny, aniž byste cítili paže
-        </div>
+        <div class="kit-benefit">Pomáhá rozložit váhu na ramena</div>
       </div>
 
       <div class="kit-row">
         <div class="kit-component">
-          🧵 Náhradní struna v 5 barvách
-        </div>
+          🧵 Náhradní struna</div>
         <div class="kit-benefit">
           Univerzální kompatibilita — nikdy nezůstanete bez struny
         </div>
@@ -591,9 +507,7 @@ window.SITE_CONFIG = {
           <span>Už jsem koupil akumulátorové křovinořezy, které mě zklamaly.</span>
           <strong>+</strong>
         </summary>
-        <div class="faq-answer">
-          Víme to. Většina používá kartáčové motory, které se opotřebují po 18 měsících. Trimmer X9 PRO má bezkartáčový motor — životnost až 3× delší. Je to rozdíl mezi jednorázovým výrobkem a nářadím navrženým tak, aby vydrželo.
-        </div>
+        <div class="faq-answer">Trimmer X9 PRO má bezuhlíkový motor bez uhlíkových kartáčů k výměně. Máte 30 dní na vyzkoušení podle podmínek vrácení.</div>
       </details>
 
       <details class="faq-item">
@@ -601,9 +515,7 @@ window.SITE_CONFIG = {
           <span>Bude dost silný na bodláky a tvrdou vegetaci?</span>
           <strong>+</strong>
         </summary>
-        <div class="faq-answer">
-          Ocelový kotouč se 3 zuby je určen na těžší práci, jako jsou pařezy, kořeny a tvrdá vegetace. Při 21 V s bezkartáčovým motorem nabízí Trimmer X9 PRO točivý moment vhodný pro náročné domácí práce. Není to hračka.
-        </div>
+        <div class="faq-answer">Ocelový kotouč se 3 zuby je určen na hustý plevel a ostružiní. Nepoužívejte ho na pařezy, kořeny ani dřevo.</div>
       </details>
 
       <details class="faq-item">
@@ -611,9 +523,7 @@ window.SITE_CONFIG = {
           <span>Co když se baterie po 2 letech pokazí?</span>
           <strong>+</strong>
         </summary>
-        <div class="faq-answer">
-          Můžete vyměnit jen 21V baterii, aniž byste kupovali celou sadu. Hlavní jednotka je navržena na roky: měníte jen to, co je potřeba, až je to potřeba.
-        </div>
+        <div class="faq-answer">Můžete vyměnit jen baterii, bez nákupu celé sady znovu.</div>
       </details>
 
       <details class="faq-item">
@@ -632,7 +542,7 @@ window.SITE_CONFIG = {
           <strong>+</strong>
         </summary>
         <div class="faq-answer">
-          Máte 30 dní na vyzkoušení. Pokud z jakéhokoli důvodu nebudete spokojeni, můžete požádat o vrácení peněz podle podmínek vrácení. Na vaší straně je nulové riziko.
+          Máte 30 dní na vyzkoušení. Pokud z jakéhokoli důvodu nebudete spokojeni, můžete požádat o vrácení peněz podle podmínek vrácení. Náklady na vrácení hradí zákazník, s výjimkou vadného nebo chybně zaslaného zboží.
         </div>
       </details>
 

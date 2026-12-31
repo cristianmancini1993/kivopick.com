@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -25,11 +27,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'cz', COOKIE_TEXT: 'Používáme technické soubory cookie a soubory cookie třetích stran.', COOKIE_ACCEPT: 'Přijmout', COOKIE_LEARN: 'Více informací' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/cz/">Domů</a></nav>
+<nav class="site-header__nav"><a href="/">Domů</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -39,7 +42,7 @@
 <h2>1. Správce údajů</h2>
 <p>CAPITALADV S.R.L. — Corso Buenos Aires 64, 20124 Milano, Italia</p>
 <h2>2. Údaje, které shromažďujeme</h2>
-<p>Když zadáte objednávku, shromažďujeme následující osobní údaje: celé jméno, telefonní číslo, dodací adresa. Automaticky také shromažďujeme technické údaje (IP adresa, typ prohlížeče, navštívené stránky) pro účely zabezpečení a analýzy.</p>
+<p>Při objednávce shromažďujeme jméno, telefonní číslo a doručovací adresu. Automaticky shromažďujeme také technické údaje (IP adresu, typ prohlížeče, navštívené stránky) a identifikátory reklamního odkazu, který vás na web přivedl (např. gclid, utm).</p>
 <h2>3. Účel zpracování</h2>
 <p>Vaše údaje jsou zpracovávány výhradně pro:</p>
 <ul>
@@ -49,20 +52,22 @@
 <li>plnit daňové a účetní povinnosti podle italského práva a práva EU</li>
 </ul>
 <h2>4. Právní základ</h2>
-<p>Zpracování je založeno na plnění kupní smlouvy (čl. 6.1.b GDPR) a na dodržování zákonných povinností (čl. 6.1.c GDPR).</p>
+<p>Zpracování se zakládá na plnění kupní smlouvy (čl. 6 odst. 1 písm. b GDPR), na plnění právních povinností (písm. c) a u reklamních souborů cookie na vašem souhlasu (písm. a).</p>
 <h2>5. Uchovávání dat</h2>
 <p>Údaje související s objednávkou jsou uchovávány po dobu 10 let v souladu s italskými daňovými povinnostmi. Technické údaje o prohlížení jsou uchovávány po dobu maximálně 12 měsíců.</p>
 <h2>6. Příjemci dat</h2>
 <p>Vaše údaje mohou být sdíleny s:</p>
 <ul>
-<li>partnerští kurýři pro přepravu (např. BRT, GLS, DHL, DPD, Royal Mail)</li>
+<li>přepravní společnosti za účelem doručení</li>
 <li>daňové a správní úřady, pokud to vyžaduje zákon</li>
 <li>Poskytovatelé IT spravující infrastrukturu webu (na základě zvláštní smlouvy o zpracování údajů podle čl. 28 GDPR)</li>
+<li>poskytovatelé, kteří přijímají objednávky a potvrzují je telefonicky</li>
+<li>Google (Google Ads) pro měření naší reklamy; reklamní soubory cookie se používají jen s vaším souhlasem</li>
 </ul>
 <h2>7. Vaše práva (GDPR)</h2>
 <p>Kdykoli můžete uplatnit svá práva na přístup, opravu, výmaz, omezení zpracování, přenositelnost údajů a vznést námitku písemně na info@kivopick.com. Máte také právo podat stížnost italskému úřadu pro ochranu údajů ( www.garanteprivacy.it ) nebo vašemu národnímu dozorovému úřadu.</p>
 <h2>8. Převody mimo EU</h2>
-<p>Vaše údaje jsou uloženy na serverech umístěných v Evropské unii. Jakékoli převody mimo EU se uskutečňují pouze do zemí s rozhodnutím o přiměřenosti nebo podle standardních smluvních doložek.</p>
+<p>Někteří poskytovatelé (například Google) mohou údaje zpracovávat mimo Evropskou unii; k předání dochází pouze na základě rozhodnutí o odpovídající ochraně nebo standardních smluvních doložek.</p>
 <h2>9. Změny těchto Zásad ochrany osobních údajů</h2>
 <p>CAPITALADV S.R.L. si vyhrazuje právo tyto Zásady ochrany osobních údajů kdykoli upravit. Aktualizace budou zveřejněny na této stránce s datem změny.</p>
 <h2>10. Kontakt</h2>

@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -14,7 +16,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>O nas | kivopick.com</title>
-<meta content="kivopick.com je blagovna znamka CAPITALADV S.R.L.: ročno izbiramo uporabne izdelke za vsakdanje življenje, pošiljamo 24-48 ur s plačilom po povzetju v 18 evropskih držav." name="description"/>
+<meta content="kivopick.com je blagovna znamka CAPITALADV S.R.L.: ročno izbiramo uporabne izdelke za vsakdanje življenje, pošiljamo 24-48 ur s plačilom po povzetju." name="description"/>
 <meta content="info@kivopick.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -24,6 +26,7 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'si', COOKIE_TEXT: 'Uporabljamo tehnične piškotke in piškotke tretjih oseb.', COOKIE_ACCEPT: 'Sprejemam', COOKIE_LEARN: 'Več informacij' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
@@ -35,28 +38,20 @@
 <h1>O nas</h1>
 <p class="policy-page__updated">kivopick.com je blagovna znamka CAPITALADV S.R.L. — podjetja s sedežem v Milano (Italija), ki v vaš dom prinaša skrbno izbrane, uporabne izdelke.</p>
 <h2>Naša zgodba</h2>
-<p>Podjetje CAPITALADV S.R.L. ima sedež v Corso Buenos Aires 64, 20124 Milano, Italia z eno preprosto idejo: narediti praktične, visokokakovostne izdelke za dom, vrt in vsakdanje življenje dostopne vsakomur — brez iskanja po ogromnih tržnicah in brez prisile kupcev k plačilu, preden vidijo, kaj kupujejo.</p>
-<p>Tako se je rodil <a href="/">kivopick.com</a>: izbrana predstavitev predmetov, ki jih sami preizkusimo, preden jih uvrstimo na seznam. Brez neuporabnih pripomočkov, brez izdelkov, izbranih samo zaradi marže – vsak izdelek na kivopick.com reši resnično težavo.</p>
+<p><strong>CAPITALADV S.R.L.</strong> ima sedež v Milanu v Italiji (Corso Buenos Aires 64) in preprosto zamisel: ponujati praktične izdelke za dom, vrt in vsakdanje življenje s plačilom ob prevzemu.</p>
 <h2>Kaj počnemo</h2>
 <ul>
-<li>Izdelujemo praktične izdelke za dom in vrt, ki jih pridobivamo neposredno od certificiranih evropskih dobaviteljev.</li>
-<li>Vsak artikel testiramo, preden ga uvrstimo na seznam: če nas ne prepriča, ga ne prodamo.</li>
-<li>Pošiljamo v 24-48 urah po 18 evropskih državah z najbolj zanesljivimi kurirji.</li>
+<li><strong>Pošiljamo</strong> v 24-48 urah.</li>
 <li>Zagotavljamo plačilo po povzetju: kurirju plačate – v gotovini – šele, ko je paket v vaših rokah.</li>
-<li>Svoje stranke podpiramo s klicnim centrom v maternem jeziku, 6 dni v tednu.</li>
+<li><strong>Strankam pomagamo</strong> po e-pošti in vsako naročilo potrdimo po telefonu.</li>
 </ul>
 <h2>Naše vrednote</h2>
 <ul>
 <li>Popolna preglednost – Brez skritih stroškov, brez presenečenj. Cena, ki jo vidite, je cena, ki jo plačate, pri čemer je poštnina vedno vključena.</li>
-<li>Stranka na prvem mestu — če niste zadovoljni, imate 30 dni časa, da vrnete izdelek in vam povrnejo celotno kupnino. Brez vprašanj, brez čakanja.</li>
-<li>Kakovost pred ceno — Sodelujemo s certificiranimi evropskimi dobavitelji. Naši izdelki so skladni z varnostnimi in okoljskimi predpisi EU.</li>
-<li>Lokalna storitev – Naše ekipe za pomoč strankam govorijo vaš jezik in se ob delavnikih odzovejo v 1 uri.</li>
+<li>Stranka na prvem mestu — če niste zadovoljni, imate 30 dni časa, da vrnete izdelek in vam povrnejo celotno kupnino. Stroške vračila krije kupec, razen pri okvarjenem, poškodovanem ali napačno poslanem izdelku.</li>
 </ul>
 <h2>Po številkah</h2>
 <ul>
-<li>Več kot 3842 preverjenih ocen strank</li>
-<li>4,8 / 5 povprečna ocena</li>
-<li>18 evropskih držav z dostavo 24-48 ur</li>
 <li>Zajamčeno 30-dnevno vračilo (po 14 dneh, ki jih zahteva zakonodaja EU)</li>
 <li>24-mesečna zakonska garancija na vsak izdelek</li>
 </ul>

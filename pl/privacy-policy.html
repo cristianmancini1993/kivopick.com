@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -25,11 +27,12 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'pl', COOKIE_TEXT: 'Używamy plików cookie technicznych i stron trzecich.', COOKIE_ACCEPT: 'Akceptuję', COOKIE_LEARN: 'Dowiedz się więcej' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
 <a class="site-logo" href="/"><span class="site-logo__text"><span class="site-logo__text-primary">kivopick</span><span class="site-logo__text-accent">.com</span></span></a>
-<nav class="site-header__nav"><a href="/pl/">Strona główna</a></nav>
+<nav class="site-header__nav"><a href="/">Strona główna</a></nav>
 </div></header>
 <main class="policy-page">
 <div class="container container--narrow policy-page__inner">
@@ -39,7 +42,7 @@
 <h2>1. Administrator danych</h2>
 <p>CAPITALADV S.R.L. — Corso Buenos Aires 64, 20124 Milano, Italia</p>
 <h2>2. Dane, które zbieramy</h2>
-<p>Podczas składania zamówienia zbieramy następujące dane osobowe: imię i nazwisko, numer telefonu, adres dostawy. Automatycznie zbieramy również dane techniczne (adres IP, typ przeglądarki, odwiedzane strony) w celach bezpieczeństwa i analitycznych.</p>
+<p>Gdy składasz zamówienie, zbieramy imię i nazwisko, numer telefonu i adres dostawy. Automatycznie zbieramy też dane techniczne (adres IP, typ przeglądarki, odwiedzone strony) oraz identyfikatory linku reklamowego, przez który trafiłeś na stronę (np. gclid, utm).</p>
 <h2>3. Cel przetwarzania</h2>
 <p>Twoje dane przetwarzane są wyłącznie w celu:</p>
 <ul>
@@ -49,20 +52,22 @@
 <li>wypełniać obowiązki podatkowe i księgowe zgodnie z prawem włoskim i unijnym</li>
 </ul>
 <h2>4. Podstawa prawna</h2>
-<p>Podstawą przetwarzania jest wykonanie umowy sprzedaży (art. 6 ust. 1 lit. b RODO) oraz wypełnienie obowiązków prawnych (art. 6 ust. 1 lit. c RODO).</p>
+<p>Przetwarzanie opiera się na wykonaniu umowy sprzedaży (art. 6 ust. 1 lit. b RODO), na wypełnieniu obowiązków prawnych (lit. c) oraz, w przypadku reklamowych plików cookie, na Twojej zgodzie (lit. a).</p>
 <h2>5. Zatrzymywanie danych</h2>
 <p>Dane dotyczące zamówień są przechowywane przez 10 lat zgodnie z włoskimi obowiązkami podatkowymi. Dane techniczne przeglądania są przechowywane przez maksymalnie 12 miesięcy.</p>
 <h2>6. Odbiorcy danych</h2>
 <p>Twoje dane mogą być udostępniane:</p>
 <ul>
-<li>kurierzy partnerscy do wysyłki (np. BRT, GLS, DHL, DPD, Royal Mail)</li>
+<li>firmy kurierskie, w celu dostawy</li>
 <li>organom podatkowym i administracyjnym, jeżeli wymagają tego przepisy prawa</li>
 <li>Dostawcy IT zarządzający infrastrukturą serwisu (na podstawie konkretnej Umowy powierzenia przetwarzania danych na podstawie art. 28 RODO)</li>
+<li>usługodawcy, którzy przyjmują zamówienia i potwierdzają je telefonicznie</li>
+<li>Google (Google Ads), w celu pomiaru naszych reklam; reklamowe pliki cookie są używane tylko za Twoją zgodą</li>
 </ul>
 <h2>7. Twoje prawa (RODO)</h2>
 <p>W każdej chwili możesz skorzystać ze swoich praw dostępu, sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych i sprzeciwu, pisząc na adres info@kivopick.com. Masz również prawo do złożenia skargi do włoskiego organu ochrony danych (www.garanteprivacy.it) lub krajowego organu nadzorczego.</p>
 <h2>8. Przelewy poza UE</h2>
-<p>Twoje dane przechowywane są na serwerach znajdujących się na terenie Unii Europejskiej. Wszelkie transfery poza UE mają miejsce wyłącznie do krajów, które posiadają decyzję stwierdzającą odpowiedni stopień ochrony lub na mocy standardowych klauzul umownych.</p>
+<p>Niektórzy usługodawcy (np. Google) mogą przetwarzać dane poza Unią Europejską; takie przekazywanie odbywa się wyłącznie na podstawie decyzji stwierdzającej odpowiedni stopień ochrony lub standardowych klauzul umownych.</p>
 <h2>9. Zmiany w niniejszej Polityce Prywatności</h2>
 <p>CAPITALADV S.R.L. zastrzega sobie prawo do zmiany niniejszej Polityki prywatności w dowolnym momencie. Aktualizacje będą publikowane na tej stronie wraz z datą wprowadzenia zmiany.</p>
 <h2>10. Kontakt</h2>

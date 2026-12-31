@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied'});
+  try { if (localStorage.getItem('df_cookie_consent') === 'granted') { gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } } catch (e) {}
   gtag('js', new Date());
 
   gtag('config', 'AW-18412106936');
@@ -14,7 +16,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>O nas | kivopick.com</title>
-<meta content="kivopick.com to marka CAPITALADV S.R.L.: ręcznie wybieramy produkty przydatne na co dzień, wysyłane w ciągu 24-48 godzin za pobraniem do 18 krajów Europy." name="description"/>
+<meta content="kivopick.com to marka CAPITALADV S.R.L.: ręcznie wybieramy produkty przydatne na co dzień, wysyłane w ciągu 24-48 godzin za pobraniem." name="description"/>
 <meta content="info@kivopick.com" name="contact"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -24,6 +26,7 @@
 <link href="/assets/css/home.css" rel="stylesheet"/>
 <script>window.SITE_CONFIG = { GEO: 'pl', COOKIE_TEXT: 'Używamy plików cookie technicznych i stron trzecich.', COOKIE_ACCEPT: 'Akceptuję', COOKIE_LEARN: 'Dowiedz się więcej' };</script>
 <script defer="" src="/assets/js/main.js"></script>
+<script src="/assets/js/consent.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="site-header__inner">
@@ -35,28 +38,20 @@
 <h1>O nas</h1>
 <p class="policy-page__updated">kivopick.com to marka CAPITALADV S.R.L. — firmy z siedzibą w Milano (Włochy), która dostarcza do Twojego domu starannie wyselekcjonowane, przydatne produkty.</p>
 <h2>Nasza historia</h2>
-<p>CAPITALADV S.R.L. ma siedzibę w Corso Buenos Aires 64, 20124 Milano, Italia, z jednym prostym pomysłem: udostępnić każdemu praktyczne, wysokiej jakości produkty do domu, ogrodu i życia codziennego – bez przechodzenia przez ogromne targowiska i bez zmuszania klientów do płacenia, zanim zobaczą, co kupują.</p>
-<p>Tak narodziła się <a href="/">kivopick.com</a>: wyselekcjonowana prezentacja przedmiotów, które sami testujemy przed ich wystawieniem. Żadnych bezużytecznych gadżetów, żadnych produktów wybieranych wyłącznie dla marży – każdy przedmiot na liście rozwiązuje prawdziwy problem.</p>
+<p><strong>CAPITALADV S.R.L.</strong> ma siedzibę w Milano we Włoszech (Corso Buenos Aires 64) i prostą ideę: oferować praktyczne produkty do domu, ogrodu i na co dzień, z płatnością przy odbiorze.</p>
 <h2>Co robimy</h2>
 <ul>
-<li>Zajmujemy się selekcją praktycznych produktów do domu i ogrodu, pochodzących bezpośrednio od certyfikowanych europejskich dostawców.</li>
-<li>Testujemy każdy przedmiot przed wystawieniem na sprzedaż: jeśli nas to nie przekonuje, nie sprzedajemy go.</li>
-<li>Wysyłamy w ciągu 24-48 godzin w 18 krajach Europy za pośrednictwem najbardziej niezawodnych kurierów.</li>
+<li><strong>Wysyłamy</strong> w ciągu 24-48 godzin.</li>
 <li>Gwarantujemy płatność za pobraniem: płacisz kurierowi – gotówką – dopiero gdy paczka znajdzie się w Twoich rękach.</li>
-<li>Wspieramy naszych klientów poprzez call center w języku ojczystym, 6 dni w tygodniu.</li>
+<li><strong>Pomagamy</strong> klientom e-mailem i potwierdzamy każde zamówienie telefonicznie.</li>
 </ul>
 <h2>Nasze wartości</h2>
 <ul>
 <li>Całkowita przejrzystość — żadnych ukrytych kosztów, żadnych niespodzianek. Cena, którą widzisz, jest ceną, którą płacisz, z wysyłką zawsze wliczoną.</li>
-<li>Dbałość o klienta — jeśli nie będziesz zadowolony, masz 30 dni na zwrot produktu w celu uzyskania pełnego zwrotu pieniędzy. Żadnych pytań, żadnego czekania.</li>
-<li>Jakość przed ceną — Współpracujemy z certyfikowanymi europejskimi dostawcami. Nasze produkty są zgodne z unijnymi przepisami dotyczącymi bezpieczeństwa i ochrony środowiska.</li>
-<li>Usługa lokalna — nasze zespoły obsługi klienta mówią w Twoim języku i odpowiadają w ciągu 1 godziny w dni powszednie.</li>
+<li>Dbałość o klienta — jeśli nie będziesz zadowolony, masz 30 dni na zwrot produktu w celu uzyskania pełnego zwrotu pieniędzy. Koszt przesyłki zwrotnej pokrywa klient, z wyjątkiem produktu wadliwego, uszkodzonego lub błędnie wysłanego.</li>
 </ul>
 <h2>Według liczb</h2>
 <ul>
-<li>Ponad 3842 zweryfikowanych recenzji klientów</li>
-<li>Średnia ocena 4,8/5</li>
-<li>18 krajów europejskich obsługiwanych z dostawą 24-48h</li>
 <li>Gwarantowany 30-dniowy zwrot pieniędzy (powyżej 14 dni wymaganych przez prawo UE)</li>
 <li>24-miesięczna gwarancja prawna na każdy produkt</li>
 </ul>
